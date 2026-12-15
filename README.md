@@ -11,7 +11,6 @@ track tasks on a kanban board, collaborate with comments and attachments, and up
 | 🌐 Live API | https://sprintdesk-api.vercel.app |
 | 📚 Swagger UI | https://sprintdesk-api.vercel.app/api/v1/docs |
 | 📮 Postman docs | https://documenter.getpostman.com/view/36806886/2sBYPy2XNM |
-| 🎬 Video walkthrough | 🚧 added before submission |
 | 💻 Repository | https://github.com/superSimpleJahir/level2-assignment-6 |
 
 ---
