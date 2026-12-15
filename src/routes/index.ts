@@ -1,4 +1,5 @@
 import { Router } from "express";
+import { AttachmentRoutes } from "../modules/attachment/attachment.routes";
 import { AuthRoutes } from "../modules/auth/auth.routes";
 import { CommentRoutes } from "../modules/comment/comment.routes";
 import { HealthRoutes } from "../modules/health/health.routes";
@@ -25,6 +26,7 @@ const moduleRoutes: { path: string; route: Router }[] = [
   { path: "/", route: SprintRoutes },
   { path: "/", route: TaskRoutes },
   { path: "/", route: CommentRoutes },
+  { path: "/", route: AttachmentRoutes },
   { path: "/notifications", route: NotificationRoutes },
 ];
 

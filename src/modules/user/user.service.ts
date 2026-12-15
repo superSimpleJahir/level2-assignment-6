@@ -1,3 +1,4 @@
+import { uploadBuffer } from "../../lib/cloudinary";
 import { prisma } from "../../lib/prisma";
 import { AppError } from "../../utils/AppError";
 import { effectivePlan } from "../../utils/plan";
@@ -45,4 +46,23 @@ const getMe = async (userId: string) => {
 const updateMe = (userId: string, input: UpdateMeInput) =>
   prisma.user.update({ where: { id: userId }, data: { name: input.name }, select: publicUserSelect });
 
-export const UserService = { getMe, updateMe };
+// One avatar per user: the Cloudinary public id is fixed, so a new upload overwrites the old file.
+// Cloudinary crops it to a 256×256 square around the face.
+const updateAvatar = async (userId: string, file: Express.Multer.File) => {
+  const stored = await uploadBuffer({
+    buffer: file.buffer,
+    mimeType: file.mimetype,
+    fileName: file.originalname,
+    folder: "sprintdesk/avatars",
+    publicId: `user-${userId}`,
+    overwrite: true,
+    transformation: [{ width: 256, height: 256, crop: "fill", gravity: "face" }],
+  });
+  return prisma.user.update({
+    where: { id: userId },
+    data: { avatarUrl: stored.secure_url },
+    select: publicUserSelect,
+  });
+};
+
+export const UserService = { getMe, updateMe, updateAvatar };
