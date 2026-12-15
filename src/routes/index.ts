@@ -4,6 +4,7 @@ import { CommentRoutes } from "../modules/comment/comment.routes";
 import { HealthRoutes } from "../modules/health/health.routes";
 import { InvitationRoutes } from "../modules/invitation/invitation.routes";
 import { LabelRoutes } from "../modules/label/label.routes";
+import { NotificationRoutes } from "../modules/notification/notification.routes";
 import { OrganizationRoutes } from "../modules/organization/organization.routes";
 import { ProjectRoutes } from "../modules/project/project.routes";
 import { SprintRoutes } from "../modules/sprint/sprint.routes";
@@ -24,6 +25,7 @@ const moduleRoutes: { path: string; route: Router }[] = [
   { path: "/", route: SprintRoutes },
   { path: "/", route: TaskRoutes },
   { path: "/", route: CommentRoutes },
+  { path: "/notifications", route: NotificationRoutes },
 ];
 
 for (const { path, route } of moduleRoutes) router.use(path, route);
