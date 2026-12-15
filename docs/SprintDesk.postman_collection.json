@@ -141,7 +141,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Service is healthy\",\n  \"data\": {\n    \"status\": \"ok\",\n    \"environment\": \"development\",\n    \"uptimeSeconds\": 240,\n    \"timestamp\": \"2026-12-15T06:39:05.622Z\",\n    \"db\": \"up\",\n    \"dbLatencyMs\": 1,\n    \"redis\": \"up\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Service is healthy\",\n  \"data\": {\n    \"status\": \"ok\",\n    \"environment\": \"development\",\n    \"uptimeSeconds\": 436,\n    \"timestamp\": \"2026-12-15T08:47:59.705Z\",\n    \"db\": \"up\",\n    \"dbLatencyMs\": 79,\n    \"redis\": \"up\"\n  }\n}"
             }
           ]
         }
@@ -252,7 +252,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Logged in successfully\",\n  \"data\": {\n    \"user\": {\n      \"id\": \"1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9\",\n      \"name\": \"Platform Admin\",\n      \"email\": \"admin@sprintdesk.com\",\n      \"avatarUrl\": null,\n      \"role\": \"ADMIN\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": \"2026-12-15T06:39:07.039Z\",\n      \"createdAt\": \"2026-12-15T06:34:57.053Z\"\n    },\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n    \"refreshToken\": \"<64-byte refresh token>\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Logged in successfully\",\n  \"data\": {\n    \"user\": {\n      \"id\": \"12abf44b-8f92-4aae-8003-72b3564ca601\",\n      \"name\": \"Platform Admin\",\n      \"email\": \"admin@sprintdesk.com\",\n      \"avatarUrl\": null,\n      \"role\": \"ADMIN\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": \"2026-12-15T08:48:01.226Z\",\n      \"createdAt\": \"2026-12-15T06:45:28.179Z\"\n    },\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n    \"refreshToken\": \"<64-byte refresh token>\"\n  }\n}"
             }
           ]
         },
@@ -357,7 +357,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Logged in successfully\",\n  \"data\": {\n    \"user\": {\n      \"id\": \"1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9\",\n      \"name\": \"Platform Admin\",\n      \"email\": \"admin@sprintdesk.com\",\n      \"avatarUrl\": null,\n      \"role\": \"ADMIN\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": \"2026-12-15T06:39:07.039Z\",\n      \"createdAt\": \"2026-12-15T06:34:57.053Z\"\n    },\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n    \"refreshToken\": \"<64-byte refresh token>\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Logged in successfully\",\n  \"data\": {\n    \"user\": {\n      \"id\": \"12abf44b-8f92-4aae-8003-72b3564ca601\",\n      \"name\": \"Platform Admin\",\n      \"email\": \"admin@sprintdesk.com\",\n      \"avatarUrl\": null,\n      \"role\": \"ADMIN\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": \"2026-12-15T08:48:01.226Z\",\n      \"createdAt\": \"2026-12-15T06:45:28.179Z\"\n    },\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n    \"refreshToken\": \"<64-byte refresh token>\"\n  }\n}"
             }
           ]
         },
@@ -462,7 +462,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Logged in successfully\",\n  \"data\": {\n    \"user\": {\n      \"id\": \"1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9\",\n      \"name\": \"Platform Admin\",\n      \"email\": \"admin@sprintdesk.com\",\n      \"avatarUrl\": null,\n      \"role\": \"ADMIN\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": \"2026-12-15T06:39:07.039Z\",\n      \"createdAt\": \"2026-12-15T06:34:57.053Z\"\n    },\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n    \"refreshToken\": \"<64-byte refresh token>\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Logged in successfully\",\n  \"data\": {\n    \"user\": {\n      \"id\": \"12abf44b-8f92-4aae-8003-72b3564ca601\",\n      \"name\": \"Platform Admin\",\n      \"email\": \"admin@sprintdesk.com\",\n      \"avatarUrl\": null,\n      \"role\": \"ADMIN\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": \"2026-12-15T08:48:01.226Z\",\n      \"createdAt\": \"2026-12-15T06:45:28.179Z\"\n    },\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n    \"refreshToken\": \"<64-byte refresh token>\"\n  }\n}"
             }
           ]
         },
@@ -577,7 +577,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Account created successfully\",\n  \"data\": {\n    \"user\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null,\n      \"role\": \"MANAGER\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:05.905Z\"\n    },\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n    \"refreshToken\": \"<64-byte refresh token>\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Account created successfully\",\n  \"data\": {\n    \"user\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null,\n      \"role\": \"MANAGER\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:00.042Z\"\n    },\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>\",\n    \"refreshToken\": \"<64-byte refresh token>\"\n  }\n}"
             }
           ]
         },
@@ -982,7 +982,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Profile retrieved successfully\",\n  \"data\": {\n    \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n    \"name\": \"E2E ava\",\n    \"email\": \"e2e.ava.mxobzgje@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MEMBER\",\n    \"status\": \"ACTIVE\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:06.197Z\",\n    \"hasPassword\": true,\n    \"googleLinked\": false,\n    \"organizations\": []\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Profile retrieved successfully\",\n  \"data\": {\n    \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n    \"name\": \"E2E ava\",\n    \"email\": \"e2e.ava.mxogl84d@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MEMBER\",\n    \"status\": \"ACTIVE\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:00.349Z\",\n    \"hasPassword\": true,\n    \"googleLinked\": false,\n    \"organizations\": []\n  }\n}"
             }
           ]
         },
@@ -1093,7 +1093,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Profile updated successfully\",\n  \"data\": {\n    \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n    \"name\": \"E2E Ava\",\n    \"email\": \"e2e.ava.mxobzgje@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MEMBER\",\n    \"status\": \"ACTIVE\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:06.197Z\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Profile updated successfully\",\n  \"data\": {\n    \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n    \"name\": \"E2E Ava\",\n    \"email\": \"e2e.ava.mxogl84d@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MEMBER\",\n    \"status\": \"ACTIVE\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:00.349Z\"\n  }\n}"
             }
           ]
         },
@@ -1268,7 +1268,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Organization created successfully\",\n  \"data\": {\n    \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n    \"name\": \"E2E Studio mxobzgje\",\n    \"slug\": \"e2e-studio-mxobzgje\",\n    \"description\": null,\n    \"plan\": \"FREE\",\n    \"planExpiresAt\": null,\n    \"ownerId\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n    \"createdAt\": \"2026-12-15T06:39:08.187Z\",\n    \"owner\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"storedPlan\": \"FREE\",\n    \"isOwner\": true,\n    \"memberCount\": 1,\n    \"projectCount\": 0,\n    \"usage\": {\n      \"activeProjects\": {\n        \"used\": 0,\n        \"limit\": 3\n      },\n      \"seats\": {\n        \"used\": 1,\n        \"pendingInvitations\": 0,\n        \"limit\": 5\n      }\n    }\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Organization created successfully\",\n  \"data\": {\n    \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n    \"name\": \"E2E Studio mxogl84d\",\n    \"slug\": \"e2e-studio-mxogl84d\",\n    \"description\": null,\n    \"plan\": \"FREE\",\n    \"planExpiresAt\": null,\n    \"ownerId\": \"4d288e24-f246-489b-8225-5046534ae353\",\n    \"createdAt\": \"2026-12-15T08:48:02.428Z\",\n    \"owner\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"storedPlan\": \"FREE\",\n    \"isOwner\": true,\n    \"memberCount\": 1,\n    \"projectCount\": 0,\n    \"usage\": {\n      \"activeProjects\": {\n        \"used\": 0,\n        \"limit\": 3\n      },\n      \"seats\": {\n        \"used\": 1,\n        \"pendingInvitations\": 0,\n        \"limit\": 5\n      }\n    }\n  }\n}"
             }
           ]
         },
@@ -1450,7 +1450,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Organizations retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 5,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Studio mxobzgje\",\n      \"slug\": \"e2e-studio-mxobzgje\",\n      \"description\": null,\n      \"plan\": \"FREE\",\n      \"planExpiresAt\": null,\n      \"ownerId\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"createdAt\": \"2026-12-15T06:39:08.187Z\",\n      \"owner\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"storedPlan\": \"FREE\",\n      \"isOwner\": true,\n      \"memberCount\": 1,\n      \"projectCount\": 0\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Organizations retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 5,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Studio mxogl84d\",\n      \"slug\": \"e2e-studio-mxogl84d\",\n      \"description\": null,\n      \"plan\": \"FREE\",\n      \"planExpiresAt\": null,\n      \"ownerId\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"createdAt\": \"2026-12-15T08:48:02.428Z\",\n      \"owner\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"storedPlan\": \"FREE\",\n      \"isOwner\": true,\n      \"memberCount\": 1,\n      \"projectCount\": 0\n    }\n  ]\n}"
             }
           ]
         },
@@ -1603,7 +1603,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Organization updated successfully\",\n  \"data\": {\n    \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n    \"name\": \"E2E Studio mxobzgje\",\n    \"slug\": \"e2e-studio-mxobzgje\",\n    \"description\": \"E2E run\",\n    \"plan\": \"FREE\",\n    \"planExpiresAt\": null,\n    \"ownerId\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n    \"createdAt\": \"2026-12-15T06:39:08.187Z\",\n    \"owner\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"storedPlan\": \"FREE\",\n    \"isOwner\": true,\n    \"memberCount\": 1,\n    \"projectCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Organization updated successfully\",\n  \"data\": {\n    \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n    \"name\": \"E2E Studio mxogl84d\",\n    \"slug\": \"e2e-studio-mxogl84d\",\n    \"description\": \"E2E run\",\n    \"plan\": \"FREE\",\n    \"planExpiresAt\": null,\n    \"ownerId\": \"4d288e24-f246-489b-8225-5046534ae353\",\n    \"createdAt\": \"2026-12-15T08:48:02.428Z\",\n    \"owner\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"storedPlan\": \"FREE\",\n    \"isOwner\": true,\n    \"memberCount\": 1,\n    \"projectCount\": 0\n  }\n}"
             }
           ]
         },
@@ -1734,7 +1734,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Members retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 3,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"42f77075-4386-4f60-84a7-dd31465e15a7\",\n      \"joinedAt\": \"2026-12-15T06:39:08.187Z\",\n      \"user\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MANAGER\"\n      },\n      \"isOwner\": true\n    },\n    {\n      \"id\": \"ae0d60c6-a76f-490a-89e3-1c1425d8df45\",\n      \"joinedAt\": \"2026-12-15T06:39:08.262Z\",\n      \"user\": {\n        \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxobzgje@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MEMBER\"\n      },\n      \"isOwner\": false\n    },\n    {\n      \"id\": \"92f2cfb7-98b6-4455-ad86-9ff4f2109251\",\n      \"joinedAt\": \"2026-12-15T06:39:08.307Z\",\n      \"user\": {\n        \"id\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n        \"name\": \"E2E ben\",\n        \"email\": \"e2e.ben.mxobzgje@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MEMBER\"\n      },\n      \"isOwner\": false\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Members retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 3,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"7a50c8a2-1ddb-4c03-a2e6-87a2b978dc3e\",\n      \"joinedAt\": \"2026-12-15T08:48:02.428Z\",\n      \"user\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MANAGER\"\n      },\n      \"isOwner\": true\n    },\n    {\n      \"id\": \"8bd061fd-38c7-40e4-aee7-57a981bf3bbb\",\n      \"joinedAt\": \"2026-12-15T08:48:02.545Z\",\n      \"user\": {\n        \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxogl84d@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MEMBER\"\n      },\n      \"isOwner\": false\n    },\n    {\n      \"id\": \"fbc7ec34-f57b-4ee6-95b0-1b9f97f48817\",\n      \"joinedAt\": \"2026-12-15T08:48:02.614Z\",\n      \"user\": {\n        \"id\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n        \"name\": \"E2E ben\",\n        \"email\": \"e2e.ben.mxogl84d@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MEMBER\"\n      },\n      \"isOwner\": false\n    }\n  ]\n}"
             }
           ]
         }
@@ -1860,7 +1860,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Invitation created (email could not be sent)\",\n  \"data\": {\n    \"invitation\": {\n      \"id\": \"baafc776-cfd8-4053-92ac-32851ff5a7bb\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"status\": \"PENDING\",\n      \"expiresAt\": \"2026-12-22T06:39:08.236Z\",\n      \"acceptedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.236Z\",\n      \"organization\": {\n        \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n        \"name\": \"E2E Studio mxobzgje\",\n        \"slug\": \"e2e-studio-mxobzgje\"\n      },\n      \"invitedBy\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    \"inviteToken\": \"<64-character invitation token>\",\n    \"emailSent\": false\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Invitation created (email could not be sent)\",\n  \"data\": {\n    \"invitation\": {\n      \"id\": \"3f28ffd1-c826-45a3-ae76-b8c7dcf61616\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"status\": \"PENDING\",\n      \"expiresAt\": \"2026-12-22T08:48:02.512Z\",\n      \"acceptedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.513Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      },\n      \"invitedBy\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    \"inviteToken\": \"<64-character invitation token>\",\n    \"emailSent\": false\n  }\n}"
             }
           ]
         },
@@ -1987,7 +1987,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Invitations retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"776f0a47-8733-4114-8c6d-88344d2e0f02\",\n      \"email\": \"e2e.ben.mxobzgje@example.com\",\n      \"status\": \"ACCEPTED\",\n      \"expiresAt\": \"2026-12-22T06:39:08.297Z\",\n      \"acceptedAt\": \"2026-12-15T06:39:08.306Z\",\n      \"createdAt\": \"2026-12-15T06:39:08.297Z\",\n      \"organization\": {\n        \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n        \"name\": \"E2E Studio mxobzgje\",\n        \"slug\": \"e2e-studio-mxobzgje\"\n      },\n      \"invitedBy\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    {\n      \"id\": \"baafc776-cfd8-4053-92ac-32851ff5a7bb\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"status\": \"ACCEPTED\",\n      \"expiresAt\": \"2026-12-22T06:39:08.236Z\",\n      \"acceptedAt\": \"2026-12-15T06:39:08.261Z\",\n      \"createdAt\": \"2026-12-15T06:39:08.236Z\",\n      \"organization\": {\n        \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n        \"name\": \"E2E Studio mxobzgje\",\n        \"slug\": \"e2e-studio-mxobzgje\"\n      },\n      \"invitedBy\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Invitations retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"a7f1ce01-f2c5-455c-872f-89bdaba45c66\",\n      \"email\": \"e2e.ben.mxogl84d@example.com\",\n      \"status\": \"ACCEPTED\",\n      \"expiresAt\": \"2026-12-22T08:48:02.599Z\",\n      \"acceptedAt\": \"2026-12-15T08:48:02.613Z\",\n      \"createdAt\": \"2026-12-15T08:48:02.600Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      },\n      \"invitedBy\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    {\n      \"id\": \"3f28ffd1-c826-45a3-ae76-b8c7dcf61616\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"status\": \"ACCEPTED\",\n      \"expiresAt\": \"2026-12-22T08:48:02.512Z\",\n      \"acceptedAt\": \"2026-12-15T08:48:02.544Z\",\n      \"createdAt\": \"2026-12-15T08:48:02.513Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      },\n      \"invitedBy\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
             }
           ]
         },
@@ -2104,7 +2104,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Your pending invitations\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"baafc776-cfd8-4053-92ac-32851ff5a7bb\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"status\": \"PENDING\",\n      \"expiresAt\": \"2026-12-22T06:39:08.236Z\",\n      \"acceptedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.236Z\",\n      \"organization\": {\n        \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n        \"name\": \"E2E Studio mxobzgje\",\n        \"slug\": \"e2e-studio-mxobzgje\"\n      },\n      \"invitedBy\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Your pending invitations\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"3f28ffd1-c826-45a3-ae76-b8c7dcf61616\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"status\": \"PENDING\",\n      \"expiresAt\": \"2026-12-22T08:48:02.512Z\",\n      \"acceptedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.513Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      },\n      \"invitedBy\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
             }
           ]
         },
@@ -2215,7 +2215,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"You joined E2E Studio mxobzgje\",\n  \"data\": {\n    \"organization\": {\n      \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Studio mxobzgje\",\n      \"slug\": \"e2e-studio-mxobzgje\",\n      \"plan\": \"FREE\"\n    },\n    \"joinedAt\": \"2026-12-15T06:39:08.262Z\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"You joined E2E Studio mxogl84d\",\n  \"data\": {\n    \"organization\": {\n      \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Studio mxogl84d\",\n      \"slug\": \"e2e-studio-mxogl84d\",\n      \"plan\": \"FREE\"\n    },\n    \"joinedAt\": \"2026-12-15T08:48:02.545Z\"\n  }\n}"
             }
           ]
         },
@@ -2334,7 +2334,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Invitation created (email could not be sent)\",\n  \"data\": {\n    \"invitation\": {\n      \"id\": \"baafc776-cfd8-4053-92ac-32851ff5a7bb\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"status\": \"PENDING\",\n      \"expiresAt\": \"2026-12-22T06:39:08.236Z\",\n      \"acceptedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.236Z\",\n      \"organization\": {\n        \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n        \"name\": \"E2E Studio mxobzgje\",\n        \"slug\": \"e2e-studio-mxobzgje\"\n      },\n      \"invitedBy\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    \"inviteToken\": \"<64-character invitation token>\",\n    \"emailSent\": false\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Invitation created (email could not be sent)\",\n  \"data\": {\n    \"invitation\": {\n      \"id\": \"3f28ffd1-c826-45a3-ae76-b8c7dcf61616\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"status\": \"PENDING\",\n      \"expiresAt\": \"2026-12-22T08:48:02.512Z\",\n      \"acceptedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.513Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      },\n      \"invitedBy\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    \"inviteToken\": \"<64-character invitation token>\",\n    \"emailSent\": false\n  }\n}"
             }
           ]
         },
@@ -2417,7 +2417,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Invitation revoked\",\n  \"data\": {\n    \"id\": \"74f4b285-2c24-4083-aacd-f5358f23b76c\",\n    \"email\": \"e2e.ben.mxobzgje@example.com\",\n    \"status\": \"REVOKED\",\n    \"expiresAt\": \"2026-12-22T06:39:08.275Z\",\n    \"acceptedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.276Z\",\n    \"organization\": {\n      \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Studio mxobzgje\",\n      \"slug\": \"e2e-studio-mxobzgje\"\n    },\n    \"invitedBy\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    }\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Invitation revoked\",\n  \"data\": {\n    \"id\": \"e2b349a8-a6eb-477a-9840-c0290999822d\",\n    \"email\": \"e2e.ben.mxogl84d@example.com\",\n    \"status\": \"REVOKED\",\n    \"expiresAt\": \"2026-12-22T08:48:02.564Z\",\n    \"acceptedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.565Z\",\n    \"organization\": {\n      \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Studio mxogl84d\",\n      \"slug\": \"e2e-studio-mxogl84d\"\n    },\n    \"invitedBy\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    }\n  }\n}"
             }
           ]
         }
@@ -2542,7 +2542,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Project created successfully\",\n  \"data\": {\n    \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"organizationId\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n    \"name\": \"E2E Website\",\n    \"key\": \"WEB\",\n    \"description\": null,\n    \"status\": \"ACTIVE\",\n    \"startDate\": null,\n    \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n    \"createdAt\": \"2026-12-15T06:39:08.349Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.349Z\",\n    \"createdBy\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"memberCount\": 1,\n    \"taskCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Project created successfully\",\n  \"data\": {\n    \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n    \"name\": \"E2E Website\",\n    \"key\": \"WEB\",\n    \"description\": null,\n    \"status\": \"ACTIVE\",\n    \"startDate\": null,\n    \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n    \"createdAt\": \"2026-12-15T08:48:02.670Z\",\n    \"updatedAt\": \"2026-12-15T08:48:02.670Z\",\n    \"createdBy\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"memberCount\": 1,\n    \"taskCount\": 0\n  }\n}"
             }
           ]
         },
@@ -2679,7 +2679,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Projects retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 3,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"949d68ec-a92d-413f-9407-64ca24037913\",\n      \"organizationId\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Archive\",\n      \"key\": \"ARC\",\n      \"description\": null,\n      \"status\": \"ACTIVE\",\n      \"startDate\": null,\n      \"dueDate\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.374Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.374Z\",\n      \"createdBy\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"memberCount\": 1,\n      \"taskCount\": 0\n    },\n    {\n      \"id\": \"83a73713-ce3e-425c-a409-00b11de360fc\",\n      \"organizationId\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Mobile\",\n      \"key\": \"MOB\",\n      \"description\": null,\n      \"status\": \"ACTIVE\",\n      \"startDate\": null,\n      \"dueDate\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.364Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.364Z\",\n      \"createdBy\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"memberCount\": 1,\n      \"taskCount\": 0\n    },\n    {\n      \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"organizationId\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Website\",\n      \"key\": \"WEB\",\n      \"description\": null,\n      \"status\": \"ACTIVE\",\n      \"startDate\": null,\n      \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n      \"createdAt\": \"2026-12-15T06:39:08.349Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.349Z\",\n      \"createdBy\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"memberCount\": 3,\n      \"taskCount\": 0\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Projects retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 3,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"c27cdd39-0f09-4765-9248-c1bb0d9c1d11\",\n      \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Archive\",\n      \"key\": \"ARC\",\n      \"description\": null,\n      \"status\": \"ACTIVE\",\n      \"startDate\": null,\n      \"dueDate\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.704Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.704Z\",\n      \"createdBy\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"memberCount\": 1,\n      \"taskCount\": 0\n    },\n    {\n      \"id\": \"faff7acc-e67c-4a8d-b70f-6a7de9a9ac2e\",\n      \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Mobile\",\n      \"key\": \"MOB\",\n      \"description\": null,\n      \"status\": \"ACTIVE\",\n      \"startDate\": null,\n      \"dueDate\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.693Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.693Z\",\n      \"createdBy\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"memberCount\": 1,\n      \"taskCount\": 0\n    },\n    {\n      \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Website\",\n      \"key\": \"WEB\",\n      \"description\": null,\n      \"status\": \"ACTIVE\",\n      \"startDate\": null,\n      \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n      \"createdAt\": \"2026-12-15T08:48:02.670Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.670Z\",\n      \"createdBy\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"memberCount\": 3,\n      \"taskCount\": 0\n    }\n  ]\n}"
             }
           ]
         },
@@ -2762,7 +2762,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Project retrieved successfully\",\n  \"data\": {\n    \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"organizationId\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n    \"name\": \"E2E Website\",\n    \"key\": \"WEB\",\n    \"description\": null,\n    \"status\": \"ACTIVE\",\n    \"startDate\": null,\n    \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n    \"createdAt\": \"2026-12-15T06:39:08.349Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.349Z\",\n    \"createdBy\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"taskCounter\": 0,\n    \"organization\": {\n      \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Studio mxobzgje\",\n      \"slug\": \"e2e-studio-mxobzgje\"\n    },\n    \"labels\": [],\n    \"isOwner\": false,\n    \"memberCount\": 3,\n    \"taskCount\": 0,\n    \"members\": [\n      {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MANAGER\",\n        \"addedAt\": \"2026-12-15T06:39:08.349Z\"\n      },\n      {\n        \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxobzgje@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MEMBER\",\n        \"addedAt\": \"2026-12-15T06:39:08.388Z\"\n      },\n      {\n        \"id\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n        \"name\": \"E2E ben\",\n        \"email\": \"e2e.ben.mxobzgje@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MEMBER\",\n        \"addedAt\": \"2026-12-15T06:39:08.388Z\"\n      }\n    ],\n    \"tasksByStatus\": {\n      \"TODO\": 0,\n      \"IN_PROGRESS\": 0,\n      \"IN_REVIEW\": 0,\n      \"DONE\": 0,\n      \"CANCELLED\": 0\n    },\n    \"sprints\": {\n      \"PLANNED\": 0,\n      \"ACTIVE\": 0,\n      \"COMPLETED\": 0,\n      \"active\": null\n    }\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Project retrieved successfully\",\n  \"data\": {\n    \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n    \"name\": \"E2E Website\",\n    \"key\": \"WEB\",\n    \"description\": null,\n    \"status\": \"ACTIVE\",\n    \"startDate\": null,\n    \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n    \"createdAt\": \"2026-12-15T08:48:02.670Z\",\n    \"updatedAt\": \"2026-12-15T08:48:02.670Z\",\n    \"createdBy\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"taskCounter\": 0,\n    \"organization\": {\n      \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Studio mxogl84d\",\n      \"slug\": \"e2e-studio-mxogl84d\"\n    },\n    \"labels\": [],\n    \"isOwner\": false,\n    \"memberCount\": 3,\n    \"taskCount\": 0,\n    \"members\": [\n      {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MANAGER\",\n        \"addedAt\": \"2026-12-15T08:48:02.670Z\"\n      },\n      {\n        \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxogl84d@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MEMBER\",\n        \"addedAt\": \"2026-12-15T08:48:02.720Z\"\n      },\n      {\n        \"id\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n        \"name\": \"E2E ben\",\n        \"email\": \"e2e.ben.mxogl84d@example.com\",\n        \"avatarUrl\": null,\n        \"role\": \"MEMBER\",\n        \"addedAt\": \"2026-12-15T08:48:02.720Z\"\n      }\n    ],\n    \"tasksByStatus\": {\n      \"TODO\": 0,\n      \"IN_PROGRESS\": 0,\n      \"IN_REVIEW\": 0,\n      \"DONE\": 0,\n      \"CANCELLED\": 0\n    },\n    \"sprints\": {\n      \"PLANNED\": 0,\n      \"ACTIVE\": 0,\n      \"COMPLETED\": 0,\n      \"active\": null\n    }\n  }\n}"
             }
           ]
         },
@@ -2873,7 +2873,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Project updated successfully\",\n  \"data\": {\n    \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"organizationId\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n    \"name\": \"E2E Website\",\n    \"key\": \"WEB\",\n    \"description\": \"E2E project\",\n    \"status\": \"ACTIVE\",\n    \"startDate\": null,\n    \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n    \"createdAt\": \"2026-12-15T06:39:08.349Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.423Z\",\n    \"createdBy\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"memberCount\": 3,\n    \"taskCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Project updated successfully\",\n  \"data\": {\n    \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n    \"name\": \"E2E Website\",\n    \"key\": \"WEB\",\n    \"description\": \"E2E project\",\n    \"status\": \"ACTIVE\",\n    \"startDate\": null,\n    \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n    \"createdAt\": \"2026-12-15T08:48:02.670Z\",\n    \"updatedAt\": \"2026-12-15T08:48:02.776Z\",\n    \"createdBy\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"memberCount\": 3,\n    \"taskCount\": 0\n  }\n}"
             }
           ]
         },
@@ -2986,7 +2986,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"2 member(s) added to the project\",\n  \"data\": {\n    \"added\": [\n      {\n        \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      {\n        \"id\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n        \"name\": \"E2E ben\",\n        \"email\": \"e2e.ben.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    ],\n    \"alreadyMembers\": []\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"2 member(s) added to the project\",\n  \"data\": {\n    \"added\": [\n      {\n        \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      {\n        \"id\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n        \"name\": \"E2E ben\",\n        \"email\": \"e2e.ben.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    ],\n    \"alreadyMembers\": []\n  }\n}"
             }
           ]
         },
@@ -3071,7 +3071,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Project analytics retrieved successfully\",\n  \"meta\": {\n    \"cached\": false\n  },\n  \"data\": {\n    \"project\": {\n      \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"key\": \"WEB\",\n      \"name\": \"E2E Website\",\n      \"status\": \"ACTIVE\"\n    },\n    \"generatedAt\": \"2026-12-15T06:39:08.801Z\",\n    \"tasks\": {\n      \"total\": 8,\n      \"open\": 6,\n      \"overdue\": 0,\n      \"unassignedOpen\": 5,\n      \"completionRate\": 14.3,\n      \"byStatus\": {\n        \"TODO\": 6,\n        \"IN_PROGRESS\": 0,\n        \"IN_REVIEW\": 0,\n        \"DONE\": 1,\n        \"CANCELLED\": 1\n      },\n      \"byPriority\": {\n        \"LOW\": 0,\n        \"MEDIUM\": 7,\n        \"HIGH\": 1,\n        \"URGENT\": 0\n      }\n    },\n    \"storyPoints\": {\n      \"total\": 8,\n      \"completed\": 8,\n      \"remaining\": 0\n    },\n    \"activeSprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\",\n      \"daysLeft\": 15,\n      \"totalTasks\": 1,\n      \"doneTasks\": 1,\n      \"totalPoints\": 8,\n      \"completedPoints\": 8\n    },\n    \"velocity\": {\n      \"lastSprints\": [],\n      \"averagePoints\": 0\n    },\n    \"workload\": [\n      {\n        \"user\": {\n          \"id\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n          \"name\": \"E2E ben\",\n          \"email\": \"e2e.ben.mxobzgje@example.com\",\n          \"avatarUrl\": null\n        },\n        \"openTasks\": 1,\n        \"openPoints\": 0,\n        \"todo\": 1,\n        \"inProgress\": 0,\n        \"inReview\": 0,\n        \"done\": 0\n      },\n      {\n        \"user\": {\n          \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n          \"name\": \"E2E Ava\",\n          \"email\": \"e2e.ava.mxobzgje@example.com\",\n          \"avatarUrl\": null\n        },\n        \"openTasks\": 0,\n        \"openPoints\": 0,\n        \"todo\": 0,\n        \"inProgress\": 0,\n        \"inReview\": 0,\n        \"done\": 1\n      }\n    ]\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Project analytics retrieved successfully\",\n  \"meta\": {\n    \"cached\": false\n  },\n  \"data\": {\n    \"project\": {\n      \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"key\": \"WEB\",\n      \"name\": \"E2E Website\",\n      \"status\": \"ACTIVE\"\n    },\n    \"generatedAt\": \"2026-12-15T08:48:03.200Z\",\n    \"tasks\": {\n      \"total\": 8,\n      \"open\": 6,\n      \"overdue\": 0,\n      \"unassignedOpen\": 5,\n      \"completionRate\": 14.3,\n      \"byStatus\": {\n        \"TODO\": 6,\n        \"IN_PROGRESS\": 0,\n        \"IN_REVIEW\": 0,\n        \"DONE\": 1,\n        \"CANCELLED\": 1\n      },\n      \"byPriority\": {\n        \"LOW\": 0,\n        \"MEDIUM\": 7,\n        \"HIGH\": 1,\n        \"URGENT\": 0\n      }\n    },\n    \"storyPoints\": {\n      \"total\": 8,\n      \"completed\": 8,\n      \"remaining\": 0\n    },\n    \"activeSprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\",\n      \"daysLeft\": 15,\n      \"totalTasks\": 1,\n      \"doneTasks\": 1,\n      \"totalPoints\": 8,\n      \"completedPoints\": 8\n    },\n    \"velocity\": {\n      \"lastSprints\": [],\n      \"averagePoints\": 0\n    },\n    \"workload\": [\n      {\n        \"user\": {\n          \"id\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n          \"name\": \"E2E ben\",\n          \"email\": \"e2e.ben.mxogl84d@example.com\",\n          \"avatarUrl\": null\n        },\n        \"openTasks\": 1,\n        \"openPoints\": 0,\n        \"todo\": 1,\n        \"inProgress\": 0,\n        \"inReview\": 0,\n        \"done\": 0\n      },\n      {\n        \"user\": {\n          \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n          \"name\": \"E2E Ava\",\n          \"email\": \"e2e.ava.mxogl84d@example.com\",\n          \"avatarUrl\": null\n        },\n        \"openTasks\": 0,\n        \"openPoints\": 0,\n        \"todo\": 0,\n        \"inProgress\": 0,\n        \"inReview\": 0,\n        \"done\": 1\n      }\n    ]\n  }\n}"
             }
           ]
         }
@@ -3196,7 +3196,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Label created successfully\",\n  \"data\": {\n    \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"name\": \"frontend\",\n    \"color\": \"#3B82F6\",\n    \"createdAt\": \"2026-12-15T06:39:08.431Z\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Label created successfully\",\n  \"data\": {\n    \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"name\": \"frontend\",\n    \"color\": \"#3B82F6\",\n    \"createdAt\": \"2026-12-15T08:48:02.784Z\"\n  }\n}"
             }
           ]
         },
@@ -3281,7 +3281,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Labels retrieved successfully\",\n  \"data\": [\n    {\n      \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"name\": \"frontend\",\n      \"color\": \"#3B82F6\",\n      \"createdAt\": \"2026-12-15T06:39:08.431Z\",\n      \"taskCount\": 0\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Labels retrieved successfully\",\n  \"data\": [\n    {\n      \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"name\": \"frontend\",\n      \"color\": \"#3B82F6\",\n      \"createdAt\": \"2026-12-15T08:48:02.784Z\",\n      \"taskCount\": 0\n    }\n  ]\n}"
             }
           ]
         }
@@ -3406,7 +3406,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Sprint created successfully\",\n  \"data\": {\n    \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"name\": \"Sprint 1\",\n    \"goal\": \"Ship it\",\n    \"status\": \"PLANNED\",\n    \"startDate\": \"2026-12-16T00:00:00.000Z\",\n    \"endDate\": \"2026-12-30T00:00:00.000Z\",\n    \"startedAt\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.447Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.447Z\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Sprint created successfully\",\n  \"data\": {\n    \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"name\": \"Sprint 1\",\n    \"goal\": \"Ship it\",\n    \"status\": \"PLANNED\",\n    \"startDate\": \"2026-12-16T00:00:00.000Z\",\n    \"endDate\": \"2026-12-30T00:00:00.000Z\",\n    \"startedAt\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.801Z\",\n    \"updatedAt\": \"2026-12-15T08:48:02.801Z\"\n  }\n}"
             }
           ]
         },
@@ -3505,7 +3505,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Sprints retrieved successfully\",\n  \"data\": [\n    {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"name\": \"Sprint 1\",\n      \"goal\": \"Ship the landing page\",\n      \"status\": \"ACTIVE\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\",\n      \"startedAt\": \"2026-12-15T06:39:08.467Z\",\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.447Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.468Z\",\n      \"taskCount\": 0,\n      \"doneCount\": 0,\n      \"totalPoints\": 0,\n      \"completedPoints\": 0\n    },\n    {\n      \"id\": \"cb9c9b1c-d171-473f-9b1d-53ab8f003117\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"name\": \"Sprint 2\",\n      \"goal\": null,\n      \"status\": \"PLANNED\",\n      \"startDate\": \"2026-12-31T00:00:00.000Z\",\n      \"endDate\": \"2027-01-14T00:00:00.000Z\",\n      \"startedAt\": null,\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.455Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.455Z\",\n      \"taskCount\": 0,\n      \"doneCount\": 0,\n      \"totalPoints\": 0,\n      \"completedPoints\": 0\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Sprints retrieved successfully\",\n  \"data\": [\n    {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"name\": \"Sprint 1\",\n      \"goal\": \"Ship the landing page\",\n      \"status\": \"ACTIVE\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\",\n      \"startedAt\": \"2026-12-15T08:48:02.822Z\",\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.801Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.822Z\",\n      \"taskCount\": 0,\n      \"doneCount\": 0,\n      \"totalPoints\": 0,\n      \"completedPoints\": 0\n    },\n    {\n      \"id\": \"082de195-63f3-4df6-a608-0348a22a5390\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"name\": \"Sprint 2\",\n      \"goal\": null,\n      \"status\": \"PLANNED\",\n      \"startDate\": \"2026-12-31T00:00:00.000Z\",\n      \"endDate\": \"2027-01-14T00:00:00.000Z\",\n      \"startedAt\": null,\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.808Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.808Z\",\n      \"taskCount\": 0,\n      \"doneCount\": 0,\n      \"totalPoints\": 0,\n      \"completedPoints\": 0\n    }\n  ]\n}"
             }
           ]
         },
@@ -3616,7 +3616,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Sprint updated successfully\",\n  \"data\": {\n    \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"name\": \"Sprint 1\",\n    \"goal\": \"Ship the landing page\",\n    \"status\": \"PLANNED\",\n    \"startDate\": \"2026-12-16T00:00:00.000Z\",\n    \"endDate\": \"2026-12-30T00:00:00.000Z\",\n    \"startedAt\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.447Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.461Z\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Sprint updated successfully\",\n  \"data\": {\n    \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"name\": \"Sprint 1\",\n    \"goal\": \"Ship the landing page\",\n    \"status\": \"PLANNED\",\n    \"startDate\": \"2026-12-16T00:00:00.000Z\",\n    \"endDate\": \"2026-12-30T00:00:00.000Z\",\n    \"startedAt\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.801Z\",\n    \"updatedAt\": \"2026-12-15T08:48:02.815Z\"\n  }\n}"
             }
           ]
         },
@@ -3701,7 +3701,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Sprint started\",\n  \"data\": {\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"name\": \"Sprint 1\",\n      \"goal\": \"Ship the landing page\",\n      \"status\": \"ACTIVE\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\",\n      \"startedAt\": \"2026-12-15T06:39:08.467Z\",\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.447Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.468Z\"\n    },\n    \"notifiedAssignees\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Sprint started\",\n  \"data\": {\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"name\": \"Sprint 1\",\n      \"goal\": \"Ship the landing page\",\n      \"status\": \"ACTIVE\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\",\n      \"startedAt\": \"2026-12-15T08:48:02.822Z\",\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.801Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.822Z\"\n    },\n    \"notifiedAssignees\": 0\n  }\n}"
             }
           ]
         }
@@ -3826,7 +3826,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 created successfully\",\n  \"data\": {\n    \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 5,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.489Z\",\n    \"assignee\": {\n      \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 0,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 created successfully\",\n  \"data\": {\n    \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 5,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n    \"updatedAt\": \"2026-12-15T08:48:02.846Z\",\n    \"assignee\": {\n      \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 0,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
             }
           ]
         },
@@ -3945,7 +3945,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 created successfully\",\n  \"data\": {\n    \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 5,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.489Z\",\n    \"assignee\": {\n      \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 0,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 created successfully\",\n  \"data\": {\n    \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 5,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n    \"updatedAt\": \"2026-12-15T08:48:02.846Z\",\n    \"assignee\": {\n      \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 0,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
             }
           ]
         },
@@ -4172,7 +4172,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Tasks retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 2,\n    \"total\": 7,\n    \"totalPages\": 4\n  },\n  \"data\": [\n    {\n      \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"number\": 1,\n      \"title\": \"Build the hero section\",\n      \"description\": null,\n      \"status\": \"TODO\",\n      \"priority\": \"HIGH\",\n      \"position\": 1000,\n      \"estimate\": 5,\n      \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n      \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"parentId\": null,\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.489Z\",\n      \"assignee\": {\n        \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"reporter\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"sprint\": {\n        \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n        \"name\": \"Sprint 1\",\n        \"status\": \"ACTIVE\"\n      },\n      \"key\": \"WEB-1\",\n      \"overdue\": false,\n      \"labels\": [\n        {\n          \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n          \"name\": \"frontend\",\n          \"color\": \"#3B82F6\"\n        }\n      ],\n      \"subtaskCount\": 1,\n      \"commentCount\": 0,\n      \"attachmentCount\": 0\n    },\n    {\n      \"id\": \"8d846539-b81e-4b87-9508-dfdd535aee1e\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"number\": 2,\n      \"title\": \"Parallel 1\",\n      \"description\": null,\n      \"status\": \"TODO\",\n      \"priority\": \"MEDIUM\",\n      \"position\": 1000,\n      \"estimate\": null,\n      \"dueDate\": null,\n      \"sprintId\": null,\n      \"parentId\": null,\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.526Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.526Z\",\n      \"assignee\": null,\n      \"reporter\": {\n        \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"sprint\": null,\n      \"key\": \"WEB-2\",\n      \"overdue\": false,\n      \"labels\": [],\n      \"subtaskCount\": 0,\n      \"commentCount\": 0,\n      \"attachmentCount\": 0\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Tasks retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 2,\n    \"total\": 7,\n    \"totalPages\": 4\n  },\n  \"data\": [\n    {\n      \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"number\": 1,\n      \"title\": \"Build the hero section\",\n      \"description\": null,\n      \"status\": \"TODO\",\n      \"priority\": \"HIGH\",\n      \"position\": 1000,\n      \"estimate\": 5,\n      \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n      \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"parentId\": null,\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.846Z\",\n      \"assignee\": {\n        \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"reporter\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"sprint\": {\n        \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n        \"name\": \"Sprint 1\",\n        \"status\": \"ACTIVE\"\n      },\n      \"key\": \"WEB-1\",\n      \"overdue\": false,\n      \"labels\": [\n        {\n          \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n          \"name\": \"frontend\",\n          \"color\": \"#3B82F6\"\n        }\n      ],\n      \"subtaskCount\": 1,\n      \"commentCount\": 0,\n      \"attachmentCount\": 0\n    },\n    {\n      \"id\": \"74ee6704-bba8-44dd-bf71-fda494ba640f\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"number\": 2,\n      \"title\": \"Parallel 2\",\n      \"description\": null,\n      \"status\": \"TODO\",\n      \"priority\": \"MEDIUM\",\n      \"position\": 1000,\n      \"estimate\": null,\n      \"dueDate\": null,\n      \"sprintId\": null,\n      \"parentId\": null,\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.879Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.879Z\",\n      \"assignee\": null,\n      \"reporter\": {\n        \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"sprint\": null,\n      \"key\": \"WEB-2\",\n      \"overdue\": false,\n      \"labels\": [],\n      \"subtaskCount\": 0,\n      \"commentCount\": 0,\n      \"attachmentCount\": 0\n    }\n  ]\n}"
             }
           ]
         },
@@ -4271,7 +4271,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Board retrieved successfully\",\n  \"data\": {\n    \"project\": {\n      \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"key\": \"WEB\",\n      \"name\": \"E2E Website\"\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"goal\": \"Ship the landing page\",\n      \"status\": \"ACTIVE\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\"\n    },\n    \"columns\": [\n      {\n        \"status\": \"TODO\",\n        \"count\": 1,\n        \"points\": 5,\n        \"tasks\": [\n          {\n            \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n            \"number\": 1,\n            \"title\": \"Build the hero section\",\n            \"status\": \"TODO\",\n            \"priority\": \"HIGH\",\n            \"position\": 1000,\n            \"estimate\": 5,\n            \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n            \"assignee\": {\n              \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n              \"name\": \"E2E Ava\",\n              \"email\": \"e2e.ava.mxobzgje@example.com\",\n              \"avatarUrl\": null\n            },\n            \"key\": \"WEB-1\",\n            \"overdue\": false,\n            \"labels\": [\n              {\n                \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n                \"name\": \"frontend\",\n                \"color\": \"#3B82F6\"\n              }\n            ],\n            \"subtaskProgress\": {\n              \"done\": 0,\n              \"total\": 1\n            },\n            \"commentCount\": 0\n          }\n        ]\n      },\n      {\n        \"status\": \"IN_PROGRESS\",\n        \"count\": 0,\n        \"points\": 0,\n        \"tasks\": []\n      },\n      {\n        \"status\": \"IN_REVIEW\",\n        \"count\": 0,\n        \"points\": 0,\n        \"tasks\": []\n      }\n    ]\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Board retrieved successfully\",\n  \"data\": {\n    \"project\": {\n      \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"key\": \"WEB\",\n      \"name\": \"E2E Website\"\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"goal\": \"Ship the landing page\",\n      \"status\": \"ACTIVE\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\"\n    },\n    \"columns\": [\n      {\n        \"status\": \"TODO\",\n        \"count\": 1,\n        \"points\": 5,\n        \"tasks\": [\n          {\n            \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n            \"number\": 1,\n            \"title\": \"Build the hero section\",\n            \"status\": \"TODO\",\n            \"priority\": \"HIGH\",\n            \"position\": 1000,\n            \"estimate\": 5,\n            \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n            \"assignee\": {\n              \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n              \"name\": \"E2E Ava\",\n              \"email\": \"e2e.ava.mxogl84d@example.com\",\n              \"avatarUrl\": null\n            },\n            \"key\": \"WEB-1\",\n            \"overdue\": false,\n            \"labels\": [\n              {\n                \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n                \"name\": \"frontend\",\n                \"color\": \"#3B82F6\"\n              }\n            ],\n            \"subtaskProgress\": {\n              \"done\": 0,\n              \"total\": 1\n            },\n            \"commentCount\": 0\n          }\n        ]\n      },\n      {\n        \"status\": \"IN_PROGRESS\",\n        \"count\": 0,\n        \"points\": 0,\n        \"tasks\": []\n      },\n      {\n        \"status\": \"IN_REVIEW\",\n        \"count\": 0,\n        \"points\": 0,\n        \"tasks\": []\n      }\n    ]\n  }\n}"
             }
           ]
         },
@@ -4442,7 +4442,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Your assigned tasks\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"number\": 1,\n      \"title\": \"Build the hero section\",\n      \"description\": null,\n      \"status\": \"TODO\",\n      \"priority\": \"HIGH\",\n      \"position\": 1000,\n      \"estimate\": 5,\n      \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n      \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"parentId\": null,\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n      \"updatedAt\": \"2026-12-15T06:39:08.489Z\",\n      \"assignee\": {\n        \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"reporter\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"sprint\": {\n        \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n        \"name\": \"Sprint 1\",\n        \"status\": \"ACTIVE\"\n      },\n      \"key\": \"WEB-1\",\n      \"overdue\": false,\n      \"labels\": [\n        {\n          \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n          \"name\": \"frontend\",\n          \"color\": \"#3B82F6\"\n        }\n      ],\n      \"subtaskCount\": 1,\n      \"commentCount\": 0,\n      \"attachmentCount\": 0,\n      \"project\": {\n        \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n        \"key\": \"WEB\",\n        \"name\": \"E2E Website\"\n      },\n      \"organizationId\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\"\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Your assigned tasks\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"number\": 1,\n      \"title\": \"Build the hero section\",\n      \"description\": null,\n      \"status\": \"TODO\",\n      \"priority\": \"HIGH\",\n      \"position\": 1000,\n      \"estimate\": 5,\n      \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n      \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"parentId\": null,\n      \"completedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n      \"updatedAt\": \"2026-12-15T08:48:02.846Z\",\n      \"assignee\": {\n        \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"reporter\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"sprint\": {\n        \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n        \"name\": \"Sprint 1\",\n        \"status\": \"ACTIVE\"\n      },\n      \"key\": \"WEB-1\",\n      \"overdue\": false,\n      \"labels\": [\n        {\n          \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n          \"name\": \"frontend\",\n          \"color\": \"#3B82F6\"\n        }\n      ],\n      \"subtaskCount\": 1,\n      \"commentCount\": 0,\n      \"attachmentCount\": 0,\n      \"project\": {\n        \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n        \"key\": \"WEB\",\n        \"name\": \"E2E Website\"\n      },\n      \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\"\n    }\n  ]\n}"
             }
           ]
         },
@@ -4525,7 +4525,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task retrieved successfully\",\n  \"data\": {\n    \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 5,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.489Z\",\n    \"assignee\": {\n      \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0,\n    \"parent\": null,\n    \"subtasks\": [\n      {\n        \"id\": \"6aebfc75-4a7c-401c-939d-01ed25c8ba11\",\n        \"number\": 7,\n        \"title\": \"Export assets\",\n        \"status\": \"TODO\",\n        \"priority\": \"MEDIUM\",\n        \"estimate\": null,\n        \"dueDate\": null,\n        \"assignee\": null,\n        \"key\": \"WEB-7\",\n        \"overdue\": false\n      }\n    ],\n    \"subtaskProgress\": {\n      \"done\": 0,\n      \"total\": 1\n    }\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task retrieved successfully\",\n  \"data\": {\n    \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 5,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n    \"updatedAt\": \"2026-12-15T08:48:02.846Z\",\n    \"assignee\": {\n      \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0,\n    \"parent\": null,\n    \"subtasks\": [\n      {\n        \"id\": \"740b94c6-226d-4661-9862-d96d3d8f9ac6\",\n        \"number\": 7,\n        \"title\": \"Export assets\",\n        \"status\": \"TODO\",\n        \"priority\": \"MEDIUM\",\n        \"estimate\": null,\n        \"dueDate\": null,\n        \"assignee\": null,\n        \"key\": \"WEB-7\",\n        \"overdue\": false\n      }\n    ],\n    \"subtaskProgress\": {\n      \"done\": 0,\n      \"total\": 1\n    }\n  }\n}"
             }
           ]
         },
@@ -4636,7 +4636,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task updated successfully\",\n  \"data\": {\n    \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 8,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.623Z\",\n    \"assignee\": {\n      \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task updated successfully\",\n  \"data\": {\n    \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 8,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n    \"updatedAt\": \"2026-12-15T08:48:03.010Z\",\n    \"assignee\": {\n      \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
             }
           ]
         },
@@ -4749,7 +4749,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 moved to IN_PROGRESS\",\n  \"data\": {\n    \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"IN_PROGRESS\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 8,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.645Z\",\n    \"assignee\": {\n      \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 moved to IN_PROGRESS\",\n  \"data\": {\n    \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"IN_PROGRESS\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 8,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n    \"updatedAt\": \"2026-12-15T08:48:03.033Z\",\n    \"assignee\": {\n      \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
             }
           ]
         },
@@ -4862,7 +4862,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 moved to IN_PROGRESS\",\n  \"data\": {\n    \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"IN_PROGRESS\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 8,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.645Z\",\n    \"assignee\": {\n      \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 moved to IN_PROGRESS\",\n  \"data\": {\n    \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"IN_PROGRESS\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 8,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n    \"updatedAt\": \"2026-12-15T08:48:03.033Z\",\n    \"assignee\": {\n      \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
             }
           ]
         },
@@ -5032,7 +5032,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 moved to IN_PROGRESS\",\n  \"data\": {\n    \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"IN_PROGRESS\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 8,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.489Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.645Z\",\n    \"assignee\": {\n      \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-1 moved to IN_PROGRESS\",\n  \"data\": {\n    \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 1,\n    \"title\": \"Build the hero section\",\n    \"description\": null,\n    \"status\": \"IN_PROGRESS\",\n    \"priority\": \"HIGH\",\n    \"position\": 1000,\n    \"estimate\": 8,\n    \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n    \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.846Z\",\n    \"updatedAt\": \"2026-12-15T08:48:03.033Z\",\n    \"assignee\": {\n      \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-1\",\n    \"overdue\": false,\n    \"labels\": [\n      {\n        \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n        \"name\": \"frontend\",\n        \"color\": \"#3B82F6\"\n      }\n    ],\n    \"subtaskCount\": 1,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
             }
           ]
         },
@@ -5145,7 +5145,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-8 assigned to E2E ben\",\n  \"data\": {\n    \"id\": \"e5ee4727-9bed-4d7e-999a-b686f8ce4716\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 8,\n    \"title\": \"Write the copy\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"MEDIUM\",\n    \"position\": 1000,\n    \"estimate\": null,\n    \"dueDate\": null,\n    \"sprintId\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.693Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.706Z\",\n    \"assignee\": {\n      \"id\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n      \"name\": \"E2E ben\",\n      \"email\": \"e2e.ben.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-8\",\n    \"overdue\": false,\n    \"labels\": [],\n    \"subtaskCount\": 0,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-8 assigned to E2E ben\",\n  \"data\": {\n    \"id\": \"73d323af-f953-4d37-83b6-d1251770277e\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 8,\n    \"title\": \"Write the copy\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"MEDIUM\",\n    \"position\": 1000,\n    \"estimate\": null,\n    \"dueDate\": null,\n    \"sprintId\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:03.084Z\",\n    \"updatedAt\": \"2026-12-15T08:48:03.097Z\",\n    \"assignee\": {\n      \"id\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n      \"name\": \"E2E ben\",\n      \"email\": \"e2e.ben.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"name\": \"Sprint 1\",\n      \"status\": \"ACTIVE\"\n    },\n    \"key\": \"WEB-8\",\n    \"overdue\": false,\n    \"labels\": [],\n    \"subtaskCount\": 0,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
             }
           ]
         },
@@ -5258,7 +5258,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-8 moved\",\n  \"data\": {\n    \"id\": \"e5ee4727-9bed-4d7e-999a-b686f8ce4716\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"number\": 8,\n    \"title\": \"Write the copy\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"MEDIUM\",\n    \"position\": 6000,\n    \"estimate\": null,\n    \"dueDate\": null,\n    \"sprintId\": null,\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.693Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.716Z\",\n    \"assignee\": {\n      \"id\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n      \"name\": \"E2E ben\",\n      \"email\": \"e2e.ben.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": null,\n    \"key\": \"WEB-8\",\n    \"overdue\": false,\n    \"labels\": [],\n    \"subtaskCount\": 0,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-8 moved\",\n  \"data\": {\n    \"id\": \"73d323af-f953-4d37-83b6-d1251770277e\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"number\": 8,\n    \"title\": \"Write the copy\",\n    \"description\": null,\n    \"status\": \"TODO\",\n    \"priority\": \"MEDIUM\",\n    \"position\": 6000,\n    \"estimate\": null,\n    \"dueDate\": null,\n    \"sprintId\": null,\n    \"parentId\": null,\n    \"completedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:03.084Z\",\n    \"updatedAt\": \"2026-12-15T08:48:03.109Z\",\n    \"assignee\": {\n      \"id\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n      \"name\": \"E2E ben\",\n      \"email\": \"e2e.ben.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"reporter\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"sprint\": null,\n    \"key\": \"WEB-8\",\n    \"overdue\": false,\n    \"labels\": [],\n    \"subtaskCount\": 0,\n    \"commentCount\": 0,\n    \"attachmentCount\": 0\n  }\n}"
             }
           ]
         },
@@ -5377,7 +5377,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task activity retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 5,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"6f58d235-cd35-41e2-883c-dfa213da0307\",\n      \"action\": \"TASK_STATUS_CHANGED\",\n      \"entityType\": \"TASK\",\n      \"entityId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n      \"metadata\": {\n        \"key\": \"WEB-1\",\n        \"note\": null,\n        \"after\": {\n          \"status\": \"DONE\"\n        },\n        \"before\": {\n          \"status\": \"IN_REVIEW\"\n        }\n      },\n      \"createdAt\": \"2026-12-15T06:39:08.684Z\",\n      \"actor\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    {\n      \"id\": \"2e7971c6-6c4f-4a90-bad5-b479c778397b\",\n      \"action\": \"TASK_STATUS_CHANGED\",\n      \"entityType\": \"TASK\",\n      \"entityId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n      \"metadata\": {\n        \"key\": \"WEB-1\",\n        \"note\": null,\n        \"after\": {\n          \"status\": \"IN_REVIEW\"\n        },\n        \"before\": {\n          \"status\": \"IN_PROGRESS\"\n        }\n      },\n      \"createdAt\": \"2026-12-15T06:39:08.657Z\",\n      \"actor\": {\n        \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    {\n      \"id\": \"5aaa0501-badc-4805-bc01-e512a589aecc\",\n      \"action\": \"TASK_STATUS_CHANGED\",\n      \"entityType\": \"TASK\",\n      \"entityId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n      \"metadata\": {\n        \"key\": \"WEB-1\",\n        \"note\": null,\n        \"after\": {\n          \"status\": \"IN_PROGRESS\"\n        },\n        \"before\": {\n          \"status\": \"TODO\"\n        }\n      },\n      \"createdAt\": \"2026-12-15T06:39:08.646Z\",\n      \"actor\": {\n        \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task activity retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 5,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"e7c7850a-cd08-4ee6-b147-26fb2448505d\",\n      \"action\": \"TASK_STATUS_CHANGED\",\n      \"entityType\": \"TASK\",\n      \"entityId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n      \"metadata\": {\n        \"key\": \"WEB-1\",\n        \"note\": null,\n        \"after\": {\n          \"status\": \"DONE\"\n        },\n        \"before\": {\n          \"status\": \"IN_REVIEW\"\n        }\n      },\n      \"createdAt\": \"2026-12-15T08:48:03.074Z\",\n      \"actor\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    {\n      \"id\": \"950789a9-6849-456a-806b-44086713b18a\",\n      \"action\": \"TASK_STATUS_CHANGED\",\n      \"entityType\": \"TASK\",\n      \"entityId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n      \"metadata\": {\n        \"key\": \"WEB-1\",\n        \"note\": null,\n        \"after\": {\n          \"status\": \"IN_REVIEW\"\n        },\n        \"before\": {\n          \"status\": \"IN_PROGRESS\"\n        }\n      },\n      \"createdAt\": \"2026-12-15T08:48:03.045Z\",\n      \"actor\": {\n        \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    {\n      \"id\": \"30f28981-f321-45f3-94ab-2b700e687303\",\n      \"action\": \"TASK_STATUS_CHANGED\",\n      \"entityType\": \"TASK\",\n      \"entityId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n      \"metadata\": {\n        \"key\": \"WEB-1\",\n        \"note\": null,\n        \"after\": {\n          \"status\": \"IN_PROGRESS\"\n        },\n        \"before\": {\n          \"status\": \"TODO\"\n        }\n      },\n      \"createdAt\": \"2026-12-15T08:48:03.034Z\",\n      \"actor\": {\n        \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n        \"name\": \"E2E Ava\",\n        \"email\": \"e2e.ava.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
             }
           ]
         }
@@ -5502,7 +5502,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Comment added\",\n  \"data\": {\n    \"id\": \"f6626345-ec0c-4a68-8147-4c7580b63188\",\n    \"taskId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"body\": \"Great work!\",\n    \"editedAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.744Z\",\n    \"author\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"mentionedUserIds\": [\n      \"26aa8939-d547-4779-b82c-6ff48f54c3b3\"\n    ]\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Comment added\",\n  \"data\": {\n    \"id\": \"0529ff3e-a06d-467e-9db8-f006a750a9e3\",\n    \"taskId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"body\": \"Great work!\",\n    \"editedAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:03.140Z\",\n    \"author\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"mentionedUserIds\": [\n      \"41b6e0f9-0594-4cca-997a-d545d71ca16a\"\n    ]\n  }\n}"
             }
           ]
         },
@@ -5621,7 +5621,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Comments retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"f6626345-ec0c-4a68-8147-4c7580b63188\",\n      \"taskId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n      \"body\": \"Great work!\",\n      \"editedAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.744Z\",\n      \"author\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Comments retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"0529ff3e-a06d-467e-9db8-f006a750a9e3\",\n      \"taskId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n      \"body\": \"Great work!\",\n      \"editedAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:03.140Z\",\n      \"author\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
             }
           ]
         },
@@ -5732,7 +5732,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Comment updated\",\n  \"data\": {\n    \"id\": \"f6626345-ec0c-4a68-8147-4c7580b63188\",\n    \"taskId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n    \"body\": \"Great work, thanks!\",\n    \"editedAt\": \"2026-12-15T06:39:08.757Z\",\n    \"createdAt\": \"2026-12-15T06:39:08.744Z\",\n    \"author\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    }\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Comment updated\",\n  \"data\": {\n    \"id\": \"0529ff3e-a06d-467e-9db8-f006a750a9e3\",\n    \"taskId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n    \"body\": \"Great work, thanks!\",\n    \"editedAt\": \"2026-12-15T08:48:03.155Z\",\n    \"createdAt\": \"2026-12-15T08:48:03.140Z\",\n    \"author\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    }\n  }\n}"
             }
           ]
         }
@@ -6014,7 +6014,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Notifications retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 4,\n    \"totalPages\": 1,\n    \"unreadCount\": 4\n  },\n  \"data\": [\n    {\n      \"id\": \"c862bc4c-dfd8-4a13-b1f4-5eba5c064eda\",\n      \"type\": \"COMMENT_MENTION\",\n      \"title\": \"E2E manager mentioned you on WEB-1\",\n      \"message\": \"Great work!\",\n      \"data\": {\n        \"taskId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n        \"commentId\": \"f6626345-ec0c-4a68-8147-4c7580b63188\",\n        \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\"\n      },\n      \"readAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.746Z\"\n    },\n    {\n      \"id\": \"68dc112a-bba6-480a-aace-404548807e3a\",\n      \"type\": \"TASK_STATUS_CHANGED\",\n      \"title\": \"WEB-1 moved to DONE\",\n      \"message\": \"\\\"Build the hero section\\\" moved from IN_REVIEW to DONE\",\n      \"data\": {\n        \"to\": \"DONE\",\n        \"from\": \"IN_REVIEW\",\n        \"taskId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n        \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\"\n      },\n      \"readAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.684Z\"\n    },\n    {\n      \"id\": \"ed3e73cf-cd36-4724-8c8b-096adf56a3ee\",\n      \"type\": \"TASK_ASSIGNED\",\n      \"title\": \"WEB-1 was assigned to you\",\n      \"message\": \"You were assigned \\\"Build the hero section\\\" in E2E Website.\",\n      \"data\": {\n        \"taskId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n        \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\"\n      },\n      \"readAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.497Z\"\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Notifications retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 4,\n    \"totalPages\": 1,\n    \"unreadCount\": 4\n  },\n  \"data\": [\n    {\n      \"id\": \"8961c047-2065-47c9-9430-14a56d82e830\",\n      \"type\": \"COMMENT_MENTION\",\n      \"title\": \"E2E manager mentioned you on WEB-1\",\n      \"message\": \"Great work!\",\n      \"data\": {\n        \"taskId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n        \"commentId\": \"0529ff3e-a06d-467e-9db8-f006a750a9e3\",\n        \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\"\n      },\n      \"readAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:03.142Z\"\n    },\n    {\n      \"id\": \"081aad7e-5051-4fc0-b369-5bafd5761b6a\",\n      \"type\": \"TASK_STATUS_CHANGED\",\n      \"title\": \"WEB-1 moved to DONE\",\n      \"message\": \"\\\"Build the hero section\\\" moved from IN_REVIEW to DONE\",\n      \"data\": {\n        \"to\": \"DONE\",\n        \"from\": \"IN_REVIEW\",\n        \"taskId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n        \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\"\n      },\n      \"readAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:03.075Z\"\n    },\n    {\n      \"id\": \"77bc312a-09e3-4509-9229-56b10dd4e294\",\n      \"type\": \"TASK_ASSIGNED\",\n      \"title\": \"WEB-1 was assigned to you\",\n      \"message\": \"You were assigned \\\"Build the hero section\\\" in E2E Website.\",\n      \"data\": {\n        \"taskId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n        \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\"\n      },\n      \"readAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.854Z\"\n    }\n  ]\n}"
             }
           ]
         },
@@ -6099,7 +6099,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Notification marked as read\",\n  \"data\": {\n    \"id\": \"c862bc4c-dfd8-4a13-b1f4-5eba5c064eda\",\n    \"type\": \"COMMENT_MENTION\",\n    \"title\": \"E2E manager mentioned you on WEB-1\",\n    \"message\": \"Great work!\",\n    \"data\": {\n      \"taskId\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n      \"commentId\": \"f6626345-ec0c-4a68-8147-4c7580b63188\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\"\n    },\n    \"readAt\": \"2026-12-15T06:39:08.784Z\",\n    \"createdAt\": \"2026-12-15T06:39:08.746Z\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Notification marked as read\",\n  \"data\": {\n    \"id\": \"8961c047-2065-47c9-9430-14a56d82e830\",\n    \"type\": \"COMMENT_MENTION\",\n    \"title\": \"E2E manager mentioned you on WEB-1\",\n    \"message\": \"Great work!\",\n    \"data\": {\n      \"taskId\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n      \"commentId\": \"0529ff3e-a06d-467e-9db8-f006a750a9e3\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\"\n    },\n    \"readAt\": \"2026-12-15T08:48:03.183Z\",\n    \"createdAt\": \"2026-12-15T08:48:03.142Z\"\n  }\n}"
             }
           ]
         },
@@ -6303,7 +6303,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"0 project(s) and 1 task(s) found\",\n  \"data\": {\n    \"query\": \"hero\",\n    \"type\": \"all\",\n    \"projects\": {\n      \"total\": 0,\n      \"items\": []\n    },\n    \"tasks\": {\n      \"total\": 1,\n      \"items\": [\n        {\n          \"id\": \"2851748f-0ffd-44d5-8dc3-391d8e9af88c\",\n          \"number\": 1,\n          \"title\": \"Build the hero section\",\n          \"status\": \"DONE\",\n          \"priority\": \"HIGH\",\n          \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n          \"project\": {\n            \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n            \"key\": \"WEB\",\n            \"name\": \"E2E Website\"\n          },\n          \"assignee\": {\n            \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n            \"name\": \"E2E Ava\",\n            \"email\": \"e2e.ava.mxobzgje@example.com\",\n            \"avatarUrl\": null\n          },\n          \"key\": \"WEB-1\",\n          \"overdue\": false\n        }\n      ]\n    }\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"0 project(s) and 1 task(s) found\",\n  \"data\": {\n    \"query\": \"hero\",\n    \"type\": \"all\",\n    \"projects\": {\n      \"total\": 0,\n      \"items\": []\n    },\n    \"tasks\": {\n      \"total\": 1,\n      \"items\": [\n        {\n          \"id\": \"d3663686-8a2b-4c2f-b1bf-6de114e3a0e5\",\n          \"number\": 1,\n          \"title\": \"Build the hero section\",\n          \"status\": \"DONE\",\n          \"priority\": \"HIGH\",\n          \"dueDate\": \"2026-12-24T00:00:00.000Z\",\n          \"project\": {\n            \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n            \"key\": \"WEB\",\n            \"name\": \"E2E Website\"\n          },\n          \"assignee\": {\n            \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n            \"name\": \"E2E Ava\",\n            \"email\": \"e2e.ava.mxogl84d@example.com\",\n            \"avatarUrl\": null\n          },\n          \"key\": \"WEB-1\",\n          \"overdue\": false\n        }\n      ]\n    }\n  }\n}"
             }
           ]
         },
@@ -6388,7 +6388,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Organization analytics retrieved successfully\",\n  \"meta\": {\n    \"cached\": false\n  },\n  \"data\": {\n    \"organization\": {\n      \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Studio mxobzgje\",\n      \"slug\": \"e2e-studio-mxobzgje\"\n    },\n    \"generatedAt\": \"2026-12-15T06:39:08.812Z\",\n    \"plan\": {\n      \"current\": \"FREE\",\n      \"planExpiresAt\": null,\n      \"activeProjects\": {\n        \"used\": 3,\n        \"limit\": 3\n      },\n      \"seats\": {\n        \"used\": 3,\n        \"pendingInvitations\": 2,\n        \"limit\": 5\n      }\n    },\n    \"projects\": {\n      \"total\": 3,\n      \"active\": 3,\n      \"archived\": 0,\n      \"list\": [\n        {\n          \"id\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n          \"name\": \"E2E Website\",\n          \"key\": \"WEB\",\n          \"status\": \"ACTIVE\",\n          \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n          \"totalTasks\": 8,\n          \"openTasks\": 6,\n          \"doneTasks\": 1,\n          \"completionRate\": 14.3\n        },\n        {\n          \"id\": \"83a73713-ce3e-425c-a409-00b11de360fc\",\n          \"name\": \"E2E Mobile\",\n          \"key\": \"MOB\",\n          \"status\": \"ACTIVE\",\n          \"dueDate\": null,\n          \"totalTasks\": 0,\n          \"openTasks\": 0,\n          \"doneTasks\": 0,\n          \"completionRate\": 0\n        },\n        {\n          \"id\": \"949d68ec-a92d-413f-9407-64ca24037913\",\n          \"name\": \"E2E Archive\",\n          \"key\": \"ARC\",\n          \"status\": \"ACTIVE\",\n          \"dueDate\": null,\n          \"totalTasks\": 0,\n          \"openTasks\": 0,\n          \"doneTasks\": 0,\n          \"completionRate\": 0\n        }\n      ]\n    },\n    \"tasks\": {\n      \"total\": 8,\n      \"open\": 6,\n      \"overdue\": 0,\n      \"unassignedOpen\": 5,\n      \"completionRate\": 14.3,\n      \"byStatus\": {\n        \"TODO\": 6,\n        \"IN_PROGRESS\": 0,\n        \"IN_REVIEW\": 0,\n        \"DONE\": 1,\n        \"CANCELLED\": 1\n      }\n    },\n    \"storyPoints\": {\n      \"total\": 8,\n      \"completed\": 8,\n      \"remaining\": 0\n    },\n    \"topContributors\": {\n      \"periodDays\": 30,\n      \"users\": [\n        {\n          \"user\": {\n            \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n            \"name\": \"E2E Ava\",\n            \"email\": \"e2e.ava.mxobzgje@example.com\",\n            \"avatarUrl\": null\n          },\n          \"completedTasks\": 1,\n          \"completedPoints\": 8\n        }\n      ]\n    },\n    \"completionTrend\": {\n      \"periodDays\": 30,\n      \"totalCreated\": 8,\n      \"totalCompleted\": 1,\n      \"days\": [\n        {\n          \"date\": \"2026-11-16\",\n          \"created\": 0,\n          \"completed\": 0\n        },\n        {\n          \"date\": \"2026-11-17\",\n          \"created\": 0,\n          \"completed\": 0\n        },\n        {\n          \"date\": \"2026-11-18\",\n          \"created\": 0,\n          \"completed\": 0\n        }\n      ]\n    }\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Organization analytics retrieved successfully\",\n  \"meta\": {\n    \"cached\": false\n  },\n  \"data\": {\n    \"organization\": {\n      \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Studio mxogl84d\",\n      \"slug\": \"e2e-studio-mxogl84d\"\n    },\n    \"generatedAt\": \"2026-12-15T08:48:03.230Z\",\n    \"plan\": {\n      \"current\": \"FREE\",\n      \"planExpiresAt\": null,\n      \"activeProjects\": {\n        \"used\": 3,\n        \"limit\": 3\n      },\n      \"seats\": {\n        \"used\": 3,\n        \"pendingInvitations\": 2,\n        \"limit\": 5\n      }\n    },\n    \"projects\": {\n      \"total\": 3,\n      \"active\": 3,\n      \"archived\": 0,\n      \"list\": [\n        {\n          \"id\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n          \"name\": \"E2E Website\",\n          \"key\": \"WEB\",\n          \"status\": \"ACTIVE\",\n          \"dueDate\": \"2027-03-31T00:00:00.000Z\",\n          \"totalTasks\": 8,\n          \"openTasks\": 6,\n          \"doneTasks\": 1,\n          \"completionRate\": 14.3\n        },\n        {\n          \"id\": \"faff7acc-e67c-4a8d-b70f-6a7de9a9ac2e\",\n          \"name\": \"E2E Mobile\",\n          \"key\": \"MOB\",\n          \"status\": \"ACTIVE\",\n          \"dueDate\": null,\n          \"totalTasks\": 0,\n          \"openTasks\": 0,\n          \"doneTasks\": 0,\n          \"completionRate\": 0\n        },\n        {\n          \"id\": \"c27cdd39-0f09-4765-9248-c1bb0d9c1d11\",\n          \"name\": \"E2E Archive\",\n          \"key\": \"ARC\",\n          \"status\": \"ACTIVE\",\n          \"dueDate\": null,\n          \"totalTasks\": 0,\n          \"openTasks\": 0,\n          \"doneTasks\": 0,\n          \"completionRate\": 0\n        }\n      ]\n    },\n    \"tasks\": {\n      \"total\": 8,\n      \"open\": 6,\n      \"overdue\": 0,\n      \"unassignedOpen\": 5,\n      \"completionRate\": 14.3,\n      \"byStatus\": {\n        \"TODO\": 6,\n        \"IN_PROGRESS\": 0,\n        \"IN_REVIEW\": 0,\n        \"DONE\": 1,\n        \"CANCELLED\": 1\n      }\n    },\n    \"storyPoints\": {\n      \"total\": 8,\n      \"completed\": 8,\n      \"remaining\": 0\n    },\n    \"topContributors\": {\n      \"periodDays\": 30,\n      \"users\": [\n        {\n          \"user\": {\n            \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n            \"name\": \"E2E Ava\",\n            \"email\": \"e2e.ava.mxogl84d@example.com\",\n            \"avatarUrl\": null\n          },\n          \"completedTasks\": 1,\n          \"completedPoints\": 8\n        }\n      ]\n    },\n    \"completionTrend\": {\n      \"periodDays\": 30,\n      \"totalCreated\": 8,\n      \"totalCompleted\": 1,\n      \"days\": [\n        {\n          \"date\": \"2026-11-16\",\n          \"created\": 0,\n          \"completed\": 0\n        },\n        {\n          \"date\": \"2026-11-17\",\n          \"created\": 0,\n          \"completed\": 0\n        },\n        {\n          \"date\": \"2026-11-18\",\n          \"created\": 0,\n          \"completed\": 0\n        }\n      ]\n    }\n  }\n}"
             }
           ]
         }
@@ -6528,7 +6528,62 @@
             },
             "description": "**Access:** MANAGER · organization owner\n\nCreates a PENDING payment and a Stripe Checkout Session; open `checkoutUrl` and pay with the test card 4242 4242 4242 4242. The price is computed on the server: sending `amount` → 400. Rate limited to 10 per 10 min per user."
           },
-          "response": []
+          "response": [
+            {
+              "name": "201 example",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{managerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"organizationId\": \"{{orgId}}\",\n  \"months\": 3\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/v1/payments/checkout",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "v1",
+                    "payments",
+                    "checkout"
+                  ]
+                },
+                "description": "**Access:** MANAGER · organization owner\n\nCreates a PENDING payment and a Stripe Checkout Session; open `checkoutUrl` and pay with the test card 4242 4242 4242 4242. The price is computed on the server: sending `amount` → 400. Rate limited to 10 per 10 min per user."
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"success\": true,\n  \"message\": \"Checkout session created. Open checkoutUrl to pay with Stripe\",\n  \"data\": {\n    \"paymentId\": \"6a384227-ed10-4d7e-a282-6e708a7c9716\",\n    \"status\": \"PENDING\",\n    \"checkoutUrl\": \"https://checkout.stripe.com/c/pay/cs_test_...\",\n    \"sessionId\": \"cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl\",\n    \"expiresAt\": \"2026-12-15T09:18:03.000Z\",\n    \"organization\": {\n      \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Studio mxogl84d\",\n      \"currentPlan\": \"FREE\",\n      \"planExpiresAt\": null\n    },\n    \"months\": 3,\n    \"currency\": \"usd\",\n    \"unitAmount\": 900,\n    \"subtotal\": 2700,\n    \"discountPercent\": 5,\n    \"amount\": 2565\n  }\n}"
+            }
+          ]
         },
         {
           "name": "My payment history",
@@ -6600,7 +6655,78 @@
             },
             "description": "**Access:** MANAGER"
           },
-          "response": []
+          "response": [
+            {
+              "name": "200 example",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{managerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/v1/payments/my?page=1&limit=10",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "v1",
+                    "payments",
+                    "my"
+                  ],
+                  "query": [
+                    {
+                      "key": "page",
+                      "value": "1"
+                    },
+                    {
+                      "key": "limit",
+                      "value": "10"
+                    },
+                    {
+                      "key": "sortOrder",
+                      "value": "",
+                      "disabled": true
+                    },
+                    {
+                      "key": "status",
+                      "value": "",
+                      "disabled": true
+                    },
+                    {
+                      "key": "organizationId",
+                      "value": "",
+                      "disabled": true
+                    },
+                    {
+                      "key": "sortBy",
+                      "value": "",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "description": "**Access:** MANAGER"
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"success\": true,\n  \"message\": \"Payments retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"6a384227-ed10-4d7e-a282-6e708a7c9716\",\n      \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"userId\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"plan\": \"PRO\",\n      \"months\": 3,\n      \"amount\": 2565,\n      \"currency\": \"usd\",\n      \"status\": \"CANCELLED\",\n      \"provider\": \"STRIPE\",\n      \"stripeSessionId\": \"cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl\",\n      \"stripePaymentIntentId\": null,\n      \"paidAt\": null,\n      \"failureReason\": \"Checkout cancelled by the user\",\n      \"createdAt\": \"2026-12-15T08:48:03.287Z\",\n      \"updatedAt\": \"2026-12-15T08:48:05.347Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      }\n    }\n  ]\n}"
+            }
+          ]
         },
         {
           "name": "Payment status",
@@ -6642,7 +6768,48 @@
             },
             "description": "**Access:** ADMIN, MANAGER · the payer (ADMIN: any)\n\nThe payer or an admin. A PENDING payment is checked against Stripe first, so the status is right even if the webhook hasn't arrived."
           },
-          "response": []
+          "response": [
+            {
+              "name": "200 example",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{managerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/v1/payments/{{paymentId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "v1",
+                    "payments",
+                    "{{paymentId}}"
+                  ]
+                },
+                "description": "**Access:** ADMIN, MANAGER · the payer (ADMIN: any)\n\nThe payer or an admin. A PENDING payment is checked against Stripe first, so the status is right even if the webhook hasn't arrived."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"success\": true,\n  \"message\": \"Payment retrieved successfully\",\n  \"data\": {\n    \"id\": \"6a384227-ed10-4d7e-a282-6e708a7c9716\",\n    \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n    \"userId\": \"4d288e24-f246-489b-8225-5046534ae353\",\n    \"plan\": \"PRO\",\n    \"months\": 3,\n    \"amount\": 2565,\n    \"currency\": \"usd\",\n    \"status\": \"PENDING\",\n    \"provider\": \"STRIPE\",\n    \"stripeSessionId\": \"cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl\",\n    \"stripePaymentIntentId\": null,\n    \"paidAt\": null,\n    \"failureReason\": null,\n    \"createdAt\": \"2026-12-15T08:48:03.287Z\",\n    \"updatedAt\": \"2026-12-15T08:48:04.020Z\",\n    \"organization\": {\n      \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Studio mxogl84d\",\n      \"slug\": \"e2e-studio-mxogl84d\"\n    }\n  }\n}"
+            }
+          ]
         },
         {
           "name": "Stripe success redirect (server-side verification)",
@@ -6683,7 +6850,47 @@
             },
             "description": "**Access:** Public\n\nStripe's `success_url`. The session is fetched from Stripe and checked on the server; if it is paid the organization is upgraded (idempotent with the webhook: whichever comes first wins, the other is a no-op)."
           },
-          "response": []
+          "response": [
+            {
+              "name": "200 example",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "auth": {
+                  "type": "noauth"
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/v1/payments/success?session_id={{checkoutSessionId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "v1",
+                    "payments",
+                    "success"
+                  ],
+                  "query": [
+                    {
+                      "key": "session_id",
+                      "value": "{{checkoutSessionId}}"
+                    }
+                  ]
+                },
+                "description": "**Access:** Public\n\nStripe's `success_url`. The session is fetched from Stripe and checked on the server; if it is paid the organization is upgraded (idempotent with the webhook: whichever comes first wins, the other is a no-op)."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"success\": true,\n  \"message\": \"Payment verified. Acme Studio is on PRO until 2027-02-15\",\n  \"data\": {\n    \"verified\": true,\n    \"outcome\": \"already_paid\",\n    \"stripe\": {\n      \"sessionStatus\": \"complete\",\n      \"paymentStatus\": \"paid\"\n    },\n    \"payment\": {\n      \"id\": \"0eb7f7e0-bfe4-48e2-9d52-725fa32260a9\",\n      \"organizationId\": \"3b17849a-20bb-48e4-8eaa-20384add9f21\",\n      \"userId\": \"325e15d7-55e8-4476-8f01-24fbcb92de93\",\n      \"plan\": \"PRO\",\n      \"months\": 1,\n      \"amount\": 900,\n      \"currency\": \"usd\",\n      \"status\": \"PAID\",\n      \"provider\": \"STRIPE\",\n      \"stripeSessionId\": \"cs_test_a0U5bKlDhDR4CFg4K4j3RYUjyr3tNsr2s5anPO2QbVywwFyfm8oU04fMJD\",\n      \"stripePaymentIntentId\": \"pi_3UmrLmHTOh3bYJuj1XL5M1mP\",\n      \"paidAt\": \"2026-12-15T08:44:49.303Z\",\n      \"failureReason\": null,\n      \"createdAt\": \"2026-12-15T08:43:36.723Z\",\n      \"updatedAt\": \"2026-12-15T08:44:49.363Z\",\n      \"organization\": {\n        \"id\": \"3b17849a-20bb-48e4-8eaa-20384add9f21\",\n        \"name\": \"Acme Studio\",\n        \"slug\": \"acme-studio\"\n      }\n    },\n    \"organization\": {\n      \"id\": \"3b17849a-20bb-48e4-8eaa-20384add9f21\",\n      \"name\": \"Acme Studio\",\n      \"slug\": \"acme-studio\",\n      \"plan\": \"PRO\",\n      \"planExpiresAt\": \"2027-02-15T08:42:08.752Z\",\n      \"storedPlan\": \"PRO\",\n      \"limits\": {\n        \"maxActiveProjects\": null,\n        \"maxMembers\": 50\n      }\n    }\n  }\n}"
+            }
+          ]
         },
         {
           "name": "Stripe cancel redirect",
@@ -6724,7 +6931,47 @@
             },
             "description": "**Access:** Public\n\nStripe's `cancel_url`. Expires the Checkout Session at Stripe (so it can't be paid later) and marks the payment CANCELLED. A payment that is already PAID → 409."
           },
-          "response": []
+          "response": [
+            {
+              "name": "200 example",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "auth": {
+                  "type": "noauth"
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/v1/payments/cancel?paymentId={{paymentId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "v1",
+                    "payments",
+                    "cancel"
+                  ],
+                  "query": [
+                    {
+                      "key": "paymentId",
+                      "value": "{{paymentId}}"
+                    }
+                  ]
+                },
+                "description": "**Access:** Public\n\nStripe's `cancel_url`. Expires the Checkout Session at Stripe (so it can't be paid later) and marks the payment CANCELLED. A payment that is already PAID → 409."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"success\": true,\n  \"message\": \"Payment cancelled. You have not been charged\",\n  \"data\": {\n    \"changed\": true,\n    \"payment\": {\n      \"id\": \"6a384227-ed10-4d7e-a282-6e708a7c9716\",\n      \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"userId\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"plan\": \"PRO\",\n      \"months\": 3,\n      \"amount\": 2565,\n      \"currency\": \"usd\",\n      \"status\": \"CANCELLED\",\n      \"provider\": \"STRIPE\",\n      \"stripeSessionId\": \"cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl\",\n      \"stripePaymentIntentId\": null,\n      \"paidAt\": null,\n      \"failureReason\": \"Checkout cancelled by the user\",\n      \"createdAt\": \"2026-12-15T08:48:03.287Z\",\n      \"updatedAt\": \"2026-12-15T08:48:05.347Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      }\n    }\n  }\n}"
+            }
+          ]
         },
         {
           "name": "Webhook without a valid signature → 400",
@@ -6777,7 +7024,59 @@
             },
             "description": "**Access:** Public\n\nCalled by Stripe. The raw body is verified against the `stripe-signature` header (bad signature → 400). Each event id is stored with the change it causes, so a duplicate delivery is acknowledged and ignored. Handles `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.async_payment_failed` and `checkout.session.expired`."
           },
-          "response": []
+          "response": [
+            {
+              "name": "200 example",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "stripe-signature",
+                    "value": "t=0,v1=not-a-real-signature"
+                  }
+                ],
+                "auth": {
+                  "type": "noauth"
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"id\": \"evt_...\",\n  \"type\": \"checkout.session.completed\",\n  \"data\": {\n    \"object\": {\n      \"id\": \"cs_test_...\"\n    }\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/v1/payments/webhook",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "v1",
+                    "payments",
+                    "webhook"
+                  ]
+                },
+                "description": "**Access:** Public\n\nCalled by Stripe. The raw body is verified against the `stripe-signature` header (bad signature → 400). Each event id is stored with the change it causes, so a duplicate delivery is acknowledged and ignored. Handles `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.async_payment_failed` and `checkout.session.expired`."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"success\": true,\n  \"message\": \"Webhook processed\",\n  \"data\": {\n    \"received\": true,\n    \"duplicate\": false,\n    \"eventId\": \"evt_e2e_mxogl84d\",\n    \"type\": \"checkout.session.completed\",\n    \"outcome\": \"upgraded\",\n    \"paymentId\": \"c5c715f7-6625-48b1-895c-76d676bd0a36\"\n  }\n}"
+            }
+          ]
         }
       ]
     },
@@ -6864,7 +7163,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Dashboard stats retrieved successfully\",\n  \"meta\": {\n    \"cached\": true\n  },\n  \"data\": {\n    \"generatedAt\": \"2026-12-15T06:38:29.036Z\",\n    \"users\": {\n      \"total\": 13,\n      \"byRole\": {\n        \"ADMIN\": 1,\n        \"MANAGER\": 4,\n        \"MEMBER\": 8\n      },\n      \"byStatus\": {\n        \"ACTIVE\": 13,\n        \"SUSPENDED\": 0\n      },\n      \"newLast7Days\": 13,\n      \"newLast30Days\": 13\n    },\n    \"organizations\": {\n      \"total\": 4,\n      \"byPlan\": {\n        \"FREE\": 3,\n        \"PRO\": 1\n      }\n    },\n    \"projects\": {\n      \"ACTIVE\": 5,\n      \"ARCHIVED\": 1\n    },\n    \"tasks\": {\n      \"TODO\": 16,\n      \"IN_PROGRESS\": 5,\n      \"IN_REVIEW\": 2,\n      \"DONE\": 7,\n      \"CANCELLED\": 2\n    },\n    \"revenue\": {\n      \"currency\": \"usd\",\n      \"amountsAreIn\": \"cents\",\n      \"total\": 2565,\n      \"paidPayments\": 1,\n      \"last30Days\": 2565,\n      \"paidPaymentsLast30Days\": 1\n    },\n    \"payments\": {\n      \"PENDING\": 0,\n      \"PAID\": 1,\n      \"FAILED\": 0,\n      \"CANCELLED\": 0\n    },\n    \"auditEventsLast24h\": 122\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Dashboard stats retrieved successfully\",\n  \"meta\": {\n    \"cached\": false\n  },\n  \"data\": {\n    \"generatedAt\": \"2026-12-15T08:48:05.915Z\",\n    \"users\": {\n      \"total\": 15,\n      \"byRole\": {\n        \"ADMIN\": 1,\n        \"MANAGER\": 6,\n        \"MEMBER\": 8\n      },\n      \"byStatus\": {\n        \"ACTIVE\": 15,\n        \"SUSPENDED\": 0\n      },\n      \"newLast7Days\": 15,\n      \"newLast30Days\": 15\n    },\n    \"organizations\": {\n      \"total\": 4,\n      \"byPlan\": {\n        \"FREE\": 1,\n        \"PRO\": 3\n      }\n    },\n    \"projects\": {\n      \"ACTIVE\": 5,\n      \"ARCHIVED\": 1\n    },\n    \"tasks\": {\n      \"TODO\": 16,\n      \"IN_PROGRESS\": 5,\n      \"IN_REVIEW\": 2,\n      \"DONE\": 7,\n      \"CANCELLED\": 2\n    },\n    \"revenue\": {\n      \"currency\": \"usd\",\n      \"amountsAreIn\": \"cents\",\n      \"total\": 6165,\n      \"paidPayments\": 5,\n      \"last30Days\": 6165,\n      \"paidPaymentsLast30Days\": 5\n    },\n    \"payments\": {\n      \"PENDING\": 0,\n      \"PAID\": 5,\n      \"FAILED\": 0,\n      \"CANCELLED\": 2\n    },\n    \"auditEventsLast24h\": 121\n  }\n}"
             }
           ]
         },
@@ -7063,7 +7362,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Users retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxobzgje@example.com\",\n      \"avatarUrl\": null,\n      \"role\": \"MEMBER\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:06.197Z\",\n      \"updatedAt\": \"2026-12-15T06:39:07.340Z\",\n      \"ownedOrganizations\": 0,\n      \"organizationMemberships\": 1\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Users retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"name\": \"E2E Ava\",\n      \"email\": \"e2e.ava.mxogl84d@example.com\",\n      \"avatarUrl\": null,\n      \"role\": \"MEMBER\",\n      \"status\": \"ACTIVE\",\n      \"provider\": \"LOCAL\",\n      \"lastLoginAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:00.349Z\",\n      \"updatedAt\": \"2026-12-15T08:48:01.557Z\",\n      \"ownedOrganizations\": 0,\n      \"organizationMemberships\": 1\n    }\n  ]\n}"
             }
           ]
         },
@@ -7178,7 +7477,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"User role changed to MANAGER\",\n  \"data\": {\n    \"id\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n    \"name\": \"E2E ben\",\n    \"email\": \"e2e.ben.mxobzgje@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MANAGER\",\n    \"status\": \"ACTIVE\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": \"2026-12-15T06:39:07.616Z\",\n    \"createdAt\": \"2026-12-15T06:39:06.474Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.858Z\",\n    \"ownedOrganizations\": 0,\n    \"organizationMemberships\": 1\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"User role changed to MANAGER\",\n  \"data\": {\n    \"id\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n    \"name\": \"E2E ben\",\n    \"email\": \"e2e.ben.mxogl84d@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MANAGER\",\n    \"status\": \"ACTIVE\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": \"2026-12-15T08:48:01.835Z\",\n    \"createdAt\": \"2026-12-15T08:48:00.643Z\",\n    \"updatedAt\": \"2026-12-15T08:48:05.954Z\",\n    \"ownedOrganizations\": 0,\n    \"organizationMemberships\": 1\n  }\n}"
             }
           ]
         },
@@ -7293,7 +7592,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"User role changed to MANAGER\",\n  \"data\": {\n    \"id\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n    \"name\": \"E2E ben\",\n    \"email\": \"e2e.ben.mxobzgje@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MANAGER\",\n    \"status\": \"ACTIVE\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": \"2026-12-15T06:39:07.616Z\",\n    \"createdAt\": \"2026-12-15T06:39:06.474Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.858Z\",\n    \"ownedOrganizations\": 0,\n    \"organizationMemberships\": 1\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"User role changed to MANAGER\",\n  \"data\": {\n    \"id\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n    \"name\": \"E2E ben\",\n    \"email\": \"e2e.ben.mxogl84d@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MANAGER\",\n    \"status\": \"ACTIVE\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": \"2026-12-15T08:48:01.835Z\",\n    \"createdAt\": \"2026-12-15T08:48:00.643Z\",\n    \"updatedAt\": \"2026-12-15T08:48:05.954Z\",\n    \"ownedOrganizations\": 0,\n    \"organizationMemberships\": 1\n  }\n}"
             }
           ]
         },
@@ -7408,7 +7707,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"User suspended and signed out\",\n  \"data\": {\n    \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n    \"name\": \"E2E Ava\",\n    \"email\": \"e2e.ava.mxobzgje@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MEMBER\",\n    \"status\": \"SUSPENDED\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:06.197Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.874Z\",\n    \"ownedOrganizations\": 0,\n    \"organizationMemberships\": 1,\n    \"revokedSessions\": 1\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"User suspended and signed out\",\n  \"data\": {\n    \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n    \"name\": \"E2E Ava\",\n    \"email\": \"e2e.ava.mxogl84d@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MEMBER\",\n    \"status\": \"SUSPENDED\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:00.349Z\",\n    \"updatedAt\": \"2026-12-15T08:48:05.973Z\",\n    \"ownedOrganizations\": 0,\n    \"organizationMemberships\": 1,\n    \"revokedSessions\": 1\n  }\n}"
             }
           ]
         },
@@ -7565,7 +7864,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"User suspended and signed out\",\n  \"data\": {\n    \"id\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n    \"name\": \"E2E Ava\",\n    \"email\": \"e2e.ava.mxobzgje@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MEMBER\",\n    \"status\": \"SUSPENDED\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": null,\n    \"createdAt\": \"2026-12-15T06:39:06.197Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.874Z\",\n    \"ownedOrganizations\": 0,\n    \"organizationMemberships\": 1,\n    \"revokedSessions\": 1\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"User suspended and signed out\",\n  \"data\": {\n    \"id\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n    \"name\": \"E2E Ava\",\n    \"email\": \"e2e.ava.mxogl84d@example.com\",\n    \"avatarUrl\": null,\n    \"role\": \"MEMBER\",\n    \"status\": \"SUSPENDED\",\n    \"provider\": \"LOCAL\",\n    \"lastLoginAt\": null,\n    \"createdAt\": \"2026-12-15T08:48:00.349Z\",\n    \"updatedAt\": \"2026-12-15T08:48:05.973Z\",\n    \"ownedOrganizations\": 0,\n    \"organizationMemberships\": 1,\n    \"revokedSessions\": 1\n  }\n}"
             }
           ]
         },
@@ -7714,7 +8013,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Organizations retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"090ef535-f60d-4c0b-ab08-59e9f7957c93\",\n      \"name\": \"E2E Other mxobzgje\",\n      \"slug\": \"e2e-other-mxobzgje\",\n      \"plan\": \"FREE\",\n      \"planExpiresAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.204Z\",\n      \"deletedAt\": null,\n      \"owner\": {\n        \"id\": \"c052fe15-3eab-42ac-b286-9dac0d712a0e\",\n        \"name\": \"E2E other-manager\",\n        \"email\": \"e2e.other-manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"storedPlan\": \"FREE\",\n      \"memberCount\": 1,\n      \"projectCount\": 0,\n      \"paidPayments\": 0\n    },\n    {\n      \"id\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n      \"name\": \"E2E Studio mxobzgje\",\n      \"slug\": \"e2e-studio-mxobzgje\",\n      \"plan\": \"FREE\",\n      \"planExpiresAt\": null,\n      \"createdAt\": \"2026-12-15T06:39:08.187Z\",\n      \"deletedAt\": null,\n      \"owner\": {\n        \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxobzgje@example.com\",\n        \"avatarUrl\": null\n      },\n      \"storedPlan\": \"FREE\",\n      \"memberCount\": 3,\n      \"projectCount\": 3,\n      \"paidPayments\": 0\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Organizations retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"2c87a3e5-c0d2-4905-b241-74c333454b97\",\n      \"name\": \"E2E Other mxogl84d\",\n      \"slug\": \"e2e-other-mxogl84d\",\n      \"plan\": \"FREE\",\n      \"planExpiresAt\": null,\n      \"createdAt\": \"2026-12-15T08:48:02.470Z\",\n      \"deletedAt\": null,\n      \"owner\": {\n        \"id\": \"c0f39e92-7b58-4081-a30b-b44726bd218a\",\n        \"name\": \"E2E other-manager\",\n        \"email\": \"e2e.other-manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"storedPlan\": \"FREE\",\n      \"memberCount\": 1,\n      \"projectCount\": 0,\n      \"paidPayments\": 0\n    },\n    {\n      \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"name\": \"E2E Studio mxogl84d\",\n      \"slug\": \"e2e-studio-mxogl84d\",\n      \"plan\": \"PRO\",\n      \"planExpiresAt\": \"2027-01-15T08:48:05.883Z\",\n      \"createdAt\": \"2026-12-15T08:48:02.428Z\",\n      \"deletedAt\": null,\n      \"owner\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      },\n      \"storedPlan\": \"PRO\",\n      \"memberCount\": 3,\n      \"projectCount\": 3,\n      \"paidPayments\": 1\n    }\n  ]\n}"
             }
           ]
         },
@@ -7885,7 +8184,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Payments retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 1,\n    \"totalPages\": 1,\n    \"paidAmount\": 2565,\n    \"currency\": \"usd\"\n  },\n  \"data\": [\n    {\n      \"id\": \"7b43fab1-492a-4243-9b0d-5fd57816d17f\",\n      \"organizationId\": \"15e86c45-4166-4db7-bb07-8b37a7c70def\",\n      \"userId\": \"ed82c052-e574-4907-b962-043ce3d87d4c\",\n      \"plan\": \"PRO\",\n      \"months\": 3,\n      \"amount\": 2565,\n      \"currency\": \"usd\",\n      \"status\": \"PAID\",\n      \"provider\": \"STRIPE\",\n      \"stripeSessionId\": null,\n      \"stripePaymentIntentId\": null,\n      \"paidAt\": \"2026-12-05T06:34:56.034Z\",\n      \"failureReason\": null,\n      \"createdAt\": \"2026-12-05T06:34:56.034Z\",\n      \"updatedAt\": \"2026-12-15T06:34:57.193Z\",\n      \"organization\": {\n        \"id\": \"15e86c45-4166-4db7-bb07-8b37a7c70def\",\n        \"name\": \"Nova Labs\",\n        \"slug\": \"nova-labs\"\n      },\n      \"user\": {\n        \"id\": \"ed82c052-e574-4907-b962-043ce3d87d4c\",\n        \"name\": \"Noah Manager\",\n        \"email\": \"manager2@sprintdesk.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Payments retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 7,\n    \"totalPages\": 1,\n    \"paidAmount\": 6165,\n    \"currency\": \"usd\"\n  },\n  \"data\": [\n    {\n      \"id\": \"c5c715f7-6625-48b1-895c-76d676bd0a36\",\n      \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"userId\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"plan\": \"PRO\",\n      \"months\": 1,\n      \"amount\": 900,\n      \"currency\": \"usd\",\n      \"status\": \"PAID\",\n      \"provider\": \"STRIPE\",\n      \"stripeSessionId\": \"cs_test_a0R3z7Hd7MQuAWuQcDVKViTJpUvRASuRuppVUSMYegZRFVpjzCLiseKJEw\",\n      \"stripePaymentIntentId\": \"pi_e2e_mxogl84d\",\n      \"paidAt\": \"2026-12-15T08:48:05.885Z\",\n      \"failureReason\": null,\n      \"createdAt\": \"2026-12-15T08:48:05.365Z\",\n      \"updatedAt\": \"2026-12-15T08:48:05.886Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      },\n      \"user\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    {\n      \"id\": \"6a384227-ed10-4d7e-a282-6e708a7c9716\",\n      \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n      \"userId\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"plan\": \"PRO\",\n      \"months\": 3,\n      \"amount\": 2565,\n      \"currency\": \"usd\",\n      \"status\": \"CANCELLED\",\n      \"provider\": \"STRIPE\",\n      \"stripeSessionId\": \"cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl\",\n      \"stripePaymentIntentId\": null,\n      \"paidAt\": null,\n      \"failureReason\": \"Checkout cancelled by the user\",\n      \"createdAt\": \"2026-12-15T08:48:03.287Z\",\n      \"updatedAt\": \"2026-12-15T08:48:05.347Z\",\n      \"organization\": {\n        \"id\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n        \"name\": \"E2E Studio mxogl84d\",\n        \"slug\": \"e2e-studio-mxogl84d\"\n      },\n      \"user\": {\n        \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n        \"name\": \"E2E manager\",\n        \"email\": \"e2e.manager.mxogl84d@example.com\",\n        \"avatarUrl\": null\n      }\n    },\n    {\n      \"id\": \"0eb7f7e0-bfe4-48e2-9d52-725fa32260a9\",\n      \"organizationId\": \"3b17849a-20bb-48e4-8eaa-20384add9f21\",\n      \"userId\": \"325e15d7-55e8-4476-8f01-24fbcb92de93\",\n      \"plan\": \"PRO\",\n      \"months\": 1,\n      \"amount\": 900,\n      \"currency\": \"usd\",\n      \"status\": \"PAID\",\n      \"provider\": \"STRIPE\",\n      \"stripeSessionId\": \"cs_test_a0U5bKlDhDR4CFg4K4j3RYUjyr3tNsr2s5anPO2QbVywwFyfm8oU04fMJD\",\n      \"stripePaymentIntentId\": \"pi_3UmrLmHTOh3bYJuj1XL5M1mP\",\n      \"paidAt\": \"2026-12-15T08:44:49.303Z\",\n      \"failureReason\": null,\n      \"createdAt\": \"2026-12-15T08:43:36.723Z\",\n      \"updatedAt\": \"2026-12-15T08:44:49.363Z\",\n      \"organization\": {\n        \"id\": \"3b17849a-20bb-48e4-8eaa-20384add9f21\",\n        \"name\": \"Acme Studio\",\n        \"slug\": \"acme-studio\"\n      },\n      \"user\": {\n        \"id\": \"325e15d7-55e8-4476-8f01-24fbcb92de93\",\n        \"name\": \"Maya Manager\",\n        \"email\": \"manager1@sprintdesk.com\",\n        \"avatarUrl\": null\n      }\n    }\n  ]\n}"
             }
           ]
         },
@@ -8066,7 +8365,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Audit logs retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"7f7277ee-f44b-4f8b-8f72-744095541931\",\n      \"action\": \"USER_STATUS_UPDATED\",\n      \"entityType\": \"USER\",\n      \"entityId\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"metadata\": {\n        \"after\": {\n          \"status\": \"ACTIVE\"\n        },\n        \"before\": {\n          \"status\": \"SUSPENDED\"\n        },\n        \"reason\": null,\n        \"revokedSessions\": 0\n      },\n      \"ipAddress\": \"::ffff:127.0.0.1\",\n      \"userAgent\": \"node\",\n      \"createdAt\": \"2026-12-15T06:39:09.158Z\",\n      \"actor\": {\n        \"id\": \"1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9\",\n        \"name\": \"Platform Admin\",\n        \"email\": \"admin@sprintdesk.com\",\n        \"avatarUrl\": null,\n        \"role\": \"ADMIN\"\n      },\n      \"organization\": null\n    },\n    {\n      \"id\": \"3b794b6e-9426-41a5-8527-165a48533378\",\n      \"action\": \"USER_STATUS_UPDATED\",\n      \"entityType\": \"USER\",\n      \"entityId\": \"26aa8939-d547-4779-b82c-6ff48f54c3b3\",\n      \"metadata\": {\n        \"after\": {\n          \"status\": \"SUSPENDED\"\n        },\n        \"before\": {\n          \"status\": \"ACTIVE\"\n        },\n        \"reason\": \"E2E test\",\n        \"revokedSessions\": 1\n      },\n      \"ipAddress\": \"::ffff:127.0.0.1\",\n      \"userAgent\": \"node\",\n      \"createdAt\": \"2026-12-15T06:39:08.877Z\",\n      \"actor\": {\n        \"id\": \"1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9\",\n        \"name\": \"Platform Admin\",\n        \"email\": \"admin@sprintdesk.com\",\n        \"avatarUrl\": null,\n        \"role\": \"ADMIN\"\n      },\n      \"organization\": null\n    }\n  ]\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Audit logs retrieved successfully\",\n  \"meta\": {\n    \"page\": 1,\n    \"limit\": 10,\n    \"total\": 2,\n    \"totalPages\": 1\n  },\n  \"data\": [\n    {\n      \"id\": \"5818a42f-0ef4-427b-b6d4-9445619f054e\",\n      \"action\": \"USER_STATUS_UPDATED\",\n      \"entityType\": \"USER\",\n      \"entityId\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"metadata\": {\n        \"after\": {\n          \"status\": \"ACTIVE\"\n        },\n        \"before\": {\n          \"status\": \"SUSPENDED\"\n        },\n        \"reason\": null,\n        \"revokedSessions\": 0\n      },\n      \"ipAddress\": \"::ffff:127.0.0.1\",\n      \"userAgent\": \"node\",\n      \"createdAt\": \"2026-12-15T08:48:06.274Z\",\n      \"actor\": {\n        \"id\": \"12abf44b-8f92-4aae-8003-72b3564ca601\",\n        \"name\": \"Platform Admin\",\n        \"email\": \"admin@sprintdesk.com\",\n        \"avatarUrl\": null,\n        \"role\": \"ADMIN\"\n      },\n      \"organization\": null\n    },\n    {\n      \"id\": \"ff94a02f-cf2c-40e8-a20b-d5e7973bbac5\",\n      \"action\": \"USER_STATUS_UPDATED\",\n      \"entityType\": \"USER\",\n      \"entityId\": \"41b6e0f9-0594-4cca-997a-d545d71ca16a\",\n      \"metadata\": {\n        \"after\": {\n          \"status\": \"SUSPENDED\"\n        },\n        \"before\": {\n          \"status\": \"ACTIVE\"\n        },\n        \"reason\": \"E2E test\",\n        \"revokedSessions\": 1\n      },\n      \"ipAddress\": \"::ffff:127.0.0.1\",\n      \"userAgent\": \"node\",\n      \"createdAt\": \"2026-12-15T08:48:05.977Z\",\n      \"actor\": {\n        \"id\": \"12abf44b-8f92-4aae-8003-72b3564ca601\",\n        \"name\": \"Platform Admin\",\n        \"email\": \"admin@sprintdesk.com\",\n        \"avatarUrl\": null,\n        \"role\": \"ADMIN\"\n      },\n      \"organization\": null\n    }\n  ]\n}"
             }
           ]
         }
@@ -8185,7 +8484,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Sprint completed\",\n  \"data\": {\n    \"sprint\": {\n      \"id\": \"29f3f089-52b2-43b0-a750-8a283afc60a4\",\n      \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n      \"name\": \"Sprint 1\",\n      \"goal\": \"Ship the landing page\",\n      \"status\": \"COMPLETED\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\",\n      \"startedAt\": \"2026-12-15T06:39:08.467Z\",\n      \"completedAt\": \"2026-12-15T06:39:09.470Z\",\n      \"createdAt\": \"2026-12-15T06:39:08.447Z\",\n      \"updatedAt\": \"2026-12-15T06:39:09.471Z\"\n    },\n    \"summary\": {\n      \"totalTasks\": 3,\n      \"completed\": 1,\n      \"cancelled\": 1,\n      \"moved\": 1,\n      \"movedTo\": \"BACKLOG\",\n      \"totalPoints\": 8,\n      \"completedPoints\": 8,\n      \"completionRate\": 50\n    }\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Sprint completed\",\n  \"data\": {\n    \"sprint\": {\n      \"id\": \"7fa4d890-0082-4c9c-a4cc-76f36bc86358\",\n      \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n      \"name\": \"Sprint 1\",\n      \"goal\": \"Ship the landing page\",\n      \"status\": \"COMPLETED\",\n      \"startDate\": \"2026-12-16T00:00:00.000Z\",\n      \"endDate\": \"2026-12-30T00:00:00.000Z\",\n      \"startedAt\": \"2026-12-15T08:48:02.822Z\",\n      \"completedAt\": \"2026-12-15T08:48:06.606Z\",\n      \"createdAt\": \"2026-12-15T08:48:02.801Z\",\n      \"updatedAt\": \"2026-12-15T08:48:06.607Z\"\n    },\n    \"summary\": {\n      \"totalTasks\": 3,\n      \"completed\": 1,\n      \"cancelled\": 1,\n      \"moved\": 1,\n      \"movedTo\": \"BACKLOG\",\n      \"totalPoints\": 8,\n      \"completedPoints\": 8,\n      \"completionRate\": 50\n    }\n  }\n}"
             }
           ]
         },
@@ -8268,7 +8567,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Comment deleted\",\n  \"data\": {\n    \"id\": \"f6626345-ec0c-4a68-8147-4c7580b63188\",\n    \"deletedAt\": \"2026-12-15T06:39:09.486Z\"\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Comment deleted\",\n  \"data\": {\n    \"id\": \"0529ff3e-a06d-467e-9db8-f006a750a9e3\",\n    \"deletedAt\": \"2026-12-15T08:48:06.622Z\"\n  }\n}"
             }
           ]
         },
@@ -8393,7 +8692,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Label deleted successfully\",\n  \"data\": {\n    \"id\": \"f9f76532-41cb-43f0-95dd-72f76b524549\",\n    \"projectId\": \"3fd05a39-dc82-4129-a7a9-c4ce6b80d876\",\n    \"name\": \"frontend\",\n    \"color\": \"#3B82F6\",\n    \"createdAt\": \"2026-12-15T06:39:08.431Z\",\n    \"removedFromTasks\": 1\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Label deleted successfully\",\n  \"data\": {\n    \"id\": \"378c8931-e2ca-4519-a0fe-1fc9ba9c3eac\",\n    \"projectId\": \"62adca0a-f036-4d78-8a23-96e5b9210d5f\",\n    \"name\": \"frontend\",\n    \"color\": \"#3B82F6\",\n    \"createdAt\": \"2026-12-15T08:48:02.784Z\",\n    \"removedFromTasks\": 1\n  }\n}"
             }
           ]
         },
@@ -8476,7 +8775,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-8 deleted successfully\",\n  \"data\": {\n    \"id\": \"e5ee4727-9bed-4d7e-999a-b686f8ce4716\",\n    \"key\": \"WEB-8\",\n    \"deletedAt\": \"2026-12-15T06:39:09.499Z\",\n    \"deletedSubtasks\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Task WEB-8 deleted successfully\",\n  \"data\": {\n    \"id\": \"73d323af-f953-4d37-83b6-d1251770277e\",\n    \"key\": \"WEB-8\",\n    \"deletedAt\": \"2026-12-15T08:48:06.635Z\",\n    \"deletedSubtasks\": 0\n  }\n}"
             }
           ]
         },
@@ -8563,7 +8862,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Member removed from the project\",\n  \"data\": {\n    \"userId\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n    \"unassignedTasks\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Member removed from the project\",\n  \"data\": {\n    \"userId\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n    \"unassignedTasks\": 0\n  }\n}"
             }
           ]
         },
@@ -8676,7 +8975,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Project archived\",\n  \"data\": {\n    \"id\": \"949d68ec-a92d-413f-9407-64ca24037913\",\n    \"organizationId\": \"34d6d996-80df-4b80-831c-4b1f61b83e61\",\n    \"name\": \"E2E Archive\",\n    \"key\": \"ARC\",\n    \"description\": null,\n    \"status\": \"ARCHIVED\",\n    \"startDate\": null,\n    \"dueDate\": null,\n    \"createdAt\": \"2026-12-15T06:39:08.374Z\",\n    \"updatedAt\": \"2026-12-15T06:39:08.824Z\",\n    \"createdBy\": {\n      \"id\": \"7375e158-04cc-4de0-996e-73dff8a3a610\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxobzgje@example.com\",\n      \"avatarUrl\": null\n    },\n    \"memberCount\": 1,\n    \"taskCount\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Project archived\",\n  \"data\": {\n    \"id\": \"c27cdd39-0f09-4765-9248-c1bb0d9c1d11\",\n    \"organizationId\": \"1522643b-23f2-44bc-9613-64f2cd2ec832\",\n    \"name\": \"E2E Archive\",\n    \"key\": \"ARC\",\n    \"description\": null,\n    \"status\": \"ARCHIVED\",\n    \"startDate\": null,\n    \"dueDate\": null,\n    \"createdAt\": \"2026-12-15T08:48:02.704Z\",\n    \"updatedAt\": \"2026-12-15T08:48:03.266Z\",\n    \"createdBy\": {\n      \"id\": \"4d288e24-f246-489b-8225-5046534ae353\",\n      \"name\": \"E2E manager\",\n      \"email\": \"e2e.manager.mxogl84d@example.com\",\n      \"avatarUrl\": null\n    },\n    \"memberCount\": 1,\n    \"taskCount\": 0\n  }\n}"
             }
           ]
         },
@@ -8759,7 +9058,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Project deleted successfully\",\n  \"data\": {\n    \"id\": \"83a73713-ce3e-425c-a409-00b11de360fc\",\n    \"deletedAt\": \"2026-12-15T06:39:09.514Z\",\n    \"deletedTasks\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Project deleted successfully\",\n  \"data\": {\n    \"id\": \"faff7acc-e67c-4a8d-b70f-6a7de9a9ac2e\",\n    \"deletedAt\": \"2026-12-15T08:48:06.654Z\",\n    \"deletedTasks\": 0\n  }\n}"
             }
           ]
         },
@@ -8846,7 +9145,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Member removed from the organization\",\n  \"data\": {\n    \"userId\": \"b6da70d2-dfe0-4b5c-9a96-385e2a557e59\",\n    \"removedFromProjects\": 0,\n    \"unassignedTasks\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Member removed from the organization\",\n  \"data\": {\n    \"userId\": \"d7e00ac8-8602-4181-a7f9-f9fadc127bc5\",\n    \"removedFromProjects\": 0,\n    \"unassignedTasks\": 0\n  }\n}"
             }
           ]
         },
@@ -9040,7 +9339,7 @@
                   "value": "application/json"
                 }
               ],
-              "body": "{\n  \"success\": true,\n  \"message\": \"Organization deleted successfully\",\n  \"data\": {\n    \"id\": \"090ef535-f60d-4c0b-ab08-59e9f7957c93\",\n    \"deletedAt\": \"2026-12-15T06:39:09.532Z\",\n    \"deletedProjects\": 0,\n    \"deletedTasks\": 0,\n    \"revokedInvitations\": 0\n  }\n}"
+              "body": "{\n  \"success\": true,\n  \"message\": \"Organization deleted successfully\",\n  \"data\": {\n    \"id\": \"2c87a3e5-c0d2-4905-b241-74c333454b97\",\n    \"deletedAt\": \"2026-12-15T08:48:06.676Z\",\n    \"deletedProjects\": 0,\n    \"deletedTasks\": 0,\n    \"revokedInvitations\": 0\n  }\n}"
             }
           ]
         }

@@ -5,8 +5,8 @@
       "success": true,
       "message": "Comment deleted",
       "data": {
-        "id": "f6626345-ec0c-4a68-8147-4c7580b63188",
-        "deletedAt": "2026-12-15T06:39:09.486Z"
+        "id": "0529ff3e-a06d-467e-9db8-f006a750a9e3",
+        "deletedAt": "2026-12-15T08:48:06.622Z"
       }
     }
   },
@@ -16,21 +16,21 @@
       "success": true,
       "message": "Invitation revoked",
       "data": {
-        "id": "74f4b285-2c24-4083-aacd-f5358f23b76c",
-        "email": "e2e.ben.mxobzgje@example.com",
+        "id": "e2b349a8-a6eb-477a-9840-c0290999822d",
+        "email": "e2e.ben.mxogl84d@example.com",
         "status": "REVOKED",
-        "expiresAt": "2026-12-22T06:39:08.275Z",
+        "expiresAt": "2026-12-22T08:48:02.564Z",
         "acceptedAt": null,
-        "createdAt": "2026-12-15T06:39:08.276Z",
+        "createdAt": "2026-12-15T08:48:02.565Z",
         "organization": {
-          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-          "name": "E2E Studio mxobzgje",
-          "slug": "e2e-studio-mxobzgje"
+          "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "name": "E2E Studio mxogl84d",
+          "slug": "e2e-studio-mxogl84d"
         },
         "invitedBy": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         }
       }
@@ -42,11 +42,11 @@
       "success": true,
       "message": "Label deleted successfully",
       "data": {
-        "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "name": "frontend",
         "color": "#3B82F6",
-        "createdAt": "2026-12-15T06:39:08.431Z",
+        "createdAt": "2026-12-15T08:48:02.784Z",
         "removedFromTasks": 1
       }
     }
@@ -57,8 +57,8 @@
       "success": true,
       "message": "Organization deleted successfully",
       "data": {
-        "id": "090ef535-f60d-4c0b-ab08-59e9f7957c93",
-        "deletedAt": "2026-12-15T06:39:09.532Z",
+        "id": "2c87a3e5-c0d2-4905-b241-74c333454b97",
+        "deletedAt": "2026-12-15T08:48:06.676Z",
         "deletedProjects": 0,
         "deletedTasks": 0,
         "revokedInvitations": 0
@@ -71,7 +71,7 @@
       "success": true,
       "message": "Member removed from the organization",
       "data": {
-        "userId": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+        "userId": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
         "removedFromProjects": 0,
         "unassignedTasks": 0
       }
@@ -83,8 +83,8 @@
       "success": true,
       "message": "Project deleted successfully",
       "data": {
-        "id": "83a73713-ce3e-425c-a409-00b11de360fc",
-        "deletedAt": "2026-12-15T06:39:09.514Z",
+        "id": "faff7acc-e67c-4a8d-b70f-6a7de9a9ac2e",
+        "deletedAt": "2026-12-15T08:48:06.654Z",
         "deletedTasks": 0
       }
     }
@@ -95,7 +95,7 @@
       "success": true,
       "message": "Member removed from the project",
       "data": {
-        "userId": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+        "userId": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
         "unassignedTasks": 0
       }
     }
@@ -106,9 +106,9 @@
       "success": true,
       "message": "Task WEB-8 deleted successfully",
       "data": {
-        "id": "e5ee4727-9bed-4d7e-999a-b686f8ce4716",
+        "id": "73d323af-f953-4d37-83b6-d1251770277e",
         "key": "WEB-8",
-        "deletedAt": "2026-12-15T06:39:09.499Z",
+        "deletedAt": "2026-12-15T08:48:06.635Z",
         "deletedSubtasks": 0
       }
     }
@@ -141,10 +141,10 @@
       },
       "data": [
         {
-          "id": "7f7277ee-f44b-4f8b-8f72-744095541931",
+          "id": "5818a42f-0ef4-427b-b6d4-9445619f054e",
           "action": "USER_STATUS_UPDATED",
           "entityType": "USER",
-          "entityId": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "entityId": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
           "metadata": {
             "after": {
               "status": "ACTIVE"
@@ -157,9 +157,9 @@
           },
           "ipAddress": "::ffff:127.0.0.1",
           "userAgent": "node",
-          "createdAt": "2026-12-15T06:39:09.158Z",
+          "createdAt": "2026-12-15T08:48:06.274Z",
           "actor": {
-            "id": "1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9",
+            "id": "12abf44b-8f92-4aae-8003-72b3564ca601",
             "name": "Platform Admin",
             "email": "admin@sprintdesk.com",
             "avatarUrl": null,
@@ -168,10 +168,10 @@
           "organization": null
         },
         {
-          "id": "3b794b6e-9426-41a5-8527-165a48533378",
+          "id": "ff94a02f-cf2c-40e8-a20b-d5e7973bbac5",
           "action": "USER_STATUS_UPDATED",
           "entityType": "USER",
-          "entityId": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "entityId": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
           "metadata": {
             "after": {
               "status": "SUSPENDED"
@@ -184,9 +184,9 @@
           },
           "ipAddress": "::ffff:127.0.0.1",
           "userAgent": "node",
-          "createdAt": "2026-12-15T06:39:08.877Z",
+          "createdAt": "2026-12-15T08:48:05.977Z",
           "actor": {
-            "id": "1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9",
+            "id": "12abf44b-8f92-4aae-8003-72b3564ca601",
             "name": "Platform Admin",
             "email": "admin@sprintdesk.com",
             "avatarUrl": null,
@@ -203,29 +203,29 @@
       "success": true,
       "message": "Dashboard stats retrieved successfully",
       "meta": {
-        "cached": true
+        "cached": false
       },
       "data": {
-        "generatedAt": "2026-12-15T06:38:29.036Z",
+        "generatedAt": "2026-12-15T08:48:05.915Z",
         "users": {
-          "total": 13,
+          "total": 15,
           "byRole": {
             "ADMIN": 1,
-            "MANAGER": 4,
+            "MANAGER": 6,
             "MEMBER": 8
           },
           "byStatus": {
-            "ACTIVE": 13,
+            "ACTIVE": 15,
             "SUSPENDED": 0
           },
-          "newLast7Days": 13,
-          "newLast30Days": 13
+          "newLast7Days": 15,
+          "newLast30Days": 15
         },
         "organizations": {
           "total": 4,
           "byPlan": {
-            "FREE": 3,
-            "PRO": 1
+            "FREE": 1,
+            "PRO": 3
           }
         },
         "projects": {
@@ -242,18 +242,18 @@
         "revenue": {
           "currency": "usd",
           "amountsAreIn": "cents",
-          "total": 2565,
-          "paidPayments": 1,
-          "last30Days": 2565,
-          "paidPaymentsLast30Days": 1
+          "total": 6165,
+          "paidPayments": 5,
+          "last30Days": 6165,
+          "paidPaymentsLast30Days": 5
         },
         "payments": {
           "PENDING": 0,
-          "PAID": 1,
+          "PAID": 5,
           "FAILED": 0,
-          "CANCELLED": 0
+          "CANCELLED": 2
         },
-        "auditEventsLast24h": 122
+        "auditEventsLast24h": 121
       }
     }
   },
@@ -270,17 +270,17 @@
       },
       "data": [
         {
-          "id": "090ef535-f60d-4c0b-ab08-59e9f7957c93",
-          "name": "E2E Other mxobzgje",
-          "slug": "e2e-other-mxobzgje",
+          "id": "2c87a3e5-c0d2-4905-b241-74c333454b97",
+          "name": "E2E Other mxogl84d",
+          "slug": "e2e-other-mxogl84d",
           "plan": "FREE",
           "planExpiresAt": null,
-          "createdAt": "2026-12-15T06:39:08.204Z",
+          "createdAt": "2026-12-15T08:48:02.470Z",
           "deletedAt": null,
           "owner": {
-            "id": "c052fe15-3eab-42ac-b286-9dac0d712a0e",
+            "id": "c0f39e92-7b58-4081-a30b-b44726bd218a",
             "name": "E2E other-manager",
-            "email": "e2e.other-manager.mxobzgje@example.com",
+            "email": "e2e.other-manager.mxogl84d@example.com",
             "avatarUrl": null
           },
           "storedPlan": "FREE",
@@ -289,23 +289,23 @@
           "paidPayments": 0
         },
         {
-          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-          "name": "E2E Studio mxobzgje",
-          "slug": "e2e-studio-mxobzgje",
-          "plan": "FREE",
-          "planExpiresAt": null,
-          "createdAt": "2026-12-15T06:39:08.187Z",
+          "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "name": "E2E Studio mxogl84d",
+          "slug": "e2e-studio-mxogl84d",
+          "plan": "PRO",
+          "planExpiresAt": "2027-01-15T08:48:05.883Z",
+          "createdAt": "2026-12-15T08:48:02.428Z",
           "deletedAt": null,
           "owner": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           },
-          "storedPlan": "FREE",
+          "storedPlan": "PRO",
           "memberCount": 3,
           "projectCount": 3,
-          "paidPayments": 0
+          "paidPayments": 1
         }
       ]
     }
@@ -318,37 +318,93 @@
       "meta": {
         "page": 1,
         "limit": 10,
-        "total": 1,
+        "total": 7,
         "totalPages": 1,
-        "paidAmount": 2565,
+        "paidAmount": 6165,
         "currency": "usd"
       },
       "data": [
         {
-          "id": "7b43fab1-492a-4243-9b0d-5fd57816d17f",
-          "organizationId": "15e86c45-4166-4db7-bb07-8b37a7c70def",
-          "userId": "ed82c052-e574-4907-b962-043ce3d87d4c",
+          "id": "c5c715f7-6625-48b1-895c-76d676bd0a36",
+          "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "userId": "4d288e24-f246-489b-8225-5046534ae353",
+          "plan": "PRO",
+          "months": 1,
+          "amount": 900,
+          "currency": "usd",
+          "status": "PAID",
+          "provider": "STRIPE",
+          "stripeSessionId": "cs_test_a0R3z7Hd7MQuAWuQcDVKViTJpUvRASuRuppVUSMYegZRFVpjzCLiseKJEw",
+          "stripePaymentIntentId": "pi_e2e_mxogl84d",
+          "paidAt": "2026-12-15T08:48:05.885Z",
+          "failureReason": null,
+          "createdAt": "2026-12-15T08:48:05.365Z",
+          "updatedAt": "2026-12-15T08:48:05.886Z",
+          "organization": {
+            "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+            "name": "E2E Studio mxogl84d",
+            "slug": "e2e-studio-mxogl84d"
+          },
+          "user": {
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxogl84d@example.com",
+            "avatarUrl": null
+          }
+        },
+        {
+          "id": "6a384227-ed10-4d7e-a282-6e708a7c9716",
+          "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "userId": "4d288e24-f246-489b-8225-5046534ae353",
           "plan": "PRO",
           "months": 3,
           "amount": 2565,
           "currency": "usd",
-          "status": "PAID",
+          "status": "CANCELLED",
           "provider": "STRIPE",
-          "stripeSessionId": null,
+          "stripeSessionId": "cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl",
           "stripePaymentIntentId": null,
-          "paidAt": "2026-12-05T06:34:56.034Z",
-          "failureReason": null,
-          "createdAt": "2026-12-05T06:34:56.034Z",
-          "updatedAt": "2026-12-15T06:34:57.193Z",
+          "paidAt": null,
+          "failureReason": "Checkout cancelled by the user",
+          "createdAt": "2026-12-15T08:48:03.287Z",
+          "updatedAt": "2026-12-15T08:48:05.347Z",
           "organization": {
-            "id": "15e86c45-4166-4db7-bb07-8b37a7c70def",
-            "name": "Nova Labs",
-            "slug": "nova-labs"
+            "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+            "name": "E2E Studio mxogl84d",
+            "slug": "e2e-studio-mxogl84d"
           },
           "user": {
-            "id": "ed82c052-e574-4907-b962-043ce3d87d4c",
-            "name": "Noah Manager",
-            "email": "manager2@sprintdesk.com",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxogl84d@example.com",
+            "avatarUrl": null
+          }
+        },
+        {
+          "id": "0eb7f7e0-bfe4-48e2-9d52-725fa32260a9",
+          "organizationId": "3b17849a-20bb-48e4-8eaa-20384add9f21",
+          "userId": "325e15d7-55e8-4476-8f01-24fbcb92de93",
+          "plan": "PRO",
+          "months": 1,
+          "amount": 900,
+          "currency": "usd",
+          "status": "PAID",
+          "provider": "STRIPE",
+          "stripeSessionId": "cs_test_a0U5bKlDhDR4CFg4K4j3RYUjyr3tNsr2s5anPO2QbVywwFyfm8oU04fMJD",
+          "stripePaymentIntentId": "pi_3UmrLmHTOh3bYJuj1XL5M1mP",
+          "paidAt": "2026-12-15T08:44:49.303Z",
+          "failureReason": null,
+          "createdAt": "2026-12-15T08:43:36.723Z",
+          "updatedAt": "2026-12-15T08:44:49.363Z",
+          "organization": {
+            "id": "3b17849a-20bb-48e4-8eaa-20384add9f21",
+            "name": "Acme Studio",
+            "slug": "acme-studio"
+          },
+          "user": {
+            "id": "325e15d7-55e8-4476-8f01-24fbcb92de93",
+            "name": "Maya Manager",
+            "email": "manager1@sprintdesk.com",
             "avatarUrl": null
           }
         }
@@ -368,16 +424,16 @@
       },
       "data": [
         {
-          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
           "name": "E2E Ava",
-          "email": "e2e.ava.mxobzgje@example.com",
+          "email": "e2e.ava.mxogl84d@example.com",
           "avatarUrl": null,
           "role": "MEMBER",
           "status": "ACTIVE",
           "provider": "LOCAL",
           "lastLoginAt": null,
-          "createdAt": "2026-12-15T06:39:06.197Z",
-          "updatedAt": "2026-12-15T06:39:07.340Z",
+          "createdAt": "2026-12-15T08:48:00.349Z",
+          "updatedAt": "2026-12-15T08:48:01.557Z",
           "ownedOrganizations": 0,
           "organizationMemberships": 1
         }
@@ -392,10 +448,10 @@
       "data": {
         "status": "ok",
         "environment": "development",
-        "uptimeSeconds": 240,
-        "timestamp": "2026-12-15T06:39:05.622Z",
+        "uptimeSeconds": 436,
+        "timestamp": "2026-12-15T08:47:59.705Z",
         "db": "up",
-        "dbLatencyMs": 1,
+        "dbLatencyMs": 79,
         "redis": "up"
       }
     }
@@ -413,21 +469,21 @@
       },
       "data": [
         {
-          "id": "baafc776-cfd8-4053-92ac-32851ff5a7bb",
-          "email": "e2e.ava.mxobzgje@example.com",
+          "id": "3f28ffd1-c826-45a3-ae76-b8c7dcf61616",
+          "email": "e2e.ava.mxogl84d@example.com",
           "status": "PENDING",
-          "expiresAt": "2026-12-22T06:39:08.236Z",
+          "expiresAt": "2026-12-22T08:48:02.512Z",
           "acceptedAt": null,
-          "createdAt": "2026-12-15T06:39:08.236Z",
+          "createdAt": "2026-12-15T08:48:02.513Z",
           "organization": {
-            "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-            "name": "E2E Studio mxobzgje",
-            "slug": "e2e-studio-mxobzgje"
+            "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+            "name": "E2E Studio mxogl84d",
+            "slug": "e2e-studio-mxogl84d"
           },
           "invitedBy": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           }
         }
@@ -448,43 +504,43 @@
       },
       "data": [
         {
-          "id": "c862bc4c-dfd8-4a13-b1f4-5eba5c064eda",
+          "id": "8961c047-2065-47c9-9430-14a56d82e830",
           "type": "COMMENT_MENTION",
           "title": "E2E manager mentioned you on WEB-1",
           "message": "Great work!",
           "data": {
-            "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-            "commentId": "f6626345-ec0c-4a68-8147-4c7580b63188",
-            "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876"
+            "taskId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+            "commentId": "0529ff3e-a06d-467e-9db8-f006a750a9e3",
+            "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f"
           },
           "readAt": null,
-          "createdAt": "2026-12-15T06:39:08.746Z"
+          "createdAt": "2026-12-15T08:48:03.142Z"
         },
         {
-          "id": "68dc112a-bba6-480a-aace-404548807e3a",
+          "id": "081aad7e-5051-4fc0-b369-5bafd5761b6a",
           "type": "TASK_STATUS_CHANGED",
           "title": "WEB-1 moved to DONE",
           "message": "\"Build the hero section\" moved from IN_REVIEW to DONE",
           "data": {
             "to": "DONE",
             "from": "IN_REVIEW",
-            "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-            "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876"
+            "taskId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+            "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f"
           },
           "readAt": null,
-          "createdAt": "2026-12-15T06:39:08.684Z"
+          "createdAt": "2026-12-15T08:48:03.075Z"
         },
         {
-          "id": "ed3e73cf-cd36-4724-8c8b-096adf56a3ee",
+          "id": "77bc312a-09e3-4509-9229-56b10dd4e294",
           "type": "TASK_ASSIGNED",
           "title": "WEB-1 was assigned to you",
           "message": "You were assigned \"Build the hero section\" in E2E Website.",
           "data": {
-            "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-            "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876"
+            "taskId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+            "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f"
           },
           "readAt": null,
-          "createdAt": "2026-12-15T06:39:08.497Z"
+          "createdAt": "2026-12-15T08:48:02.854Z"
         }
       ]
     }
@@ -502,18 +558,18 @@
       },
       "data": [
         {
-          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-          "name": "E2E Studio mxobzgje",
-          "slug": "e2e-studio-mxobzgje",
+          "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "name": "E2E Studio mxogl84d",
+          "slug": "e2e-studio-mxogl84d",
           "description": null,
           "plan": "FREE",
           "planExpiresAt": null,
-          "ownerId": "7375e158-04cc-4de0-996e-73dff8a3a610",
-          "createdAt": "2026-12-15T06:39:08.187Z",
+          "ownerId": "4d288e24-f246-489b-8225-5046534ae353",
+          "createdAt": "2026-12-15T08:48:02.428Z",
           "owner": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           },
           "storedPlan": "FREE",
@@ -534,11 +590,11 @@
       },
       "data": {
         "organization": {
-          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-          "name": "E2E Studio mxobzgje",
-          "slug": "e2e-studio-mxobzgje"
+          "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "name": "E2E Studio mxogl84d",
+          "slug": "e2e-studio-mxogl84d"
         },
-        "generatedAt": "2026-12-15T06:39:08.812Z",
+        "generatedAt": "2026-12-15T08:48:03.230Z",
         "plan": {
           "current": "FREE",
           "planExpiresAt": null,
@@ -558,7 +614,7 @@
           "archived": 0,
           "list": [
             {
-              "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+              "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
               "name": "E2E Website",
               "key": "WEB",
               "status": "ACTIVE",
@@ -569,7 +625,7 @@
               "completionRate": 14.3
             },
             {
-              "id": "83a73713-ce3e-425c-a409-00b11de360fc",
+              "id": "faff7acc-e67c-4a8d-b70f-6a7de9a9ac2e",
               "name": "E2E Mobile",
               "key": "MOB",
               "status": "ACTIVE",
@@ -580,7 +636,7 @@
               "completionRate": 0
             },
             {
-              "id": "949d68ec-a92d-413f-9407-64ca24037913",
+              "id": "c27cdd39-0f09-4765-9248-c1bb0d9c1d11",
               "name": "E2E Archive",
               "key": "ARC",
               "status": "ACTIVE",
@@ -616,9 +672,9 @@
           "users": [
             {
               "user": {
-                "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+                "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
                 "name": "E2E Ava",
-                "email": "e2e.ava.mxobzgje@example.com",
+                "email": "e2e.ava.mxogl84d@example.com",
                 "avatarUrl": null
               },
               "completedTasks": 1,
@@ -664,40 +720,40 @@
       },
       "data": [
         {
-          "id": "776f0a47-8733-4114-8c6d-88344d2e0f02",
-          "email": "e2e.ben.mxobzgje@example.com",
+          "id": "a7f1ce01-f2c5-455c-872f-89bdaba45c66",
+          "email": "e2e.ben.mxogl84d@example.com",
           "status": "ACCEPTED",
-          "expiresAt": "2026-12-22T06:39:08.297Z",
-          "acceptedAt": "2026-12-15T06:39:08.306Z",
-          "createdAt": "2026-12-15T06:39:08.297Z",
+          "expiresAt": "2026-12-22T08:48:02.599Z",
+          "acceptedAt": "2026-12-15T08:48:02.613Z",
+          "createdAt": "2026-12-15T08:48:02.600Z",
           "organization": {
-            "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-            "name": "E2E Studio mxobzgje",
-            "slug": "e2e-studio-mxobzgje"
+            "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+            "name": "E2E Studio mxogl84d",
+            "slug": "e2e-studio-mxogl84d"
           },
           "invitedBy": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           }
         },
         {
-          "id": "baafc776-cfd8-4053-92ac-32851ff5a7bb",
-          "email": "e2e.ava.mxobzgje@example.com",
+          "id": "3f28ffd1-c826-45a3-ae76-b8c7dcf61616",
+          "email": "e2e.ava.mxogl84d@example.com",
           "status": "ACCEPTED",
-          "expiresAt": "2026-12-22T06:39:08.236Z",
-          "acceptedAt": "2026-12-15T06:39:08.261Z",
-          "createdAt": "2026-12-15T06:39:08.236Z",
+          "expiresAt": "2026-12-22T08:48:02.512Z",
+          "acceptedAt": "2026-12-15T08:48:02.544Z",
+          "createdAt": "2026-12-15T08:48:02.513Z",
           "organization": {
-            "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-            "name": "E2E Studio mxobzgje",
-            "slug": "e2e-studio-mxobzgje"
+            "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+            "name": "E2E Studio mxogl84d",
+            "slug": "e2e-studio-mxogl84d"
           },
           "invitedBy": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           }
         }
@@ -717,36 +773,36 @@
       },
       "data": [
         {
-          "id": "42f77075-4386-4f60-84a7-dd31465e15a7",
-          "joinedAt": "2026-12-15T06:39:08.187Z",
+          "id": "7a50c8a2-1ddb-4c03-a2e6-87a2b978dc3e",
+          "joinedAt": "2026-12-15T08:48:02.428Z",
           "user": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null,
             "role": "MANAGER"
           },
           "isOwner": true
         },
         {
-          "id": "ae0d60c6-a76f-490a-89e3-1c1425d8df45",
-          "joinedAt": "2026-12-15T06:39:08.262Z",
+          "id": "8bd061fd-38c7-40e4-aee7-57a981bf3bbb",
+          "joinedAt": "2026-12-15T08:48:02.545Z",
           "user": {
-            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
             "name": "E2E Ava",
-            "email": "e2e.ava.mxobzgje@example.com",
+            "email": "e2e.ava.mxogl84d@example.com",
             "avatarUrl": null,
             "role": "MEMBER"
           },
           "isOwner": false
         },
         {
-          "id": "92f2cfb7-98b6-4455-ad86-9ff4f2109251",
-          "joinedAt": "2026-12-15T06:39:08.307Z",
+          "id": "fbc7ec34-f57b-4ee6-95b0-1b9f97f48817",
+          "joinedAt": "2026-12-15T08:48:02.614Z",
           "user": {
-            "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+            "id": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
             "name": "E2E ben",
-            "email": "e2e.ben.mxobzgje@example.com",
+            "email": "e2e.ben.mxogl84d@example.com",
             "avatarUrl": null,
             "role": "MEMBER"
           },
@@ -768,60 +824,60 @@
       },
       "data": [
         {
-          "id": "949d68ec-a92d-413f-9407-64ca24037913",
-          "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "id": "c27cdd39-0f09-4765-9248-c1bb0d9c1d11",
+          "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
           "name": "E2E Archive",
           "key": "ARC",
           "description": null,
           "status": "ACTIVE",
           "startDate": null,
           "dueDate": null,
-          "createdAt": "2026-12-15T06:39:08.374Z",
-          "updatedAt": "2026-12-15T06:39:08.374Z",
+          "createdAt": "2026-12-15T08:48:02.704Z",
+          "updatedAt": "2026-12-15T08:48:02.704Z",
           "createdBy": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           },
           "memberCount": 1,
           "taskCount": 0
         },
         {
-          "id": "83a73713-ce3e-425c-a409-00b11de360fc",
-          "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "id": "faff7acc-e67c-4a8d-b70f-6a7de9a9ac2e",
+          "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
           "name": "E2E Mobile",
           "key": "MOB",
           "description": null,
           "status": "ACTIVE",
           "startDate": null,
           "dueDate": null,
-          "createdAt": "2026-12-15T06:39:08.364Z",
-          "updatedAt": "2026-12-15T06:39:08.364Z",
+          "createdAt": "2026-12-15T08:48:02.693Z",
+          "updatedAt": "2026-12-15T08:48:02.693Z",
           "createdBy": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           },
           "memberCount": 1,
           "taskCount": 0
         },
         {
-          "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
-          "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
+          "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
           "name": "E2E Website",
           "key": "WEB",
           "description": null,
           "status": "ACTIVE",
           "startDate": null,
           "dueDate": "2027-03-31T00:00:00.000Z",
-          "createdAt": "2026-12-15T06:39:08.349Z",
-          "updatedAt": "2026-12-15T06:39:08.349Z",
+          "createdAt": "2026-12-15T08:48:02.670Z",
+          "updatedAt": "2026-12-15T08:48:02.670Z",
           "createdBy": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           },
           "memberCount": 3,
@@ -846,21 +902,21 @@
           "total": 1,
           "items": [
             {
-              "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+              "id": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
               "number": 1,
               "title": "Build the hero section",
               "status": "DONE",
               "priority": "HIGH",
               "dueDate": "2026-12-24T00:00:00.000Z",
               "project": {
-                "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+                "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
                 "key": "WEB",
                 "name": "E2E Website"
               },
               "assignee": {
-                "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+                "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
                 "name": "E2E Ava",
-                "email": "e2e.ava.mxobzgje@example.com",
+                "email": "e2e.ava.mxogl84d@example.com",
                 "avatarUrl": null
               },
               "key": "WEB-1",
@@ -869,6 +925,104 @@
           ]
         }
       }
+    }
+  },
+  "GET /payments/:paymentId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Payment retrieved successfully",
+      "data": {
+        "id": "6a384227-ed10-4d7e-a282-6e708a7c9716",
+        "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+        "userId": "4d288e24-f246-489b-8225-5046534ae353",
+        "plan": "PRO",
+        "months": 3,
+        "amount": 2565,
+        "currency": "usd",
+        "status": "PENDING",
+        "provider": "STRIPE",
+        "stripeSessionId": "cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl",
+        "stripePaymentIntentId": null,
+        "paidAt": null,
+        "failureReason": null,
+        "createdAt": "2026-12-15T08:48:03.287Z",
+        "updatedAt": "2026-12-15T08:48:04.020Z",
+        "organization": {
+          "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "name": "E2E Studio mxogl84d",
+          "slug": "e2e-studio-mxogl84d"
+        }
+      }
+    }
+  },
+  "GET /payments/cancel": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Payment cancelled. You have not been charged",
+      "data": {
+        "changed": true,
+        "payment": {
+          "id": "6a384227-ed10-4d7e-a282-6e708a7c9716",
+          "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "userId": "4d288e24-f246-489b-8225-5046534ae353",
+          "plan": "PRO",
+          "months": 3,
+          "amount": 2565,
+          "currency": "usd",
+          "status": "CANCELLED",
+          "provider": "STRIPE",
+          "stripeSessionId": "cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl",
+          "stripePaymentIntentId": null,
+          "paidAt": null,
+          "failureReason": "Checkout cancelled by the user",
+          "createdAt": "2026-12-15T08:48:03.287Z",
+          "updatedAt": "2026-12-15T08:48:05.347Z",
+          "organization": {
+            "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+            "name": "E2E Studio mxogl84d",
+            "slug": "e2e-studio-mxogl84d"
+          }
+        }
+      }
+    }
+  },
+  "GET /payments/my": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Payments retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "6a384227-ed10-4d7e-a282-6e708a7c9716",
+          "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "userId": "4d288e24-f246-489b-8225-5046534ae353",
+          "plan": "PRO",
+          "months": 3,
+          "amount": 2565,
+          "currency": "usd",
+          "status": "CANCELLED",
+          "provider": "STRIPE",
+          "stripeSessionId": "cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl",
+          "stripePaymentIntentId": null,
+          "paidAt": null,
+          "failureReason": "Checkout cancelled by the user",
+          "createdAt": "2026-12-15T08:48:03.287Z",
+          "updatedAt": "2026-12-15T08:48:05.347Z",
+          "organization": {
+            "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+            "name": "E2E Studio mxogl84d",
+            "slug": "e2e-studio-mxogl84d"
+          }
+        }
+      ]
     }
   },
   "GET /payments/plans": {
@@ -929,33 +1083,82 @@
       }
     }
   },
+  "GET /payments/success": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Payment verified. Acme Studio is on PRO until 2027-02-15",
+      "data": {
+        "verified": true,
+        "outcome": "already_paid",
+        "stripe": {
+          "sessionStatus": "complete",
+          "paymentStatus": "paid"
+        },
+        "payment": {
+          "id": "0eb7f7e0-bfe4-48e2-9d52-725fa32260a9",
+          "organizationId": "3b17849a-20bb-48e4-8eaa-20384add9f21",
+          "userId": "325e15d7-55e8-4476-8f01-24fbcb92de93",
+          "plan": "PRO",
+          "months": 1,
+          "amount": 900,
+          "currency": "usd",
+          "status": "PAID",
+          "provider": "STRIPE",
+          "stripeSessionId": "cs_test_a0U5bKlDhDR4CFg4K4j3RYUjyr3tNsr2s5anPO2QbVywwFyfm8oU04fMJD",
+          "stripePaymentIntentId": "pi_3UmrLmHTOh3bYJuj1XL5M1mP",
+          "paidAt": "2026-12-15T08:44:49.303Z",
+          "failureReason": null,
+          "createdAt": "2026-12-15T08:43:36.723Z",
+          "updatedAt": "2026-12-15T08:44:49.363Z",
+          "organization": {
+            "id": "3b17849a-20bb-48e4-8eaa-20384add9f21",
+            "name": "Acme Studio",
+            "slug": "acme-studio"
+          }
+        },
+        "organization": {
+          "id": "3b17849a-20bb-48e4-8eaa-20384add9f21",
+          "name": "Acme Studio",
+          "slug": "acme-studio",
+          "plan": "PRO",
+          "planExpiresAt": "2027-02-15T08:42:08.752Z",
+          "storedPlan": "PRO",
+          "limits": {
+            "maxActiveProjects": null,
+            "maxMembers": 50
+          }
+        }
+      }
+    }
+  },
   "GET /projects/:projectId": {
     "status": 200,
     "body": {
       "success": true,
       "message": "Project retrieved successfully",
       "data": {
-        "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
-        "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
+        "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
         "name": "E2E Website",
         "key": "WEB",
         "description": null,
         "status": "ACTIVE",
         "startDate": null,
         "dueDate": "2027-03-31T00:00:00.000Z",
-        "createdAt": "2026-12-15T06:39:08.349Z",
-        "updatedAt": "2026-12-15T06:39:08.349Z",
+        "createdAt": "2026-12-15T08:48:02.670Z",
+        "updatedAt": "2026-12-15T08:48:02.670Z",
         "createdBy": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "taskCounter": 0,
         "organization": {
-          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-          "name": "E2E Studio mxobzgje",
-          "slug": "e2e-studio-mxobzgje"
+          "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "name": "E2E Studio mxogl84d",
+          "slug": "e2e-studio-mxogl84d"
         },
         "labels": [],
         "isOwner": false,
@@ -963,28 +1166,28 @@
         "taskCount": 0,
         "members": [
           {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null,
             "role": "MANAGER",
-            "addedAt": "2026-12-15T06:39:08.349Z"
+            "addedAt": "2026-12-15T08:48:02.670Z"
           },
           {
-            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
             "name": "E2E Ava",
-            "email": "e2e.ava.mxobzgje@example.com",
+            "email": "e2e.ava.mxogl84d@example.com",
             "avatarUrl": null,
             "role": "MEMBER",
-            "addedAt": "2026-12-15T06:39:08.388Z"
+            "addedAt": "2026-12-15T08:48:02.720Z"
           },
           {
-            "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+            "id": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
             "name": "E2E ben",
-            "email": "e2e.ben.mxobzgje@example.com",
+            "email": "e2e.ben.mxogl84d@example.com",
             "avatarUrl": null,
             "role": "MEMBER",
-            "addedAt": "2026-12-15T06:39:08.388Z"
+            "addedAt": "2026-12-15T08:48:02.720Z"
           }
         ],
         "tasksByStatus": {
@@ -1013,12 +1216,12 @@
       },
       "data": {
         "project": {
-          "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "key": "WEB",
           "name": "E2E Website",
           "status": "ACTIVE"
         },
-        "generatedAt": "2026-12-15T06:39:08.801Z",
+        "generatedAt": "2026-12-15T08:48:03.200Z",
         "tasks": {
           "total": 8,
           "open": 6,
@@ -1045,7 +1248,7 @@
           "remaining": 0
         },
         "activeSprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "name": "Sprint 1",
           "startDate": "2026-12-16T00:00:00.000Z",
           "endDate": "2026-12-30T00:00:00.000Z",
@@ -1062,9 +1265,9 @@
         "workload": [
           {
             "user": {
-              "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+              "id": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
               "name": "E2E ben",
-              "email": "e2e.ben.mxobzgje@example.com",
+              "email": "e2e.ben.mxogl84d@example.com",
               "avatarUrl": null
             },
             "openTasks": 1,
@@ -1076,9 +1279,9 @@
           },
           {
             "user": {
-              "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+              "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
               "name": "E2E Ava",
-              "email": "e2e.ava.mxobzgje@example.com",
+              "email": "e2e.ava.mxogl84d@example.com",
               "avatarUrl": null
             },
             "openTasks": 0,
@@ -1099,12 +1302,12 @@
       "message": "Board retrieved successfully",
       "data": {
         "project": {
-          "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "key": "WEB",
           "name": "E2E Website"
         },
         "sprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "name": "Sprint 1",
           "goal": "Ship the landing page",
           "status": "ACTIVE",
@@ -1118,7 +1321,7 @@
             "points": 5,
             "tasks": [
               {
-                "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+                "id": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
                 "number": 1,
                 "title": "Build the hero section",
                 "status": "TODO",
@@ -1127,16 +1330,16 @@
                 "estimate": 5,
                 "dueDate": "2026-12-24T00:00:00.000Z",
                 "assignee": {
-                  "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+                  "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
                   "name": "E2E Ava",
-                  "email": "e2e.ava.mxobzgje@example.com",
+                  "email": "e2e.ava.mxogl84d@example.com",
                   "avatarUrl": null
                 },
                 "key": "WEB-1",
                 "overdue": false,
                 "labels": [
                   {
-                    "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+                    "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
                     "name": "frontend",
                     "color": "#3B82F6"
                   }
@@ -1172,11 +1375,11 @@
       "message": "Labels retrieved successfully",
       "data": [
         {
-          "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "name": "frontend",
           "color": "#3B82F6",
-          "createdAt": "2026-12-15T06:39:08.431Z",
+          "createdAt": "2026-12-15T08:48:02.784Z",
           "taskCount": 0
         }
       ]
@@ -1189,25 +1392,25 @@
       "message": "Sprints retrieved successfully",
       "data": [
         {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "name": "Sprint 1",
           "goal": "Ship the landing page",
           "status": "ACTIVE",
           "startDate": "2026-12-16T00:00:00.000Z",
           "endDate": "2026-12-30T00:00:00.000Z",
-          "startedAt": "2026-12-15T06:39:08.467Z",
+          "startedAt": "2026-12-15T08:48:02.822Z",
           "completedAt": null,
-          "createdAt": "2026-12-15T06:39:08.447Z",
-          "updatedAt": "2026-12-15T06:39:08.468Z",
+          "createdAt": "2026-12-15T08:48:02.801Z",
+          "updatedAt": "2026-12-15T08:48:02.822Z",
           "taskCount": 0,
           "doneCount": 0,
           "totalPoints": 0,
           "completedPoints": 0
         },
         {
-          "id": "cb9c9b1c-d171-473f-9b1d-53ab8f003117",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "082de195-63f3-4df6-a608-0348a22a5390",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "name": "Sprint 2",
           "goal": null,
           "status": "PLANNED",
@@ -1215,8 +1418,8 @@
           "endDate": "2027-01-14T00:00:00.000Z",
           "startedAt": null,
           "completedAt": null,
-          "createdAt": "2026-12-15T06:39:08.455Z",
-          "updatedAt": "2026-12-15T06:39:08.455Z",
+          "createdAt": "2026-12-15T08:48:02.808Z",
+          "updatedAt": "2026-12-15T08:48:02.808Z",
           "taskCount": 0,
           "doneCount": 0,
           "totalPoints": 0,
@@ -1238,8 +1441,8 @@
       },
       "data": [
         {
-          "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "number": 1,
           "title": "Build the hero section",
           "description": null,
@@ -1248,25 +1451,25 @@
           "position": 1000,
           "estimate": 5,
           "dueDate": "2026-12-24T00:00:00.000Z",
-          "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "sprintId": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "parentId": null,
           "completedAt": null,
-          "createdAt": "2026-12-15T06:39:08.489Z",
-          "updatedAt": "2026-12-15T06:39:08.489Z",
+          "createdAt": "2026-12-15T08:48:02.846Z",
+          "updatedAt": "2026-12-15T08:48:02.846Z",
           "assignee": {
-            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
             "name": "E2E Ava",
-            "email": "e2e.ava.mxobzgje@example.com",
+            "email": "e2e.ava.mxogl84d@example.com",
             "avatarUrl": null
           },
           "reporter": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           },
           "sprint": {
-            "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+            "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
             "name": "Sprint 1",
             "status": "ACTIVE"
           },
@@ -1274,7 +1477,7 @@
           "overdue": false,
           "labels": [
             {
-              "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+              "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
               "name": "frontend",
               "color": "#3B82F6"
             }
@@ -1284,10 +1487,10 @@
           "attachmentCount": 0
         },
         {
-          "id": "8d846539-b81e-4b87-9508-dfdd535aee1e",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "74ee6704-bba8-44dd-bf71-fda494ba640f",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "number": 2,
-          "title": "Parallel 1",
+          "title": "Parallel 2",
           "description": null,
           "status": "TODO",
           "priority": "MEDIUM",
@@ -1297,13 +1500,13 @@
           "sprintId": null,
           "parentId": null,
           "completedAt": null,
-          "createdAt": "2026-12-15T06:39:08.526Z",
-          "updatedAt": "2026-12-15T06:39:08.526Z",
+          "createdAt": "2026-12-15T08:48:02.879Z",
+          "updatedAt": "2026-12-15T08:48:02.879Z",
           "assignee": null,
           "reporter": {
-            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
             "name": "E2E Ava",
-            "email": "e2e.ava.mxobzgje@example.com",
+            "email": "e2e.ava.mxogl84d@example.com",
             "avatarUrl": null
           },
           "sprint": null,
@@ -1323,8 +1526,8 @@
       "success": true,
       "message": "Task retrieved successfully",
       "data": {
-        "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "number": 1,
         "title": "Build the hero section",
         "description": null,
@@ -1333,25 +1536,25 @@
         "position": 1000,
         "estimate": 5,
         "dueDate": "2026-12-24T00:00:00.000Z",
-        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "sprintId": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
         "parentId": null,
         "completedAt": null,
-        "createdAt": "2026-12-15T06:39:08.489Z",
-        "updatedAt": "2026-12-15T06:39:08.489Z",
+        "createdAt": "2026-12-15T08:48:02.846Z",
+        "updatedAt": "2026-12-15T08:48:02.846Z",
         "assignee": {
-          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
           "name": "E2E Ava",
-          "email": "e2e.ava.mxobzgje@example.com",
+          "email": "e2e.ava.mxogl84d@example.com",
           "avatarUrl": null
         },
         "reporter": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "sprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "name": "Sprint 1",
           "status": "ACTIVE"
         },
@@ -1359,7 +1562,7 @@
         "overdue": false,
         "labels": [
           {
-            "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+            "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
             "name": "frontend",
             "color": "#3B82F6"
           }
@@ -1370,7 +1573,7 @@
         "parent": null,
         "subtasks": [
           {
-            "id": "6aebfc75-4a7c-401c-939d-01ed25c8ba11",
+            "id": "740b94c6-226d-4661-9862-d96d3d8f9ac6",
             "number": 7,
             "title": "Export assets",
             "status": "TODO",
@@ -1402,10 +1605,10 @@
       },
       "data": [
         {
-          "id": "6f58d235-cd35-41e2-883c-dfa213da0307",
+          "id": "e7c7850a-cd08-4ee6-b147-26fb2448505d",
           "action": "TASK_STATUS_CHANGED",
           "entityType": "TASK",
-          "entityId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "entityId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
           "metadata": {
             "key": "WEB-1",
             "note": null,
@@ -1416,19 +1619,19 @@
               "status": "IN_REVIEW"
             }
           },
-          "createdAt": "2026-12-15T06:39:08.684Z",
+          "createdAt": "2026-12-15T08:48:03.074Z",
           "actor": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           }
         },
         {
-          "id": "2e7971c6-6c4f-4a90-bad5-b479c778397b",
+          "id": "950789a9-6849-456a-806b-44086713b18a",
           "action": "TASK_STATUS_CHANGED",
           "entityType": "TASK",
-          "entityId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "entityId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
           "metadata": {
             "key": "WEB-1",
             "note": null,
@@ -1439,19 +1642,19 @@
               "status": "IN_PROGRESS"
             }
           },
-          "createdAt": "2026-12-15T06:39:08.657Z",
+          "createdAt": "2026-12-15T08:48:03.045Z",
           "actor": {
-            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
             "name": "E2E Ava",
-            "email": "e2e.ava.mxobzgje@example.com",
+            "email": "e2e.ava.mxogl84d@example.com",
             "avatarUrl": null
           }
         },
         {
-          "id": "5aaa0501-badc-4805-bc01-e512a589aecc",
+          "id": "30f28981-f321-45f3-94ab-2b700e687303",
           "action": "TASK_STATUS_CHANGED",
           "entityType": "TASK",
-          "entityId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "entityId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
           "metadata": {
             "key": "WEB-1",
             "note": null,
@@ -1462,11 +1665,11 @@
               "status": "TODO"
             }
           },
-          "createdAt": "2026-12-15T06:39:08.646Z",
+          "createdAt": "2026-12-15T08:48:03.034Z",
           "actor": {
-            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
             "name": "E2E Ava",
-            "email": "e2e.ava.mxobzgje@example.com",
+            "email": "e2e.ava.mxogl84d@example.com",
             "avatarUrl": null
           }
         }
@@ -1494,15 +1697,15 @@
       },
       "data": [
         {
-          "id": "f6626345-ec0c-4a68-8147-4c7580b63188",
-          "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "id": "0529ff3e-a06d-467e-9db8-f006a750a9e3",
+          "taskId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
           "body": "Great work!",
           "editedAt": null,
-          "createdAt": "2026-12-15T06:39:08.744Z",
+          "createdAt": "2026-12-15T08:48:03.140Z",
           "author": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           }
         }
@@ -1522,8 +1725,8 @@
       },
       "data": [
         {
-          "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "number": 1,
           "title": "Build the hero section",
           "description": null,
@@ -1532,25 +1735,25 @@
           "position": 1000,
           "estimate": 5,
           "dueDate": "2026-12-24T00:00:00.000Z",
-          "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "sprintId": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "parentId": null,
           "completedAt": null,
-          "createdAt": "2026-12-15T06:39:08.489Z",
-          "updatedAt": "2026-12-15T06:39:08.489Z",
+          "createdAt": "2026-12-15T08:48:02.846Z",
+          "updatedAt": "2026-12-15T08:48:02.846Z",
           "assignee": {
-            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
             "name": "E2E Ava",
-            "email": "e2e.ava.mxobzgje@example.com",
+            "email": "e2e.ava.mxogl84d@example.com",
             "avatarUrl": null
           },
           "reporter": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           },
           "sprint": {
-            "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+            "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
             "name": "Sprint 1",
             "status": "ACTIVE"
           },
@@ -1558,7 +1761,7 @@
           "overdue": false,
           "labels": [
             {
-              "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+              "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
               "name": "frontend",
               "color": "#3B82F6"
             }
@@ -1567,11 +1770,11 @@
           "commentCount": 0,
           "attachmentCount": 0,
           "project": {
-            "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+            "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
             "key": "WEB",
             "name": "E2E Website"
           },
-          "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61"
+          "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832"
         }
       ]
     }
@@ -1582,15 +1785,15 @@
       "success": true,
       "message": "Profile retrieved successfully",
       "data": {
-        "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+        "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
         "name": "E2E ava",
-        "email": "e2e.ava.mxobzgje@example.com",
+        "email": "e2e.ava.mxogl84d@example.com",
         "avatarUrl": null,
         "role": "MEMBER",
         "status": "ACTIVE",
         "provider": "LOCAL",
         "lastLoginAt": null,
-        "createdAt": "2026-12-15T06:39:06.197Z",
+        "createdAt": "2026-12-15T08:48:00.349Z",
         "hasPassword": true,
         "googleLinked": false,
         "organizations": []
@@ -1603,16 +1806,16 @@
       "success": true,
       "message": "User role changed to MANAGER",
       "data": {
-        "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+        "id": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
         "name": "E2E ben",
-        "email": "e2e.ben.mxobzgje@example.com",
+        "email": "e2e.ben.mxogl84d@example.com",
         "avatarUrl": null,
         "role": "MANAGER",
         "status": "ACTIVE",
         "provider": "LOCAL",
-        "lastLoginAt": "2026-12-15T06:39:07.616Z",
-        "createdAt": "2026-12-15T06:39:06.474Z",
-        "updatedAt": "2026-12-15T06:39:08.858Z",
+        "lastLoginAt": "2026-12-15T08:48:01.835Z",
+        "createdAt": "2026-12-15T08:48:00.643Z",
+        "updatedAt": "2026-12-15T08:48:05.954Z",
         "ownedOrganizations": 0,
         "organizationMemberships": 1
       }
@@ -1624,16 +1827,16 @@
       "success": true,
       "message": "User suspended and signed out",
       "data": {
-        "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+        "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
         "name": "E2E Ava",
-        "email": "e2e.ava.mxobzgje@example.com",
+        "email": "e2e.ava.mxogl84d@example.com",
         "avatarUrl": null,
         "role": "MEMBER",
         "status": "SUSPENDED",
         "provider": "LOCAL",
         "lastLoginAt": null,
-        "createdAt": "2026-12-15T06:39:06.197Z",
-        "updatedAt": "2026-12-15T06:39:08.874Z",
+        "createdAt": "2026-12-15T08:48:00.349Z",
+        "updatedAt": "2026-12-15T08:48:05.973Z",
         "ownedOrganizations": 0,
         "organizationMemberships": 1,
         "revokedSessions": 1
@@ -1657,15 +1860,15 @@
       "success": true,
       "message": "Comment updated",
       "data": {
-        "id": "f6626345-ec0c-4a68-8147-4c7580b63188",
-        "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+        "id": "0529ff3e-a06d-467e-9db8-f006a750a9e3",
+        "taskId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
         "body": "Great work, thanks!",
-        "editedAt": "2026-12-15T06:39:08.757Z",
-        "createdAt": "2026-12-15T06:39:08.744Z",
+        "editedAt": "2026-12-15T08:48:03.155Z",
+        "createdAt": "2026-12-15T08:48:03.140Z",
         "author": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         }
       }
@@ -1677,17 +1880,17 @@
       "success": true,
       "message": "Notification marked as read",
       "data": {
-        "id": "c862bc4c-dfd8-4a13-b1f4-5eba5c064eda",
+        "id": "8961c047-2065-47c9-9430-14a56d82e830",
         "type": "COMMENT_MENTION",
         "title": "E2E manager mentioned you on WEB-1",
         "message": "Great work!",
         "data": {
-          "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-          "commentId": "f6626345-ec0c-4a68-8147-4c7580b63188",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876"
+          "taskId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+          "commentId": "0529ff3e-a06d-467e-9db8-f006a750a9e3",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f"
         },
-        "readAt": "2026-12-15T06:39:08.784Z",
-        "createdAt": "2026-12-15T06:39:08.746Z"
+        "readAt": "2026-12-15T08:48:03.183Z",
+        "createdAt": "2026-12-15T08:48:03.142Z"
       }
     }
   },
@@ -1707,18 +1910,18 @@
       "success": true,
       "message": "Organization updated successfully",
       "data": {
-        "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-        "name": "E2E Studio mxobzgje",
-        "slug": "e2e-studio-mxobzgje",
+        "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+        "name": "E2E Studio mxogl84d",
+        "slug": "e2e-studio-mxogl84d",
         "description": "E2E run",
         "plan": "FREE",
         "planExpiresAt": null,
-        "ownerId": "7375e158-04cc-4de0-996e-73dff8a3a610",
-        "createdAt": "2026-12-15T06:39:08.187Z",
+        "ownerId": "4d288e24-f246-489b-8225-5046534ae353",
+        "createdAt": "2026-12-15T08:48:02.428Z",
         "owner": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "storedPlan": "FREE",
@@ -1734,20 +1937,20 @@
       "success": true,
       "message": "Project updated successfully",
       "data": {
-        "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
-        "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
+        "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
         "name": "E2E Website",
         "key": "WEB",
         "description": "E2E project",
         "status": "ACTIVE",
         "startDate": null,
         "dueDate": "2027-03-31T00:00:00.000Z",
-        "createdAt": "2026-12-15T06:39:08.349Z",
-        "updatedAt": "2026-12-15T06:39:08.423Z",
+        "createdAt": "2026-12-15T08:48:02.670Z",
+        "updatedAt": "2026-12-15T08:48:02.776Z",
         "createdBy": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "memberCount": 3,
@@ -1761,20 +1964,20 @@
       "success": true,
       "message": "Project archived",
       "data": {
-        "id": "949d68ec-a92d-413f-9407-64ca24037913",
-        "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "id": "c27cdd39-0f09-4765-9248-c1bb0d9c1d11",
+        "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
         "name": "E2E Archive",
         "key": "ARC",
         "description": null,
         "status": "ARCHIVED",
         "startDate": null,
         "dueDate": null,
-        "createdAt": "2026-12-15T06:39:08.374Z",
-        "updatedAt": "2026-12-15T06:39:08.824Z",
+        "createdAt": "2026-12-15T08:48:02.704Z",
+        "updatedAt": "2026-12-15T08:48:03.266Z",
         "createdBy": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "memberCount": 1,
@@ -1788,8 +1991,8 @@
       "success": true,
       "message": "Sprint updated successfully",
       "data": {
-        "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "name": "Sprint 1",
         "goal": "Ship the landing page",
         "status": "PLANNED",
@@ -1797,8 +2000,8 @@
         "endDate": "2026-12-30T00:00:00.000Z",
         "startedAt": null,
         "completedAt": null,
-        "createdAt": "2026-12-15T06:39:08.447Z",
-        "updatedAt": "2026-12-15T06:39:08.461Z"
+        "createdAt": "2026-12-15T08:48:02.801Z",
+        "updatedAt": "2026-12-15T08:48:02.815Z"
       }
     }
   },
@@ -1808,8 +2011,8 @@
       "success": true,
       "message": "Task updated successfully",
       "data": {
-        "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "number": 1,
         "title": "Build the hero section",
         "description": null,
@@ -1818,25 +2021,25 @@
         "position": 1000,
         "estimate": 8,
         "dueDate": "2026-12-24T00:00:00.000Z",
-        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "sprintId": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
         "parentId": null,
         "completedAt": null,
-        "createdAt": "2026-12-15T06:39:08.489Z",
-        "updatedAt": "2026-12-15T06:39:08.623Z",
+        "createdAt": "2026-12-15T08:48:02.846Z",
+        "updatedAt": "2026-12-15T08:48:03.010Z",
         "assignee": {
-          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
           "name": "E2E Ava",
-          "email": "e2e.ava.mxobzgje@example.com",
+          "email": "e2e.ava.mxogl84d@example.com",
           "avatarUrl": null
         },
         "reporter": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "sprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "name": "Sprint 1",
           "status": "ACTIVE"
         },
@@ -1844,7 +2047,7 @@
         "overdue": false,
         "labels": [
           {
-            "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+            "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
             "name": "frontend",
             "color": "#3B82F6"
           }
@@ -1861,8 +2064,8 @@
       "success": true,
       "message": "Task WEB-8 assigned to E2E ben",
       "data": {
-        "id": "e5ee4727-9bed-4d7e-999a-b686f8ce4716",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "73d323af-f953-4d37-83b6-d1251770277e",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "number": 8,
         "title": "Write the copy",
         "description": null,
@@ -1871,25 +2074,25 @@
         "position": 1000,
         "estimate": null,
         "dueDate": null,
-        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "sprintId": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
         "parentId": null,
         "completedAt": null,
-        "createdAt": "2026-12-15T06:39:08.693Z",
-        "updatedAt": "2026-12-15T06:39:08.706Z",
+        "createdAt": "2026-12-15T08:48:03.084Z",
+        "updatedAt": "2026-12-15T08:48:03.097Z",
         "assignee": {
-          "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+          "id": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
           "name": "E2E ben",
-          "email": "e2e.ben.mxobzgje@example.com",
+          "email": "e2e.ben.mxogl84d@example.com",
           "avatarUrl": null
         },
         "reporter": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "sprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "name": "Sprint 1",
           "status": "ACTIVE"
         },
@@ -1908,8 +2111,8 @@
       "success": true,
       "message": "Task WEB-8 moved",
       "data": {
-        "id": "e5ee4727-9bed-4d7e-999a-b686f8ce4716",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "73d323af-f953-4d37-83b6-d1251770277e",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "number": 8,
         "title": "Write the copy",
         "description": null,
@@ -1921,18 +2124,18 @@
         "sprintId": null,
         "parentId": null,
         "completedAt": null,
-        "createdAt": "2026-12-15T06:39:08.693Z",
-        "updatedAt": "2026-12-15T06:39:08.716Z",
+        "createdAt": "2026-12-15T08:48:03.084Z",
+        "updatedAt": "2026-12-15T08:48:03.109Z",
         "assignee": {
-          "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+          "id": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
           "name": "E2E ben",
-          "email": "e2e.ben.mxobzgje@example.com",
+          "email": "e2e.ben.mxogl84d@example.com",
           "avatarUrl": null
         },
         "reporter": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "sprint": null,
@@ -1951,8 +2154,8 @@
       "success": true,
       "message": "Task WEB-1 moved to IN_PROGRESS",
       "data": {
-        "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "number": 1,
         "title": "Build the hero section",
         "description": null,
@@ -1961,25 +2164,25 @@
         "position": 1000,
         "estimate": 8,
         "dueDate": "2026-12-24T00:00:00.000Z",
-        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "sprintId": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
         "parentId": null,
         "completedAt": null,
-        "createdAt": "2026-12-15T06:39:08.489Z",
-        "updatedAt": "2026-12-15T06:39:08.645Z",
+        "createdAt": "2026-12-15T08:48:02.846Z",
+        "updatedAt": "2026-12-15T08:48:03.033Z",
         "assignee": {
-          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
           "name": "E2E Ava",
-          "email": "e2e.ava.mxobzgje@example.com",
+          "email": "e2e.ava.mxogl84d@example.com",
           "avatarUrl": null
         },
         "reporter": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "sprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "name": "Sprint 1",
           "status": "ACTIVE"
         },
@@ -1987,7 +2190,7 @@
         "overdue": false,
         "labels": [
           {
-            "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+            "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
             "name": "frontend",
             "color": "#3B82F6"
           }
@@ -2004,15 +2207,15 @@
       "success": true,
       "message": "Profile updated successfully",
       "data": {
-        "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+        "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
         "name": "E2E Ava",
-        "email": "e2e.ava.mxobzgje@example.com",
+        "email": "e2e.ava.mxogl84d@example.com",
         "avatarUrl": null,
         "role": "MEMBER",
         "status": "ACTIVE",
         "provider": "LOCAL",
         "lastLoginAt": null,
-        "createdAt": "2026-12-15T06:39:06.197Z"
+        "createdAt": "2026-12-15T08:48:00.349Z"
       }
     }
   },
@@ -2023,15 +2226,15 @@
       "message": "Logged in successfully",
       "data": {
         "user": {
-          "id": "1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9",
+          "id": "12abf44b-8f92-4aae-8003-72b3564ca601",
           "name": "Platform Admin",
           "email": "admin@sprintdesk.com",
           "avatarUrl": null,
           "role": "ADMIN",
           "status": "ACTIVE",
           "provider": "LOCAL",
-          "lastLoginAt": "2026-12-15T06:39:07.039Z",
-          "createdAt": "2026-12-15T06:34:57.053Z"
+          "lastLoginAt": "2026-12-15T08:48:01.226Z",
+          "createdAt": "2026-12-15T06:45:28.179Z"
         },
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>",
         "refreshToken": "<64-byte refresh token>"
@@ -2066,15 +2269,15 @@
       "message": "Account created successfully",
       "data": {
         "user": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null,
           "role": "MANAGER",
           "status": "ACTIVE",
           "provider": "LOCAL",
           "lastLoginAt": null,
-          "createdAt": "2026-12-15T06:39:05.905Z"
+          "createdAt": "2026-12-15T08:48:00.042Z"
         },
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>",
         "refreshToken": "<64-byte refresh token>"
@@ -2085,15 +2288,15 @@
     "status": 200,
     "body": {
       "success": true,
-      "message": "You joined E2E Studio mxobzgje",
+      "message": "You joined E2E Studio mxogl84d",
       "data": {
         "organization": {
-          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-          "name": "E2E Studio mxobzgje",
-          "slug": "e2e-studio-mxobzgje",
+          "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "name": "E2E Studio mxogl84d",
+          "slug": "e2e-studio-mxogl84d",
           "plan": "FREE"
         },
-        "joinedAt": "2026-12-15T06:39:08.262Z"
+        "joinedAt": "2026-12-15T08:48:02.545Z"
       }
     }
   },
@@ -2103,18 +2306,18 @@
       "success": true,
       "message": "Organization created successfully",
       "data": {
-        "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-        "name": "E2E Studio mxobzgje",
-        "slug": "e2e-studio-mxobzgje",
+        "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+        "name": "E2E Studio mxogl84d",
+        "slug": "e2e-studio-mxogl84d",
         "description": null,
         "plan": "FREE",
         "planExpiresAt": null,
-        "ownerId": "7375e158-04cc-4de0-996e-73dff8a3a610",
-        "createdAt": "2026-12-15T06:39:08.187Z",
+        "ownerId": "4d288e24-f246-489b-8225-5046534ae353",
+        "createdAt": "2026-12-15T08:48:02.428Z",
         "owner": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "storedPlan": "FREE",
@@ -2142,21 +2345,21 @@
       "message": "Invitation created (email could not be sent)",
       "data": {
         "invitation": {
-          "id": "baafc776-cfd8-4053-92ac-32851ff5a7bb",
-          "email": "e2e.ava.mxobzgje@example.com",
+          "id": "3f28ffd1-c826-45a3-ae76-b8c7dcf61616",
+          "email": "e2e.ava.mxogl84d@example.com",
           "status": "PENDING",
-          "expiresAt": "2026-12-22T06:39:08.236Z",
+          "expiresAt": "2026-12-22T08:48:02.512Z",
           "acceptedAt": null,
-          "createdAt": "2026-12-15T06:39:08.236Z",
+          "createdAt": "2026-12-15T08:48:02.513Z",
           "organization": {
-            "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
-            "name": "E2E Studio mxobzgje",
-            "slug": "e2e-studio-mxobzgje"
+            "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+            "name": "E2E Studio mxogl84d",
+            "slug": "e2e-studio-mxogl84d"
           },
           "invitedBy": {
-            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "id": "4d288e24-f246-489b-8225-5046534ae353",
             "name": "E2E manager",
-            "email": "e2e.manager.mxobzgje@example.com",
+            "email": "e2e.manager.mxogl84d@example.com",
             "avatarUrl": null
           }
         },
@@ -2171,24 +2374,65 @@
       "success": true,
       "message": "Project created successfully",
       "data": {
-        "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
-        "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "id": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
+        "organizationId": "1522643b-23f2-44bc-9613-64f2cd2ec832",
         "name": "E2E Website",
         "key": "WEB",
         "description": null,
         "status": "ACTIVE",
         "startDate": null,
         "dueDate": "2027-03-31T00:00:00.000Z",
-        "createdAt": "2026-12-15T06:39:08.349Z",
-        "updatedAt": "2026-12-15T06:39:08.349Z",
+        "createdAt": "2026-12-15T08:48:02.670Z",
+        "updatedAt": "2026-12-15T08:48:02.670Z",
         "createdBy": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "memberCount": 1,
         "taskCount": 0
+      }
+    }
+  },
+  "POST /payments/checkout": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Checkout session created. Open checkoutUrl to pay with Stripe",
+      "data": {
+        "paymentId": "6a384227-ed10-4d7e-a282-6e708a7c9716",
+        "status": "PENDING",
+        "checkoutUrl": "https://checkout.stripe.com/c/pay/cs_test_...",
+        "sessionId": "cs_test_a05XtkmfpLapvDrMRxifpBYQQEjCgdmIC3gW5Frv8ZOHIryBkctwnt2sHl",
+        "expiresAt": "2026-12-15T09:18:03.000Z",
+        "organization": {
+          "id": "1522643b-23f2-44bc-9613-64f2cd2ec832",
+          "name": "E2E Studio mxogl84d",
+          "currentPlan": "FREE",
+          "planExpiresAt": null
+        },
+        "months": 3,
+        "currency": "usd",
+        "unitAmount": 900,
+        "subtotal": 2700,
+        "discountPercent": 5,
+        "amount": 2565
+      }
+    }
+  },
+  "POST /payments/webhook": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Webhook processed",
+      "data": {
+        "received": true,
+        "duplicate": false,
+        "eventId": "evt_e2e_mxogl84d",
+        "type": "checkout.session.completed",
+        "outcome": "upgraded",
+        "paymentId": "c5c715f7-6625-48b1-895c-76d676bd0a36"
       }
     }
   },
@@ -2198,11 +2442,11 @@
       "success": true,
       "message": "Label created successfully",
       "data": {
-        "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "name": "frontend",
         "color": "#3B82F6",
-        "createdAt": "2026-12-15T06:39:08.431Z"
+        "createdAt": "2026-12-15T08:48:02.784Z"
       }
     }
   },
@@ -2214,15 +2458,15 @@
       "data": {
         "added": [
           {
-            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
             "name": "E2E Ava",
-            "email": "e2e.ava.mxobzgje@example.com",
+            "email": "e2e.ava.mxogl84d@example.com",
             "avatarUrl": null
           },
           {
-            "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+            "id": "d7e00ac8-8602-4181-a7f9-f9fadc127bc5",
             "name": "E2E ben",
-            "email": "e2e.ben.mxobzgje@example.com",
+            "email": "e2e.ben.mxogl84d@example.com",
             "avatarUrl": null
           }
         ],
@@ -2236,8 +2480,8 @@
       "success": true,
       "message": "Sprint created successfully",
       "data": {
-        "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "name": "Sprint 1",
         "goal": "Ship it",
         "status": "PLANNED",
@@ -2245,8 +2489,8 @@
         "endDate": "2026-12-30T00:00:00.000Z",
         "startedAt": null,
         "completedAt": null,
-        "createdAt": "2026-12-15T06:39:08.447Z",
-        "updatedAt": "2026-12-15T06:39:08.447Z"
+        "createdAt": "2026-12-15T08:48:02.801Z",
+        "updatedAt": "2026-12-15T08:48:02.801Z"
       }
     }
   },
@@ -2256,8 +2500,8 @@
       "success": true,
       "message": "Task WEB-1 created successfully",
       "data": {
-        "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
-        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "id": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
+        "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
         "number": 1,
         "title": "Build the hero section",
         "description": null,
@@ -2266,25 +2510,25 @@
         "position": 1000,
         "estimate": 5,
         "dueDate": "2026-12-24T00:00:00.000Z",
-        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "sprintId": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
         "parentId": null,
         "completedAt": null,
-        "createdAt": "2026-12-15T06:39:08.489Z",
-        "updatedAt": "2026-12-15T06:39:08.489Z",
+        "createdAt": "2026-12-15T08:48:02.846Z",
+        "updatedAt": "2026-12-15T08:48:02.846Z",
         "assignee": {
-          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "id": "41b6e0f9-0594-4cca-997a-d545d71ca16a",
           "name": "E2E Ava",
-          "email": "e2e.ava.mxobzgje@example.com",
+          "email": "e2e.ava.mxogl84d@example.com",
           "avatarUrl": null
         },
         "reporter": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
         "sprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
           "name": "Sprint 1",
           "status": "ACTIVE"
         },
@@ -2292,7 +2536,7 @@
         "overdue": false,
         "labels": [
           {
-            "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+            "id": "378c8931-e2ca-4519-a0fe-1fc9ba9c3eac",
             "name": "frontend",
             "color": "#3B82F6"
           }
@@ -2310,17 +2554,17 @@
       "message": "Sprint completed",
       "data": {
         "sprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "name": "Sprint 1",
           "goal": "Ship the landing page",
           "status": "COMPLETED",
           "startDate": "2026-12-16T00:00:00.000Z",
           "endDate": "2026-12-30T00:00:00.000Z",
-          "startedAt": "2026-12-15T06:39:08.467Z",
-          "completedAt": "2026-12-15T06:39:09.470Z",
-          "createdAt": "2026-12-15T06:39:08.447Z",
-          "updatedAt": "2026-12-15T06:39:09.471Z"
+          "startedAt": "2026-12-15T08:48:02.822Z",
+          "completedAt": "2026-12-15T08:48:06.606Z",
+          "createdAt": "2026-12-15T08:48:02.801Z",
+          "updatedAt": "2026-12-15T08:48:06.607Z"
         },
         "summary": {
           "totalTasks": 3,
@@ -2342,17 +2586,17 @@
       "message": "Sprint started",
       "data": {
         "sprint": {
-          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
-          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "id": "7fa4d890-0082-4c9c-a4cc-76f36bc86358",
+          "projectId": "62adca0a-f036-4d78-8a23-96e5b9210d5f",
           "name": "Sprint 1",
           "goal": "Ship the landing page",
           "status": "ACTIVE",
           "startDate": "2026-12-16T00:00:00.000Z",
           "endDate": "2026-12-30T00:00:00.000Z",
-          "startedAt": "2026-12-15T06:39:08.467Z",
+          "startedAt": "2026-12-15T08:48:02.822Z",
           "completedAt": null,
-          "createdAt": "2026-12-15T06:39:08.447Z",
-          "updatedAt": "2026-12-15T06:39:08.468Z"
+          "createdAt": "2026-12-15T08:48:02.801Z",
+          "updatedAt": "2026-12-15T08:48:02.822Z"
         },
         "notifiedAssignees": 0
       }
@@ -2364,20 +2608,18 @@
       "success": true,
       "message": "Comment added",
       "data": {
-        "id": "f6626345-ec0c-4a68-8147-4c7580b63188",
-        "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+        "id": "0529ff3e-a06d-467e-9db8-f006a750a9e3",
+        "taskId": "d3663686-8a2b-4c2f-b1bf-6de114e3a0e5",
         "body": "Great work!",
         "editedAt": null,
-        "createdAt": "2026-12-15T06:39:08.744Z",
+        "createdAt": "2026-12-15T08:48:03.140Z",
         "author": {
-          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "id": "4d288e24-f246-489b-8225-5046534ae353",
           "name": "E2E manager",
-          "email": "e2e.manager.mxobzgje@example.com",
+          "email": "e2e.manager.mxogl84d@example.com",
           "avatarUrl": null
         },
-        "mentionedUserIds": [
-          "26aa8939-d547-4779-b82c-6ff48f54c3b3"
-        ]
+        "mentionedUserIds": ["41b6e0f9-0594-4cca-997a-d545d71ca16a"]
       }
     }
   }
