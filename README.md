@@ -5,11 +5,11 @@ track tasks on a kanban board, collaborate with comments and attachments, and up
 **PRO plan through Stripe**.
 
 > Backend-only REST API (no frontend). It is demonstrated through Postman and Swagger.
-> 🚧 Work in progress. Live URL, API docs and the video link are added when the project is complete.
+> 🚧 Live URL, published Postman docs and the video link are added with the deployment.
 
 ---
 
-## ✨ Features (planned scope)
+## ✨ Features
 
 - **Auth:** email/password, Google OAuth 2.0 (GCP), JWT access tokens + rotating refresh tokens
 - **3 roles, strictly enforced:** `ADMIN` (platform), `MANAGER` (workspace owner), `MEMBER` (team member),
@@ -18,8 +18,9 @@ track tasks on a kanban board, collaborate with comments and attachments, and up
 - **Work management:** projects with keys (`WEB-12`), sprints (plan → start → complete), tasks and subtasks,
   labels, a kanban board and a strict task status state machine
 - **Collaboration:** comments with mentions, Cloudinary attachments, in-app notifications
-- **Payments:** Stripe Checkout (test mode) with a signed, idempotent webhook
-- **Admin:** user management, dashboard statistics and audit logs
+- **Payments:** Stripe Checkout (test mode), a signed and idempotent webhook, server-side success verification
+- **Admin:** user management (role / suspend), dashboard statistics, organizations, payments and audit logs
+- **Docs & tests:** Swagger UI generated from the Zod schemas, a runnable Postman collection, an end-to-end test script
 - **Quality:** Zod validation, one response format, soft deletes, audit logs, Redis caching, rate limiting
 
 ## 🧰 Tech Stack
@@ -44,12 +45,16 @@ src/
 ├── server.ts            # local: app.listen(); Vercel: default export of the app
 ├── app.ts               # middlewares, routes, 404 and the global error handler
 ├── config/env.ts        # Zod-validated environment (fails fast)
-├── lib/                 # prisma, redis, cloudinary, Google OAuth client, mailer
+├── lib/                 # prisma, redis, stripe, cloudinary, Google OAuth client, mailer
 ├── middlewares/         # auth (JWT + roles), error handler, validation, rate limiting, uploads, 404
 ├── constants/           # task status state machine
 ├── utils/               # errors, responses, pagination, tokens, cache, audit, notifications, access checks, plans
 ├── routes/index.ts      # mounts every module under /api/v1
+├── docs/                # endpoint registry → OpenAPI spec + Swagger UI, recorded response examples
 └── modules/<name>/      # <name>.routes | controller | service | validation .ts
+scripts/
+├── e2e.ts               # end-to-end test against a running API (local or live)
+└── generate-postman.ts  # builds the Postman collection + environment in docs/
 prisma/
 ├── schema.prisma        # 17 models, enums, relations and indexes
 ├── migrations/          # includes a hand-written SQL migration (partial unique indexes + CHECKs)
@@ -111,6 +116,8 @@ curl http://localhost:5000/api/v1/health
 | `npm run db:deploy` | Apply migrations in production |
 | `npm run db:seed` | Reset the database and load demo data |
 | `npm run db:studio` | Open Prisma Studio |
+| `npm run test:e2e` | End-to-end test against `BASE_URL` (default `http://localhost:5000`); `-- --record` saves real responses as docs examples |
+| `npm run docs:postman` | Regenerate the Postman collection and environment in `docs/` |
 
 ## 👤 Demo Accounts (seed data)
 
@@ -123,7 +130,7 @@ curl http://localhost:5000/api/v1/health
 The seed creates 2 organizations (Acme Studio on FREE, Nova Labs on PRO), 3 projects, 4 sprints, 24 tasks with
 subtasks and labels, comments, notifications, a paid payment and audit log entries.
 
-## 🔗 Endpoints Available Now
+## 🔗 Endpoints (78)
 
 Base URL: `/api/v1`. 🔐 = needs `Authorization: Bearer <accessToken>`.
 
@@ -192,6 +199,21 @@ Base URL: `/api/v1`. 🔐 = needs `Authorization: Bearer <accessToken>`.
 | PATCH | `/notifications/:notificationId/read` | 🔐 Any | Mark one as read |
 | PATCH | `/notifications/read-all` | 🔐 Any | Mark all as read |
 | GET | `/organizations/:orgId/search` | 🔐 Manager, Member | Search projects and tasks (`?q=`, `type=all\|projects\|tasks`) |
+| GET | `/organizations/:orgId/analytics` | 🔐 Owner, Admin | Plan usage, tasks by status, overdue, top contributors, 30-day trend. Redis cached |
+| GET | `/payments/plans` | Public | FREE / PRO limits and PRO prices for 1, 3, 6, 12 months |
+| POST | `/payments/checkout` | 🔐 Owner | `{ organizationId, months }` → PENDING payment + Stripe Checkout URL. Price computed on the server |
+| POST | `/payments/webhook` | Stripe | Signature-verified raw body, idempotent per event id |
+| GET | `/payments/success` | Public (`?session_id`) | Stripe success redirect, verified with the Stripe API |
+| GET | `/payments/cancel` | Public (`?paymentId`) | Stripe cancel redirect: session expired, payment `CANCELLED` |
+| GET | `/payments/my` | 🔐 Manager | My payment history, `status` / `organizationId` filters |
+| GET | `/payments/:paymentId` | 🔐 Payer, Admin | Payment status tracking (a PENDING one is re-checked with Stripe) |
+| GET | `/admin/dashboard-stats` | 🔐 Admin | Users, organizations, projects, tasks, revenue, payments. Redis cached 60 s |
+| GET | `/admin/users` | 🔐 Admin | `role`, `status`, `provider`, `search`, sorting, pagination |
+| PATCH | `/admin/users/:userId/role` | 🔐 Admin | Change a role (not your own, not the last admin, not a manager who owns organizations) |
+| PATCH | `/admin/users/:userId/status` | 🔐 Admin | Suspend (signs the user out everywhere at once) or reactivate, with a reason |
+| GET | `/admin/organizations` | 🔐 Admin | Effective `plan`, `search`, `includeDeleted` |
+| GET | `/admin/payments` | 🔐 Admin | `status`, `organizationId`, `userId`, `from` / `to`; `meta.paidAmount` |
+| GET | `/admin/audit-logs` | 🔐 Admin | `action`, `entityType`, `entityId`, `actorId`, `organizationId`, `from` / `to` |
 
 ### Task workflow
 
@@ -206,12 +228,30 @@ TODO / IN_PROGRESS / IN_REVIEW ──cancel*──► CANCELLED ──restore*�
 An invalid transition answers **409** with the allowed next statuses; a member trying a manager-only step gets
 **403**. A task needs an assignee before it starts, and a parent can only be `DONE` when all its subtasks are closed.
 
+### Payment flow (Stripe, test mode)
+
+```text
+POST /payments/checkout ──► Payment PENDING + Stripe Checkout Session ──► checkoutUrl
+   user pays with 4242 4242 4242 4242
+Stripe ──► POST /payments/webhook (signed)  ┐  whichever arrives first marks the payment PAID and extends
+Browser ─► GET  /payments/success?session_id ┘  the organization's PRO plan; the other one is a no-op
+GET /payments/cancel?paymentId ──► session expired at Stripe, payment CANCELLED
+```
+
+The webhook stores each Stripe event id in the same transaction as the change it causes, so a repeated delivery
+is acknowledged and ignored. The payment update is guarded on its status, and the plan expiry is extended in one
+SQL statement (from the current expiry while PRO is active, otherwise from now), so the organization is upgraded
+exactly once per payment even when several requests race. The amount Stripe collected must match the stored
+amount. Local webhooks: `stripe listen --forward-to localhost:5000/api/v1/payments/webhook`.
+
 ### Caching and rate limiting
 
-Redis (`REDIS_URL`) caches project analytics (120 s) and the auth middleware's user lookup (60 s); both are
-dropped as soon as the underlying data changes. Rate-limit counters live in Redis too, so every serverless
+Redis (`REDIS_URL`) caches project and organization analytics (120 s), the admin dashboard (60 s) and the auth
+middleware's user lookup (60 s); analytics and the user lookup are dropped as soon as the underlying data changes
+(a suspension applies on the very next request). Rate-limit counters live in Redis too, so every serverless
 instance shares them. If Redis is down, the API keeps working: the cache is skipped and rate limits are counted
-in memory. File uploads need the Cloudinary variables; without them upload routes answer **503**.
+in memory. File uploads need the Cloudinary variables and payments the Stripe variables; without them those
+routes answer **503**. Checkout is limited to 10 per 10 minutes per user; the webhook is not rate limited.
 
 ### Roles
 
@@ -224,9 +264,33 @@ in memory. File uploads need the Cloudinary variables; without them upload route
 On top of the role, every organization route checks that you belong to that organization (owner or member);
 otherwise the API answers **403**.
 
+## 📚 API Documentation
+
+- **Swagger UI:** `GET /api/v1/docs` (spec: `/api/v1/docs/openapi.json`). Every endpoint has its access rule,
+  parameters, a request schema generated from the same Zod schema that validates it, and a real response example
+  recorded by the e2e test. Click **Authorize** and paste an `accessToken` to try requests.
+- **Postman:** see below. Both are built from one registry, `src/docs/endpoints.ts`.
+
 ## 📮 Postman
 
-Import `docs/SprintDesk.postman_collection.json` and `docs/SprintDesk.postman_environment.json`, select the
-**SprintDesk Local** environment, then run the three *Login* requests: they save `adminToken`, `managerToken` and
-`memberToken`, and every request already uses the right token. Running the whole collection in order also works
-(create organization → invite → accept → revoke → cleanup).
+Import `docs/SprintDesk.postman_collection.json` and `docs/SprintDesk.postman_environment.json` and select the
+**SprintDesk Local** environment (change `baseUrl` for the live API). The collection has a folder per module,
+the right token on every request, a saved example response, and test scripts that check the status code and save
+the ids that later requests use. Run it top to bottom with the Collection Runner on freshly seeded data: it logs
+in as all three roles, registers a new member, creates an organization, invites and accepts, runs a project,
+sprint and task through the state machine, shows the 403s, starts a checkout, exercises the admin routes, and
+cleans up in the last folder. Regenerate it with `npm run docs:postman`.
+
+## 🧪 Testing
+
+```bash
+npm run test:e2e                                    # against http://localhost:5000
+BASE_URL=https://<app>.vercel.app npm run test:e2e  # against the live API
+```
+
+`scripts/e2e.ts` registers its own users and organization and checks about 150 things: the 3 roles and their
+403s, 401 / 404 / 400 responses, validation, refresh token reuse detection, invitations and seat limits, plan
+limits, the task state machine, 5 parallel task creates getting distinct numbers, archived projects being
+read-only, notifications, cache hits, payments, admin suspension and audit logs, sprint completion and soft
+deletes. Steps that need Stripe or Cloudinary keys are skipped when the server has none. The auth routes allow
+10 requests per 15 minutes per IP, so wait between runs.
