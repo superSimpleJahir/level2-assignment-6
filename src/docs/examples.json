@@ -1,1 +1,2384 @@
-{}
+{
+  "DELETE /comments/:commentId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Comment deleted",
+      "data": {
+        "id": "f6626345-ec0c-4a68-8147-4c7580b63188",
+        "deletedAt": "2026-12-15T06:39:09.486Z"
+      }
+    }
+  },
+  "DELETE /invitations/:invitationId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Invitation revoked",
+      "data": {
+        "id": "74f4b285-2c24-4083-aacd-f5358f23b76c",
+        "email": "e2e.ben.mxobzgje@example.com",
+        "status": "REVOKED",
+        "expiresAt": "2026-12-22T06:39:08.275Z",
+        "acceptedAt": null,
+        "createdAt": "2026-12-15T06:39:08.276Z",
+        "organization": {
+          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Studio mxobzgje",
+          "slug": "e2e-studio-mxobzgje"
+        },
+        "invitedBy": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        }
+      }
+    }
+  },
+  "DELETE /labels/:labelId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Label deleted successfully",
+      "data": {
+        "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "name": "frontend",
+        "color": "#3B82F6",
+        "createdAt": "2026-12-15T06:39:08.431Z",
+        "removedFromTasks": 1
+      }
+    }
+  },
+  "DELETE /organizations/:orgId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Organization deleted successfully",
+      "data": {
+        "id": "090ef535-f60d-4c0b-ab08-59e9f7957c93",
+        "deletedAt": "2026-12-15T06:39:09.532Z",
+        "deletedProjects": 0,
+        "deletedTasks": 0,
+        "revokedInvitations": 0
+      }
+    }
+  },
+  "DELETE /organizations/:orgId/members/:userId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Member removed from the organization",
+      "data": {
+        "userId": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+        "removedFromProjects": 0,
+        "unassignedTasks": 0
+      }
+    }
+  },
+  "DELETE /projects/:projectId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Project deleted successfully",
+      "data": {
+        "id": "83a73713-ce3e-425c-a409-00b11de360fc",
+        "deletedAt": "2026-12-15T06:39:09.514Z",
+        "deletedTasks": 0
+      }
+    }
+  },
+  "DELETE /projects/:projectId/members/:userId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Member removed from the project",
+      "data": {
+        "userId": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+        "unassignedTasks": 0
+      }
+    }
+  },
+  "DELETE /tasks/:taskId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Task WEB-8 deleted successfully",
+      "data": {
+        "id": "e5ee4727-9bed-4d7e-999a-b686f8ce4716",
+        "key": "WEB-8",
+        "deletedAt": "2026-12-15T06:39:09.499Z",
+        "deletedSubtasks": 0
+      }
+    }
+  },
+  "GET /": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Welcome to the SprintDesk API",
+      "data": {
+        "name": "SprintDesk API",
+        "description": "Multi-tenant project management SaaS backend",
+        "version": "v1",
+        "baseUrl": "/api/v1",
+        "health": "/api/v1/health",
+        "docs": "/api/v1/docs"
+      }
+    }
+  },
+  "GET /admin/audit-logs": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Audit logs retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 2,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "7f7277ee-f44b-4f8b-8f72-744095541931",
+          "action": "USER_STATUS_UPDATED",
+          "entityType": "USER",
+          "entityId": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "metadata": {
+            "after": {
+              "status": "ACTIVE"
+            },
+            "before": {
+              "status": "SUSPENDED"
+            },
+            "reason": null,
+            "revokedSessions": 0
+          },
+          "ipAddress": "::ffff:127.0.0.1",
+          "userAgent": "node",
+          "createdAt": "2026-12-15T06:39:09.158Z",
+          "actor": {
+            "id": "1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9",
+            "name": "Platform Admin",
+            "email": "admin@sprintdesk.com",
+            "avatarUrl": null,
+            "role": "ADMIN"
+          },
+          "organization": null
+        },
+        {
+          "id": "3b794b6e-9426-41a5-8527-165a48533378",
+          "action": "USER_STATUS_UPDATED",
+          "entityType": "USER",
+          "entityId": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "metadata": {
+            "after": {
+              "status": "SUSPENDED"
+            },
+            "before": {
+              "status": "ACTIVE"
+            },
+            "reason": "E2E test",
+            "revokedSessions": 1
+          },
+          "ipAddress": "::ffff:127.0.0.1",
+          "userAgent": "node",
+          "createdAt": "2026-12-15T06:39:08.877Z",
+          "actor": {
+            "id": "1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9",
+            "name": "Platform Admin",
+            "email": "admin@sprintdesk.com",
+            "avatarUrl": null,
+            "role": "ADMIN"
+          },
+          "organization": null
+        }
+      ]
+    }
+  },
+  "GET /admin/dashboard-stats": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Dashboard stats retrieved successfully",
+      "meta": {
+        "cached": true
+      },
+      "data": {
+        "generatedAt": "2026-12-15T06:38:29.036Z",
+        "users": {
+          "total": 13,
+          "byRole": {
+            "ADMIN": 1,
+            "MANAGER": 4,
+            "MEMBER": 8
+          },
+          "byStatus": {
+            "ACTIVE": 13,
+            "SUSPENDED": 0
+          },
+          "newLast7Days": 13,
+          "newLast30Days": 13
+        },
+        "organizations": {
+          "total": 4,
+          "byPlan": {
+            "FREE": 3,
+            "PRO": 1
+          }
+        },
+        "projects": {
+          "ACTIVE": 5,
+          "ARCHIVED": 1
+        },
+        "tasks": {
+          "TODO": 16,
+          "IN_PROGRESS": 5,
+          "IN_REVIEW": 2,
+          "DONE": 7,
+          "CANCELLED": 2
+        },
+        "revenue": {
+          "currency": "usd",
+          "amountsAreIn": "cents",
+          "total": 2565,
+          "paidPayments": 1,
+          "last30Days": 2565,
+          "paidPaymentsLast30Days": 1
+        },
+        "payments": {
+          "PENDING": 0,
+          "PAID": 1,
+          "FAILED": 0,
+          "CANCELLED": 0
+        },
+        "auditEventsLast24h": 122
+      }
+    }
+  },
+  "GET /admin/organizations": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Organizations retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 2,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "090ef535-f60d-4c0b-ab08-59e9f7957c93",
+          "name": "E2E Other mxobzgje",
+          "slug": "e2e-other-mxobzgje",
+          "plan": "FREE",
+          "planExpiresAt": null,
+          "createdAt": "2026-12-15T06:39:08.204Z",
+          "deletedAt": null,
+          "owner": {
+            "id": "c052fe15-3eab-42ac-b286-9dac0d712a0e",
+            "name": "E2E other-manager",
+            "email": "e2e.other-manager.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "storedPlan": "FREE",
+          "memberCount": 1,
+          "projectCount": 0,
+          "paidPayments": 0
+        },
+        {
+          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Studio mxobzgje",
+          "slug": "e2e-studio-mxobzgje",
+          "plan": "FREE",
+          "planExpiresAt": null,
+          "createdAt": "2026-12-15T06:39:08.187Z",
+          "deletedAt": null,
+          "owner": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "storedPlan": "FREE",
+          "memberCount": 3,
+          "projectCount": 3,
+          "paidPayments": 0
+        }
+      ]
+    }
+  },
+  "GET /admin/payments": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Payments retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1,
+        "paidAmount": 2565,
+        "currency": "usd"
+      },
+      "data": [
+        {
+          "id": "7b43fab1-492a-4243-9b0d-5fd57816d17f",
+          "organizationId": "15e86c45-4166-4db7-bb07-8b37a7c70def",
+          "userId": "ed82c052-e574-4907-b962-043ce3d87d4c",
+          "plan": "PRO",
+          "months": 3,
+          "amount": 2565,
+          "currency": "usd",
+          "status": "PAID",
+          "provider": "STRIPE",
+          "stripeSessionId": null,
+          "stripePaymentIntentId": null,
+          "paidAt": "2026-12-05T06:34:56.034Z",
+          "failureReason": null,
+          "createdAt": "2026-12-05T06:34:56.034Z",
+          "updatedAt": "2026-12-15T06:34:57.193Z",
+          "organization": {
+            "id": "15e86c45-4166-4db7-bb07-8b37a7c70def",
+            "name": "Nova Labs",
+            "slug": "nova-labs"
+          },
+          "user": {
+            "id": "ed82c052-e574-4907-b962-043ce3d87d4c",
+            "name": "Noah Manager",
+            "email": "manager2@sprintdesk.com",
+            "avatarUrl": null
+          }
+        }
+      ]
+    }
+  },
+  "GET /admin/users": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Users retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "name": "E2E Ava",
+          "email": "e2e.ava.mxobzgje@example.com",
+          "avatarUrl": null,
+          "role": "MEMBER",
+          "status": "ACTIVE",
+          "provider": "LOCAL",
+          "lastLoginAt": null,
+          "createdAt": "2026-12-15T06:39:06.197Z",
+          "updatedAt": "2026-12-15T06:39:07.340Z",
+          "ownedOrganizations": 0,
+          "organizationMemberships": 1
+        }
+      ]
+    }
+  },
+  "GET /health": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Service is healthy",
+      "data": {
+        "status": "ok",
+        "environment": "development",
+        "uptimeSeconds": 240,
+        "timestamp": "2026-12-15T06:39:05.622Z",
+        "db": "up",
+        "dbLatencyMs": 1,
+        "redis": "up"
+      }
+    }
+  },
+  "GET /invitations/my": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Your pending invitations",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "baafc776-cfd8-4053-92ac-32851ff5a7bb",
+          "email": "e2e.ava.mxobzgje@example.com",
+          "status": "PENDING",
+          "expiresAt": "2026-12-22T06:39:08.236Z",
+          "acceptedAt": null,
+          "createdAt": "2026-12-15T06:39:08.236Z",
+          "organization": {
+            "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+            "name": "E2E Studio mxobzgje",
+            "slug": "e2e-studio-mxobzgje"
+          },
+          "invitedBy": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        }
+      ]
+    }
+  },
+  "GET /notifications": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Notifications retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 4,
+        "totalPages": 1,
+        "unreadCount": 4
+      },
+      "data": [
+        {
+          "id": "c862bc4c-dfd8-4a13-b1f4-5eba5c064eda",
+          "type": "COMMENT_MENTION",
+          "title": "E2E manager mentioned you on WEB-1",
+          "message": "Great work!",
+          "data": {
+            "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+            "commentId": "f6626345-ec0c-4a68-8147-4c7580b63188",
+            "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876"
+          },
+          "readAt": null,
+          "createdAt": "2026-12-15T06:39:08.746Z"
+        },
+        {
+          "id": "68dc112a-bba6-480a-aace-404548807e3a",
+          "type": "TASK_STATUS_CHANGED",
+          "title": "WEB-1 moved to DONE",
+          "message": "\"Build the hero section\" moved from IN_REVIEW to DONE",
+          "data": {
+            "to": "DONE",
+            "from": "IN_REVIEW",
+            "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+            "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876"
+          },
+          "readAt": null,
+          "createdAt": "2026-12-15T06:39:08.684Z"
+        },
+        {
+          "id": "ed3e73cf-cd36-4724-8c8b-096adf56a3ee",
+          "type": "TASK_ASSIGNED",
+          "title": "WEB-1 was assigned to you",
+          "message": "You were assigned \"Build the hero section\" in E2E Website.",
+          "data": {
+            "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+            "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876"
+          },
+          "readAt": null,
+          "createdAt": "2026-12-15T06:39:08.497Z"
+        }
+      ]
+    }
+  },
+  "GET /organizations": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Organizations retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 5,
+        "total": 1,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Studio mxobzgje",
+          "slug": "e2e-studio-mxobzgje",
+          "description": null,
+          "plan": "FREE",
+          "planExpiresAt": null,
+          "ownerId": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "createdAt": "2026-12-15T06:39:08.187Z",
+          "owner": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "storedPlan": "FREE",
+          "isOwner": true,
+          "memberCount": 1,
+          "projectCount": 0
+        }
+      ]
+    }
+  },
+  "GET /organizations/:orgId/analytics": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Organization analytics retrieved successfully",
+      "meta": {
+        "cached": false
+      },
+      "data": {
+        "organization": {
+          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Studio mxobzgje",
+          "slug": "e2e-studio-mxobzgje"
+        },
+        "generatedAt": "2026-12-15T06:39:08.812Z",
+        "plan": {
+          "current": "FREE",
+          "planExpiresAt": null,
+          "activeProjects": {
+            "used": 3,
+            "limit": 3
+          },
+          "seats": {
+            "used": 3,
+            "pendingInvitations": 2,
+            "limit": 5
+          }
+        },
+        "projects": {
+          "total": 3,
+          "active": 3,
+          "archived": 0,
+          "list": [
+            {
+              "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+              "name": "E2E Website",
+              "key": "WEB",
+              "status": "ACTIVE",
+              "dueDate": "2027-03-31T00:00:00.000Z",
+              "totalTasks": 8,
+              "openTasks": 6,
+              "doneTasks": 1,
+              "completionRate": 14.3
+            },
+            {
+              "id": "83a73713-ce3e-425c-a409-00b11de360fc",
+              "name": "E2E Mobile",
+              "key": "MOB",
+              "status": "ACTIVE",
+              "dueDate": null,
+              "totalTasks": 0,
+              "openTasks": 0,
+              "doneTasks": 0,
+              "completionRate": 0
+            },
+            {
+              "id": "949d68ec-a92d-413f-9407-64ca24037913",
+              "name": "E2E Archive",
+              "key": "ARC",
+              "status": "ACTIVE",
+              "dueDate": null,
+              "totalTasks": 0,
+              "openTasks": 0,
+              "doneTasks": 0,
+              "completionRate": 0
+            }
+          ]
+        },
+        "tasks": {
+          "total": 8,
+          "open": 6,
+          "overdue": 0,
+          "unassignedOpen": 5,
+          "completionRate": 14.3,
+          "byStatus": {
+            "TODO": 6,
+            "IN_PROGRESS": 0,
+            "IN_REVIEW": 0,
+            "DONE": 1,
+            "CANCELLED": 1
+          }
+        },
+        "storyPoints": {
+          "total": 8,
+          "completed": 8,
+          "remaining": 0
+        },
+        "topContributors": {
+          "periodDays": 30,
+          "users": [
+            {
+              "user": {
+                "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+                "name": "E2E Ava",
+                "email": "e2e.ava.mxobzgje@example.com",
+                "avatarUrl": null
+              },
+              "completedTasks": 1,
+              "completedPoints": 8
+            }
+          ]
+        },
+        "completionTrend": {
+          "periodDays": 30,
+          "totalCreated": 8,
+          "totalCompleted": 1,
+          "days": [
+            {
+              "date": "2026-11-16",
+              "created": 0,
+              "completed": 0
+            },
+            {
+              "date": "2026-11-17",
+              "created": 0,
+              "completed": 0
+            },
+            {
+              "date": "2026-11-18",
+              "created": 0,
+              "completed": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "GET /organizations/:orgId/invitations": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Invitations retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 2,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "776f0a47-8733-4114-8c6d-88344d2e0f02",
+          "email": "e2e.ben.mxobzgje@example.com",
+          "status": "ACCEPTED",
+          "expiresAt": "2026-12-22T06:39:08.297Z",
+          "acceptedAt": "2026-12-15T06:39:08.306Z",
+          "createdAt": "2026-12-15T06:39:08.297Z",
+          "organization": {
+            "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+            "name": "E2E Studio mxobzgje",
+            "slug": "e2e-studio-mxobzgje"
+          },
+          "invitedBy": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        },
+        {
+          "id": "baafc776-cfd8-4053-92ac-32851ff5a7bb",
+          "email": "e2e.ava.mxobzgje@example.com",
+          "status": "ACCEPTED",
+          "expiresAt": "2026-12-22T06:39:08.236Z",
+          "acceptedAt": "2026-12-15T06:39:08.261Z",
+          "createdAt": "2026-12-15T06:39:08.236Z",
+          "organization": {
+            "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+            "name": "E2E Studio mxobzgje",
+            "slug": "e2e-studio-mxobzgje"
+          },
+          "invitedBy": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        }
+      ]
+    }
+  },
+  "GET /organizations/:orgId/members": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Members retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 3,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "42f77075-4386-4f60-84a7-dd31465e15a7",
+          "joinedAt": "2026-12-15T06:39:08.187Z",
+          "user": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null,
+            "role": "MANAGER"
+          },
+          "isOwner": true
+        },
+        {
+          "id": "ae0d60c6-a76f-490a-89e3-1c1425d8df45",
+          "joinedAt": "2026-12-15T06:39:08.262Z",
+          "user": {
+            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "name": "E2E Ava",
+            "email": "e2e.ava.mxobzgje@example.com",
+            "avatarUrl": null,
+            "role": "MEMBER"
+          },
+          "isOwner": false
+        },
+        {
+          "id": "92f2cfb7-98b6-4455-ad86-9ff4f2109251",
+          "joinedAt": "2026-12-15T06:39:08.307Z",
+          "user": {
+            "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+            "name": "E2E ben",
+            "email": "e2e.ben.mxobzgje@example.com",
+            "avatarUrl": null,
+            "role": "MEMBER"
+          },
+          "isOwner": false
+        }
+      ]
+    }
+  },
+  "GET /organizations/:orgId/projects": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Projects retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 3,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "949d68ec-a92d-413f-9407-64ca24037913",
+          "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Archive",
+          "key": "ARC",
+          "description": null,
+          "status": "ACTIVE",
+          "startDate": null,
+          "dueDate": null,
+          "createdAt": "2026-12-15T06:39:08.374Z",
+          "updatedAt": "2026-12-15T06:39:08.374Z",
+          "createdBy": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "memberCount": 1,
+          "taskCount": 0
+        },
+        {
+          "id": "83a73713-ce3e-425c-a409-00b11de360fc",
+          "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Mobile",
+          "key": "MOB",
+          "description": null,
+          "status": "ACTIVE",
+          "startDate": null,
+          "dueDate": null,
+          "createdAt": "2026-12-15T06:39:08.364Z",
+          "updatedAt": "2026-12-15T06:39:08.364Z",
+          "createdBy": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "memberCount": 1,
+          "taskCount": 0
+        },
+        {
+          "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Website",
+          "key": "WEB",
+          "description": null,
+          "status": "ACTIVE",
+          "startDate": null,
+          "dueDate": "2027-03-31T00:00:00.000Z",
+          "createdAt": "2026-12-15T06:39:08.349Z",
+          "updatedAt": "2026-12-15T06:39:08.349Z",
+          "createdBy": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "memberCount": 3,
+          "taskCount": 0
+        }
+      ]
+    }
+  },
+  "GET /organizations/:orgId/search": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "0 project(s) and 1 task(s) found",
+      "data": {
+        "query": "hero",
+        "type": "all",
+        "projects": {
+          "total": 0,
+          "items": []
+        },
+        "tasks": {
+          "total": 1,
+          "items": [
+            {
+              "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+              "number": 1,
+              "title": "Build the hero section",
+              "status": "DONE",
+              "priority": "HIGH",
+              "dueDate": "2026-12-24T00:00:00.000Z",
+              "project": {
+                "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+                "key": "WEB",
+                "name": "E2E Website"
+              },
+              "assignee": {
+                "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+                "name": "E2E Ava",
+                "email": "e2e.ava.mxobzgje@example.com",
+                "avatarUrl": null
+              },
+              "key": "WEB-1",
+              "overdue": false
+            }
+          ]
+        }
+      }
+    }
+  },
+  "GET /payments/plans": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Plans retrieved successfully",
+      "data": {
+        "currency": "usd",
+        "plans": [
+          {
+            "plan": "FREE",
+            "price": 0,
+            "limits": {
+              "maxActiveProjects": 3,
+              "maxMembers": 5
+            },
+            "description": "For small teams getting started"
+          },
+          {
+            "plan": "PRO",
+            "pricePerMonth": 900,
+            "limits": {
+              "maxActiveProjects": "unlimited",
+              "maxMembers": 50
+            },
+            "description": "Unlimited projects and up to 50 members. Pay for 1, 3, 6 or 12 months; longer is cheaper",
+            "durations": [
+              {
+                "months": 1,
+                "currency": "usd",
+                "unitAmount": 900,
+                "subtotal": 900,
+                "discountPercent": 0,
+                "amount": 900
+              },
+              {
+                "months": 3,
+                "currency": "usd",
+                "unitAmount": 900,
+                "subtotal": 2700,
+                "discountPercent": 5,
+                "amount": 2565
+              },
+              {
+                "months": 6,
+                "currency": "usd",
+                "unitAmount": 900,
+                "subtotal": 5400,
+                "discountPercent": 10,
+                "amount": 4860
+              }
+            ]
+          }
+        ],
+        "amountsAreIn": "cents",
+        "checkout": "POST /api/v1/payments/checkout { organizationId, months }"
+      }
+    }
+  },
+  "GET /projects/:projectId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Project retrieved successfully",
+      "data": {
+        "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "name": "E2E Website",
+        "key": "WEB",
+        "description": null,
+        "status": "ACTIVE",
+        "startDate": null,
+        "dueDate": "2027-03-31T00:00:00.000Z",
+        "createdAt": "2026-12-15T06:39:08.349Z",
+        "updatedAt": "2026-12-15T06:39:08.349Z",
+        "createdBy": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "taskCounter": 0,
+        "organization": {
+          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Studio mxobzgje",
+          "slug": "e2e-studio-mxobzgje"
+        },
+        "labels": [],
+        "isOwner": false,
+        "memberCount": 3,
+        "taskCount": 0,
+        "members": [
+          {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null,
+            "role": "MANAGER",
+            "addedAt": "2026-12-15T06:39:08.349Z"
+          },
+          {
+            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "name": "E2E Ava",
+            "email": "e2e.ava.mxobzgje@example.com",
+            "avatarUrl": null,
+            "role": "MEMBER",
+            "addedAt": "2026-12-15T06:39:08.388Z"
+          },
+          {
+            "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+            "name": "E2E ben",
+            "email": "e2e.ben.mxobzgje@example.com",
+            "avatarUrl": null,
+            "role": "MEMBER",
+            "addedAt": "2026-12-15T06:39:08.388Z"
+          }
+        ],
+        "tasksByStatus": {
+          "TODO": 0,
+          "IN_PROGRESS": 0,
+          "IN_REVIEW": 0,
+          "DONE": 0,
+          "CANCELLED": 0
+        },
+        "sprints": {
+          "PLANNED": 0,
+          "ACTIVE": 0,
+          "COMPLETED": 0,
+          "active": null
+        }
+      }
+    }
+  },
+  "GET /projects/:projectId/analytics": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Project analytics retrieved successfully",
+      "meta": {
+        "cached": false
+      },
+      "data": {
+        "project": {
+          "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "key": "WEB",
+          "name": "E2E Website",
+          "status": "ACTIVE"
+        },
+        "generatedAt": "2026-12-15T06:39:08.801Z",
+        "tasks": {
+          "total": 8,
+          "open": 6,
+          "overdue": 0,
+          "unassignedOpen": 5,
+          "completionRate": 14.3,
+          "byStatus": {
+            "TODO": 6,
+            "IN_PROGRESS": 0,
+            "IN_REVIEW": 0,
+            "DONE": 1,
+            "CANCELLED": 1
+          },
+          "byPriority": {
+            "LOW": 0,
+            "MEDIUM": 7,
+            "HIGH": 1,
+            "URGENT": 0
+          }
+        },
+        "storyPoints": {
+          "total": 8,
+          "completed": 8,
+          "remaining": 0
+        },
+        "activeSprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "name": "Sprint 1",
+          "startDate": "2026-12-16T00:00:00.000Z",
+          "endDate": "2026-12-30T00:00:00.000Z",
+          "daysLeft": 15,
+          "totalTasks": 1,
+          "doneTasks": 1,
+          "totalPoints": 8,
+          "completedPoints": 8
+        },
+        "velocity": {
+          "lastSprints": [],
+          "averagePoints": 0
+        },
+        "workload": [
+          {
+            "user": {
+              "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+              "name": "E2E ben",
+              "email": "e2e.ben.mxobzgje@example.com",
+              "avatarUrl": null
+            },
+            "openTasks": 1,
+            "openPoints": 0,
+            "todo": 1,
+            "inProgress": 0,
+            "inReview": 0,
+            "done": 0
+          },
+          {
+            "user": {
+              "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+              "name": "E2E Ava",
+              "email": "e2e.ava.mxobzgje@example.com",
+              "avatarUrl": null
+            },
+            "openTasks": 0,
+            "openPoints": 0,
+            "todo": 0,
+            "inProgress": 0,
+            "inReview": 0,
+            "done": 1
+          }
+        ]
+      }
+    }
+  },
+  "GET /projects/:projectId/board": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Board retrieved successfully",
+      "data": {
+        "project": {
+          "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "key": "WEB",
+          "name": "E2E Website"
+        },
+        "sprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "name": "Sprint 1",
+          "goal": "Ship the landing page",
+          "status": "ACTIVE",
+          "startDate": "2026-12-16T00:00:00.000Z",
+          "endDate": "2026-12-30T00:00:00.000Z"
+        },
+        "columns": [
+          {
+            "status": "TODO",
+            "count": 1,
+            "points": 5,
+            "tasks": [
+              {
+                "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+                "number": 1,
+                "title": "Build the hero section",
+                "status": "TODO",
+                "priority": "HIGH",
+                "position": 1000,
+                "estimate": 5,
+                "dueDate": "2026-12-24T00:00:00.000Z",
+                "assignee": {
+                  "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+                  "name": "E2E Ava",
+                  "email": "e2e.ava.mxobzgje@example.com",
+                  "avatarUrl": null
+                },
+                "key": "WEB-1",
+                "overdue": false,
+                "labels": [
+                  {
+                    "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+                    "name": "frontend",
+                    "color": "#3B82F6"
+                  }
+                ],
+                "subtaskProgress": {
+                  "done": 0,
+                  "total": 1
+                },
+                "commentCount": 0
+              }
+            ]
+          },
+          {
+            "status": "IN_PROGRESS",
+            "count": 0,
+            "points": 0,
+            "tasks": []
+          },
+          {
+            "status": "IN_REVIEW",
+            "count": 0,
+            "points": 0,
+            "tasks": []
+          }
+        ]
+      }
+    }
+  },
+  "GET /projects/:projectId/labels": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Labels retrieved successfully",
+      "data": [
+        {
+          "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "name": "frontend",
+          "color": "#3B82F6",
+          "createdAt": "2026-12-15T06:39:08.431Z",
+          "taskCount": 0
+        }
+      ]
+    }
+  },
+  "GET /projects/:projectId/sprints": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Sprints retrieved successfully",
+      "data": [
+        {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "name": "Sprint 1",
+          "goal": "Ship the landing page",
+          "status": "ACTIVE",
+          "startDate": "2026-12-16T00:00:00.000Z",
+          "endDate": "2026-12-30T00:00:00.000Z",
+          "startedAt": "2026-12-15T06:39:08.467Z",
+          "completedAt": null,
+          "createdAt": "2026-12-15T06:39:08.447Z",
+          "updatedAt": "2026-12-15T06:39:08.468Z",
+          "taskCount": 0,
+          "doneCount": 0,
+          "totalPoints": 0,
+          "completedPoints": 0
+        },
+        {
+          "id": "cb9c9b1c-d171-473f-9b1d-53ab8f003117",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "name": "Sprint 2",
+          "goal": null,
+          "status": "PLANNED",
+          "startDate": "2026-12-31T00:00:00.000Z",
+          "endDate": "2027-01-14T00:00:00.000Z",
+          "startedAt": null,
+          "completedAt": null,
+          "createdAt": "2026-12-15T06:39:08.455Z",
+          "updatedAt": "2026-12-15T06:39:08.455Z",
+          "taskCount": 0,
+          "doneCount": 0,
+          "totalPoints": 0,
+          "completedPoints": 0
+        }
+      ]
+    }
+  },
+  "GET /projects/:projectId/tasks": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Tasks retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 2,
+        "total": 7,
+        "totalPages": 4
+      },
+      "data": [
+        {
+          "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "number": 1,
+          "title": "Build the hero section",
+          "description": null,
+          "status": "TODO",
+          "priority": "HIGH",
+          "position": 1000,
+          "estimate": 5,
+          "dueDate": "2026-12-24T00:00:00.000Z",
+          "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "parentId": null,
+          "completedAt": null,
+          "createdAt": "2026-12-15T06:39:08.489Z",
+          "updatedAt": "2026-12-15T06:39:08.489Z",
+          "assignee": {
+            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "name": "E2E Ava",
+            "email": "e2e.ava.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "reporter": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "sprint": {
+            "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+            "name": "Sprint 1",
+            "status": "ACTIVE"
+          },
+          "key": "WEB-1",
+          "overdue": false,
+          "labels": [
+            {
+              "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+              "name": "frontend",
+              "color": "#3B82F6"
+            }
+          ],
+          "subtaskCount": 1,
+          "commentCount": 0,
+          "attachmentCount": 0
+        },
+        {
+          "id": "8d846539-b81e-4b87-9508-dfdd535aee1e",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "number": 2,
+          "title": "Parallel 1",
+          "description": null,
+          "status": "TODO",
+          "priority": "MEDIUM",
+          "position": 1000,
+          "estimate": null,
+          "dueDate": null,
+          "sprintId": null,
+          "parentId": null,
+          "completedAt": null,
+          "createdAt": "2026-12-15T06:39:08.526Z",
+          "updatedAt": "2026-12-15T06:39:08.526Z",
+          "assignee": null,
+          "reporter": {
+            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "name": "E2E Ava",
+            "email": "e2e.ava.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "sprint": null,
+          "key": "WEB-2",
+          "overdue": false,
+          "labels": [],
+          "subtaskCount": 0,
+          "commentCount": 0,
+          "attachmentCount": 0
+        }
+      ]
+    }
+  },
+  "GET /tasks/:taskId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Task retrieved successfully",
+      "data": {
+        "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "number": 1,
+        "title": "Build the hero section",
+        "description": null,
+        "status": "TODO",
+        "priority": "HIGH",
+        "position": 1000,
+        "estimate": 5,
+        "dueDate": "2026-12-24T00:00:00.000Z",
+        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "parentId": null,
+        "completedAt": null,
+        "createdAt": "2026-12-15T06:39:08.489Z",
+        "updatedAt": "2026-12-15T06:39:08.489Z",
+        "assignee": {
+          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "name": "E2E Ava",
+          "email": "e2e.ava.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "reporter": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "sprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "name": "Sprint 1",
+          "status": "ACTIVE"
+        },
+        "key": "WEB-1",
+        "overdue": false,
+        "labels": [
+          {
+            "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+            "name": "frontend",
+            "color": "#3B82F6"
+          }
+        ],
+        "subtaskCount": 1,
+        "commentCount": 0,
+        "attachmentCount": 0,
+        "parent": null,
+        "subtasks": [
+          {
+            "id": "6aebfc75-4a7c-401c-939d-01ed25c8ba11",
+            "number": 7,
+            "title": "Export assets",
+            "status": "TODO",
+            "priority": "MEDIUM",
+            "estimate": null,
+            "dueDate": null,
+            "assignee": null,
+            "key": "WEB-7",
+            "overdue": false
+          }
+        ],
+        "subtaskProgress": {
+          "done": 0,
+          "total": 1
+        }
+      }
+    }
+  },
+  "GET /tasks/:taskId/activity": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Task activity retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 5,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "6f58d235-cd35-41e2-883c-dfa213da0307",
+          "action": "TASK_STATUS_CHANGED",
+          "entityType": "TASK",
+          "entityId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "metadata": {
+            "key": "WEB-1",
+            "note": null,
+            "after": {
+              "status": "DONE"
+            },
+            "before": {
+              "status": "IN_REVIEW"
+            }
+          },
+          "createdAt": "2026-12-15T06:39:08.684Z",
+          "actor": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        },
+        {
+          "id": "2e7971c6-6c4f-4a90-bad5-b479c778397b",
+          "action": "TASK_STATUS_CHANGED",
+          "entityType": "TASK",
+          "entityId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "metadata": {
+            "key": "WEB-1",
+            "note": null,
+            "after": {
+              "status": "IN_REVIEW"
+            },
+            "before": {
+              "status": "IN_PROGRESS"
+            }
+          },
+          "createdAt": "2026-12-15T06:39:08.657Z",
+          "actor": {
+            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "name": "E2E Ava",
+            "email": "e2e.ava.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        },
+        {
+          "id": "5aaa0501-badc-4805-bc01-e512a589aecc",
+          "action": "TASK_STATUS_CHANGED",
+          "entityType": "TASK",
+          "entityId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "metadata": {
+            "key": "WEB-1",
+            "note": null,
+            "after": {
+              "status": "IN_PROGRESS"
+            },
+            "before": {
+              "status": "TODO"
+            }
+          },
+          "createdAt": "2026-12-15T06:39:08.646Z",
+          "actor": {
+            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "name": "E2E Ava",
+            "email": "e2e.ava.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        }
+      ]
+    }
+  },
+  "GET /tasks/:taskId/attachments": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Attachments retrieved successfully",
+      "data": []
+    }
+  },
+  "GET /tasks/:taskId/comments": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Comments retrieved successfully",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "f6626345-ec0c-4a68-8147-4c7580b63188",
+          "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "body": "Great work!",
+          "editedAt": null,
+          "createdAt": "2026-12-15T06:39:08.744Z",
+          "author": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        }
+      ]
+    }
+  },
+  "GET /tasks/my-assigned": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Your assigned tasks",
+      "meta": {
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      },
+      "data": [
+        {
+          "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "number": 1,
+          "title": "Build the hero section",
+          "description": null,
+          "status": "TODO",
+          "priority": "HIGH",
+          "position": 1000,
+          "estimate": 5,
+          "dueDate": "2026-12-24T00:00:00.000Z",
+          "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "parentId": null,
+          "completedAt": null,
+          "createdAt": "2026-12-15T06:39:08.489Z",
+          "updatedAt": "2026-12-15T06:39:08.489Z",
+          "assignee": {
+            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "name": "E2E Ava",
+            "email": "e2e.ava.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "reporter": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          "sprint": {
+            "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+            "name": "Sprint 1",
+            "status": "ACTIVE"
+          },
+          "key": "WEB-1",
+          "overdue": false,
+          "labels": [
+            {
+              "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+              "name": "frontend",
+              "color": "#3B82F6"
+            }
+          ],
+          "subtaskCount": 1,
+          "commentCount": 0,
+          "attachmentCount": 0,
+          "project": {
+            "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+            "key": "WEB",
+            "name": "E2E Website"
+          },
+          "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61"
+        }
+      ]
+    }
+  },
+  "GET /users/me": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Profile retrieved successfully",
+      "data": {
+        "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+        "name": "E2E ava",
+        "email": "e2e.ava.mxobzgje@example.com",
+        "avatarUrl": null,
+        "role": "MEMBER",
+        "status": "ACTIVE",
+        "provider": "LOCAL",
+        "lastLoginAt": null,
+        "createdAt": "2026-12-15T06:39:06.197Z",
+        "hasPassword": true,
+        "googleLinked": false,
+        "organizations": []
+      }
+    }
+  },
+  "PATCH /admin/users/:userId/role": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "User role changed to MANAGER",
+      "data": {
+        "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+        "name": "E2E ben",
+        "email": "e2e.ben.mxobzgje@example.com",
+        "avatarUrl": null,
+        "role": "MANAGER",
+        "status": "ACTIVE",
+        "provider": "LOCAL",
+        "lastLoginAt": "2026-12-15T06:39:07.616Z",
+        "createdAt": "2026-12-15T06:39:06.474Z",
+        "updatedAt": "2026-12-15T06:39:08.858Z",
+        "ownedOrganizations": 0,
+        "organizationMemberships": 1
+      }
+    }
+  },
+  "PATCH /admin/users/:userId/status": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "User suspended and signed out",
+      "data": {
+        "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+        "name": "E2E Ava",
+        "email": "e2e.ava.mxobzgje@example.com",
+        "avatarUrl": null,
+        "role": "MEMBER",
+        "status": "SUSPENDED",
+        "provider": "LOCAL",
+        "lastLoginAt": null,
+        "createdAt": "2026-12-15T06:39:06.197Z",
+        "updatedAt": "2026-12-15T06:39:08.874Z",
+        "ownedOrganizations": 0,
+        "organizationMemberships": 1,
+        "revokedSessions": 1
+      }
+    }
+  },
+  "PATCH /auth/change-password": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Password changed. All other sessions were signed out",
+      "data": {
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>",
+        "refreshToken": "<64-byte refresh token>"
+      }
+    }
+  },
+  "PATCH /comments/:commentId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Comment updated",
+      "data": {
+        "id": "f6626345-ec0c-4a68-8147-4c7580b63188",
+        "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+        "body": "Great work, thanks!",
+        "editedAt": "2026-12-15T06:39:08.757Z",
+        "createdAt": "2026-12-15T06:39:08.744Z",
+        "author": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        }
+      }
+    }
+  },
+  "PATCH /notifications/:notificationId/read": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Notification marked as read",
+      "data": {
+        "id": "c862bc4c-dfd8-4a13-b1f4-5eba5c064eda",
+        "type": "COMMENT_MENTION",
+        "title": "E2E manager mentioned you on WEB-1",
+        "message": "Great work!",
+        "data": {
+          "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+          "commentId": "f6626345-ec0c-4a68-8147-4c7580b63188",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876"
+        },
+        "readAt": "2026-12-15T06:39:08.784Z",
+        "createdAt": "2026-12-15T06:39:08.746Z"
+      }
+    }
+  },
+  "PATCH /notifications/read-all": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "All notifications marked as read",
+      "data": {
+        "markedAsRead": 3
+      }
+    }
+  },
+  "PATCH /organizations/:orgId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Organization updated successfully",
+      "data": {
+        "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "name": "E2E Studio mxobzgje",
+        "slug": "e2e-studio-mxobzgje",
+        "description": "E2E run",
+        "plan": "FREE",
+        "planExpiresAt": null,
+        "ownerId": "7375e158-04cc-4de0-996e-73dff8a3a610",
+        "createdAt": "2026-12-15T06:39:08.187Z",
+        "owner": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "storedPlan": "FREE",
+        "isOwner": true,
+        "memberCount": 1,
+        "projectCount": 0
+      }
+    }
+  },
+  "PATCH /projects/:projectId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Project updated successfully",
+      "data": {
+        "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "name": "E2E Website",
+        "key": "WEB",
+        "description": "E2E project",
+        "status": "ACTIVE",
+        "startDate": null,
+        "dueDate": "2027-03-31T00:00:00.000Z",
+        "createdAt": "2026-12-15T06:39:08.349Z",
+        "updatedAt": "2026-12-15T06:39:08.423Z",
+        "createdBy": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "memberCount": 3,
+        "taskCount": 0
+      }
+    }
+  },
+  "PATCH /projects/:projectId/archive": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Project archived",
+      "data": {
+        "id": "949d68ec-a92d-413f-9407-64ca24037913",
+        "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "name": "E2E Archive",
+        "key": "ARC",
+        "description": null,
+        "status": "ARCHIVED",
+        "startDate": null,
+        "dueDate": null,
+        "createdAt": "2026-12-15T06:39:08.374Z",
+        "updatedAt": "2026-12-15T06:39:08.824Z",
+        "createdBy": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "memberCount": 1,
+        "taskCount": 0
+      }
+    }
+  },
+  "PATCH /sprints/:sprintId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Sprint updated successfully",
+      "data": {
+        "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "name": "Sprint 1",
+        "goal": "Ship the landing page",
+        "status": "PLANNED",
+        "startDate": "2026-12-16T00:00:00.000Z",
+        "endDate": "2026-12-30T00:00:00.000Z",
+        "startedAt": null,
+        "completedAt": null,
+        "createdAt": "2026-12-15T06:39:08.447Z",
+        "updatedAt": "2026-12-15T06:39:08.461Z"
+      }
+    }
+  },
+  "PATCH /tasks/:taskId": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Task updated successfully",
+      "data": {
+        "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "number": 1,
+        "title": "Build the hero section",
+        "description": null,
+        "status": "TODO",
+        "priority": "HIGH",
+        "position": 1000,
+        "estimate": 8,
+        "dueDate": "2026-12-24T00:00:00.000Z",
+        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "parentId": null,
+        "completedAt": null,
+        "createdAt": "2026-12-15T06:39:08.489Z",
+        "updatedAt": "2026-12-15T06:39:08.623Z",
+        "assignee": {
+          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "name": "E2E Ava",
+          "email": "e2e.ava.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "reporter": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "sprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "name": "Sprint 1",
+          "status": "ACTIVE"
+        },
+        "key": "WEB-1",
+        "overdue": false,
+        "labels": [
+          {
+            "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+            "name": "frontend",
+            "color": "#3B82F6"
+          }
+        ],
+        "subtaskCount": 1,
+        "commentCount": 0,
+        "attachmentCount": 0
+      }
+    }
+  },
+  "PATCH /tasks/:taskId/assign": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Task WEB-8 assigned to E2E ben",
+      "data": {
+        "id": "e5ee4727-9bed-4d7e-999a-b686f8ce4716",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "number": 8,
+        "title": "Write the copy",
+        "description": null,
+        "status": "TODO",
+        "priority": "MEDIUM",
+        "position": 1000,
+        "estimate": null,
+        "dueDate": null,
+        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "parentId": null,
+        "completedAt": null,
+        "createdAt": "2026-12-15T06:39:08.693Z",
+        "updatedAt": "2026-12-15T06:39:08.706Z",
+        "assignee": {
+          "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+          "name": "E2E ben",
+          "email": "e2e.ben.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "reporter": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "sprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "name": "Sprint 1",
+          "status": "ACTIVE"
+        },
+        "key": "WEB-8",
+        "overdue": false,
+        "labels": [],
+        "subtaskCount": 0,
+        "commentCount": 0,
+        "attachmentCount": 0
+      }
+    }
+  },
+  "PATCH /tasks/:taskId/move": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Task WEB-8 moved",
+      "data": {
+        "id": "e5ee4727-9bed-4d7e-999a-b686f8ce4716",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "number": 8,
+        "title": "Write the copy",
+        "description": null,
+        "status": "TODO",
+        "priority": "MEDIUM",
+        "position": 6000,
+        "estimate": null,
+        "dueDate": null,
+        "sprintId": null,
+        "parentId": null,
+        "completedAt": null,
+        "createdAt": "2026-12-15T06:39:08.693Z",
+        "updatedAt": "2026-12-15T06:39:08.716Z",
+        "assignee": {
+          "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+          "name": "E2E ben",
+          "email": "e2e.ben.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "reporter": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "sprint": null,
+        "key": "WEB-8",
+        "overdue": false,
+        "labels": [],
+        "subtaskCount": 0,
+        "commentCount": 0,
+        "attachmentCount": 0
+      }
+    }
+  },
+  "PATCH /tasks/:taskId/status": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Task WEB-1 moved to IN_PROGRESS",
+      "data": {
+        "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "number": 1,
+        "title": "Build the hero section",
+        "description": null,
+        "status": "IN_PROGRESS",
+        "priority": "HIGH",
+        "position": 1000,
+        "estimate": 8,
+        "dueDate": "2026-12-24T00:00:00.000Z",
+        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "parentId": null,
+        "completedAt": null,
+        "createdAt": "2026-12-15T06:39:08.489Z",
+        "updatedAt": "2026-12-15T06:39:08.645Z",
+        "assignee": {
+          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "name": "E2E Ava",
+          "email": "e2e.ava.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "reporter": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "sprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "name": "Sprint 1",
+          "status": "ACTIVE"
+        },
+        "key": "WEB-1",
+        "overdue": false,
+        "labels": [
+          {
+            "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+            "name": "frontend",
+            "color": "#3B82F6"
+          }
+        ],
+        "subtaskCount": 1,
+        "commentCount": 0,
+        "attachmentCount": 0
+      }
+    }
+  },
+  "PATCH /users/me": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Profile updated successfully",
+      "data": {
+        "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+        "name": "E2E Ava",
+        "email": "e2e.ava.mxobzgje@example.com",
+        "avatarUrl": null,
+        "role": "MEMBER",
+        "status": "ACTIVE",
+        "provider": "LOCAL",
+        "lastLoginAt": null,
+        "createdAt": "2026-12-15T06:39:06.197Z"
+      }
+    }
+  },
+  "POST /auth/login": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Logged in successfully",
+      "data": {
+        "user": {
+          "id": "1d224c2f-b0ce-49c7-b026-fb4f8c4c5cd9",
+          "name": "Platform Admin",
+          "email": "admin@sprintdesk.com",
+          "avatarUrl": null,
+          "role": "ADMIN",
+          "status": "ACTIVE",
+          "provider": "LOCAL",
+          "lastLoginAt": "2026-12-15T06:39:07.039Z",
+          "createdAt": "2026-12-15T06:34:57.053Z"
+        },
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>",
+        "refreshToken": "<64-byte refresh token>"
+      }
+    }
+  },
+  "POST /auth/logout": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Logged out successfully",
+      "data": {
+        "revoked": 1
+      }
+    }
+  },
+  "POST /auth/refresh-token": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Tokens refreshed successfully",
+      "data": {
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>",
+        "refreshToken": "<64-byte refresh token>"
+      }
+    }
+  },
+  "POST /auth/register": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Account created successfully",
+      "data": {
+        "user": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null,
+          "role": "MANAGER",
+          "status": "ACTIVE",
+          "provider": "LOCAL",
+          "lastLoginAt": null,
+          "createdAt": "2026-12-15T06:39:05.905Z"
+        },
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<payload>.<signature>",
+        "refreshToken": "<64-byte refresh token>"
+      }
+    }
+  },
+  "POST /invitations/accept": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "You joined E2E Studio mxobzgje",
+      "data": {
+        "organization": {
+          "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+          "name": "E2E Studio mxobzgje",
+          "slug": "e2e-studio-mxobzgje",
+          "plan": "FREE"
+        },
+        "joinedAt": "2026-12-15T06:39:08.262Z"
+      }
+    }
+  },
+  "POST /organizations": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Organization created successfully",
+      "data": {
+        "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "name": "E2E Studio mxobzgje",
+        "slug": "e2e-studio-mxobzgje",
+        "description": null,
+        "plan": "FREE",
+        "planExpiresAt": null,
+        "ownerId": "7375e158-04cc-4de0-996e-73dff8a3a610",
+        "createdAt": "2026-12-15T06:39:08.187Z",
+        "owner": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "storedPlan": "FREE",
+        "isOwner": true,
+        "memberCount": 1,
+        "projectCount": 0,
+        "usage": {
+          "activeProjects": {
+            "used": 0,
+            "limit": 3
+          },
+          "seats": {
+            "used": 1,
+            "pendingInvitations": 0,
+            "limit": 5
+          }
+        }
+      }
+    }
+  },
+  "POST /organizations/:orgId/invitations": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Invitation created (email could not be sent)",
+      "data": {
+        "invitation": {
+          "id": "baafc776-cfd8-4053-92ac-32851ff5a7bb",
+          "email": "e2e.ava.mxobzgje@example.com",
+          "status": "PENDING",
+          "expiresAt": "2026-12-22T06:39:08.236Z",
+          "acceptedAt": null,
+          "createdAt": "2026-12-15T06:39:08.236Z",
+          "organization": {
+            "id": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+            "name": "E2E Studio mxobzgje",
+            "slug": "e2e-studio-mxobzgje"
+          },
+          "invitedBy": {
+            "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+            "name": "E2E manager",
+            "email": "e2e.manager.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        },
+        "inviteToken": "<64-character invitation token>",
+        "emailSent": false
+      }
+    }
+  },
+  "POST /organizations/:orgId/projects": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Project created successfully",
+      "data": {
+        "id": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "organizationId": "34d6d996-80df-4b80-831c-4b1f61b83e61",
+        "name": "E2E Website",
+        "key": "WEB",
+        "description": null,
+        "status": "ACTIVE",
+        "startDate": null,
+        "dueDate": "2027-03-31T00:00:00.000Z",
+        "createdAt": "2026-12-15T06:39:08.349Z",
+        "updatedAt": "2026-12-15T06:39:08.349Z",
+        "createdBy": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "memberCount": 1,
+        "taskCount": 0
+      }
+    }
+  },
+  "POST /projects/:projectId/labels": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Label created successfully",
+      "data": {
+        "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "name": "frontend",
+        "color": "#3B82F6",
+        "createdAt": "2026-12-15T06:39:08.431Z"
+      }
+    }
+  },
+  "POST /projects/:projectId/members": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "2 member(s) added to the project",
+      "data": {
+        "added": [
+          {
+            "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+            "name": "E2E Ava",
+            "email": "e2e.ava.mxobzgje@example.com",
+            "avatarUrl": null
+          },
+          {
+            "id": "b6da70d2-dfe0-4b5c-9a96-385e2a557e59",
+            "name": "E2E ben",
+            "email": "e2e.ben.mxobzgje@example.com",
+            "avatarUrl": null
+          }
+        ],
+        "alreadyMembers": []
+      }
+    }
+  },
+  "POST /projects/:projectId/sprints": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Sprint created successfully",
+      "data": {
+        "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "name": "Sprint 1",
+        "goal": "Ship it",
+        "status": "PLANNED",
+        "startDate": "2026-12-16T00:00:00.000Z",
+        "endDate": "2026-12-30T00:00:00.000Z",
+        "startedAt": null,
+        "completedAt": null,
+        "createdAt": "2026-12-15T06:39:08.447Z",
+        "updatedAt": "2026-12-15T06:39:08.447Z"
+      }
+    }
+  },
+  "POST /projects/:projectId/tasks": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Task WEB-1 created successfully",
+      "data": {
+        "id": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+        "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+        "number": 1,
+        "title": "Build the hero section",
+        "description": null,
+        "status": "TODO",
+        "priority": "HIGH",
+        "position": 1000,
+        "estimate": 5,
+        "dueDate": "2026-12-24T00:00:00.000Z",
+        "sprintId": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+        "parentId": null,
+        "completedAt": null,
+        "createdAt": "2026-12-15T06:39:08.489Z",
+        "updatedAt": "2026-12-15T06:39:08.489Z",
+        "assignee": {
+          "id": "26aa8939-d547-4779-b82c-6ff48f54c3b3",
+          "name": "E2E Ava",
+          "email": "e2e.ava.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "reporter": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "sprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "name": "Sprint 1",
+          "status": "ACTIVE"
+        },
+        "key": "WEB-1",
+        "overdue": false,
+        "labels": [
+          {
+            "id": "f9f76532-41cb-43f0-95dd-72f76b524549",
+            "name": "frontend",
+            "color": "#3B82F6"
+          }
+        ],
+        "subtaskCount": 0,
+        "commentCount": 0,
+        "attachmentCount": 0
+      }
+    }
+  },
+  "POST /sprints/:sprintId/complete": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Sprint completed",
+      "data": {
+        "sprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "name": "Sprint 1",
+          "goal": "Ship the landing page",
+          "status": "COMPLETED",
+          "startDate": "2026-12-16T00:00:00.000Z",
+          "endDate": "2026-12-30T00:00:00.000Z",
+          "startedAt": "2026-12-15T06:39:08.467Z",
+          "completedAt": "2026-12-15T06:39:09.470Z",
+          "createdAt": "2026-12-15T06:39:08.447Z",
+          "updatedAt": "2026-12-15T06:39:09.471Z"
+        },
+        "summary": {
+          "totalTasks": 3,
+          "completed": 1,
+          "cancelled": 1,
+          "moved": 1,
+          "movedTo": "BACKLOG",
+          "totalPoints": 8,
+          "completedPoints": 8,
+          "completionRate": 50
+        }
+      }
+    }
+  },
+  "POST /sprints/:sprintId/start": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Sprint started",
+      "data": {
+        "sprint": {
+          "id": "29f3f089-52b2-43b0-a750-8a283afc60a4",
+          "projectId": "3fd05a39-dc82-4129-a7a9-c4ce6b80d876",
+          "name": "Sprint 1",
+          "goal": "Ship the landing page",
+          "status": "ACTIVE",
+          "startDate": "2026-12-16T00:00:00.000Z",
+          "endDate": "2026-12-30T00:00:00.000Z",
+          "startedAt": "2026-12-15T06:39:08.467Z",
+          "completedAt": null,
+          "createdAt": "2026-12-15T06:39:08.447Z",
+          "updatedAt": "2026-12-15T06:39:08.468Z"
+        },
+        "notifiedAssignees": 0
+      }
+    }
+  },
+  "POST /tasks/:taskId/comments": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Comment added",
+      "data": {
+        "id": "f6626345-ec0c-4a68-8147-4c7580b63188",
+        "taskId": "2851748f-0ffd-44d5-8dc3-391d8e9af88c",
+        "body": "Great work!",
+        "editedAt": null,
+        "createdAt": "2026-12-15T06:39:08.744Z",
+        "author": {
+          "id": "7375e158-04cc-4de0-996e-73dff8a3a610",
+          "name": "E2E manager",
+          "email": "e2e.manager.mxobzgje@example.com",
+          "avatarUrl": null
+        },
+        "mentionedUserIds": [
+          "26aa8939-d547-4779-b82c-6ff48f54c3b3"
+        ]
+      }
+    }
+  }
+}
