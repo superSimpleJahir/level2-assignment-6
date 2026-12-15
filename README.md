@@ -31,7 +31,7 @@ track tasks on a kanban board, collaborate with comments and attachments, and up
 | Database | PostgreSQL 16 + Prisma ORM |
 | Validation | Zod |
 | Auth | JWT (`jsonwebtoken`), `bcryptjs`, Google OAuth (`google-auth-library`) |
-| Cache / rate limit | Redis (`ioredis`), `express-rate-limit` |
+| Cache / rate limit | Redis (`ioredis`), `express-rate-limit` + `rate-limit-redis` |
 | Files / email / payments | Multer + Cloudinary, Nodemailer, Stripe |
 | Security | `helmet`, CORS allowlist, rate limiting |
 | Tooling | Biome (lint + format), tsup (build), tsx (dev) |
@@ -44,9 +44,10 @@ src/
 ├── server.ts            # local: app.listen(); Vercel: default export of the app
 ├── app.ts               # middlewares, routes, 404 and the global error handler
 ├── config/env.ts        # Zod-validated environment (fails fast)
-├── lib/                 # prisma client, Google OAuth client, mailer
-├── middlewares/         # auth (JWT + roles), error handler, validation, rate limiting, 404
-├── utils/               # errors, responses, pagination, tokens, audit, notifications, access checks, plans
+├── lib/                 # prisma, redis, cloudinary, Google OAuth client, mailer
+├── middlewares/         # auth (JWT + roles), error handler, validation, rate limiting, uploads, 404
+├── constants/           # task status state machine
+├── utils/               # errors, responses, pagination, tokens, cache, audit, notifications, access checks, plans
 ├── routes/index.ts      # mounts every module under /api/v1
 └── modules/<name>/      # <name>.routes | controller | service | validation .ts
 prisma/
@@ -151,6 +152,66 @@ Base URL: `/api/v1`. 🔐 = needs `Authorization: Bearer <accessToken>`.
 | DELETE | `/invitations/:invitationId` | 🔐 Owner | Revoke a pending invitation |
 | GET | `/invitations/my` | 🔐 Member | My pending invitations |
 | POST | `/invitations/accept` | 🔐 Member | Accept with the token from the email |
+| PATCH | `/users/me/avatar` | 🔐 Any | Upload an avatar (`multipart/form-data`, field `avatar`) to Cloudinary |
+| POST | `/organizations/:orgId/projects` | 🔐 Owner | Create a project with a unique key (`WEB`). FREE plan: 3 active projects |
+| GET | `/organizations/:orgId/projects` | 🔐 Admin, members | Projects: pagination, `status`, `search`, sorting. Members see only their projects |
+| GET | `/projects/:projectId` | 🔐 Admin, project members | Details: members, labels, sprint summary, task counts per status |
+| PATCH | `/projects/:projectId` | 🔐 Owner | Update name, description, dates (the key never changes) |
+| DELETE | `/projects/:projectId` | 🔐 Owner | Soft delete (with its tasks) |
+| PATCH | `/projects/:projectId/archive` | 🔐 Owner | Archive (read-only) or unarchive (plan limit checked again) |
+| POST | `/projects/:projectId/members` | 🔐 Owner | Add organization members to the project |
+| DELETE | `/projects/:projectId/members/:userId` | 🔐 Owner | Remove a member, their open tasks are unassigned |
+| GET | `/projects/:projectId/analytics` | 🔐 Admin, project members | Status/priority breakdown, overdue, workload, sprint velocity. Redis cached (`meta.cached`) |
+| POST | `/projects/:projectId/labels` | 🔐 Owner | Create a label (`#RRGGBB`), unique per project |
+| GET | `/projects/:projectId/labels` | 🔐 Admin, project members | Labels with task counts |
+| DELETE | `/labels/:labelId` | 🔐 Owner | Delete a label (removed from its tasks too) |
+| POST | `/projects/:projectId/sprints` | 🔐 Owner | Plan a sprint (`endDate` after `startDate`) |
+| GET | `/projects/:projectId/sprints` | 🔐 Admin, project members | Sprints with task counts and story points, filter by `status` |
+| PATCH | `/sprints/:sprintId` | 🔐 Owner | Edit a sprint that isn't completed |
+| POST | `/sprints/:sprintId/start` | 🔐 Owner | PLANNED → ACTIVE (one active sprint per project), notifies assignees |
+| POST | `/sprints/:sprintId/complete` | 🔐 Owner | ACTIVE → COMPLETED, unfinished tasks move to the backlog or a planned sprint; returns a summary |
+| POST | `/projects/:projectId/tasks` | 🔐 Owner, project members | Create a task or subtask, numbered per project (`WEB-13`) |
+| GET | `/projects/:projectId/tasks` | 🔐 Admin, project members | Pagination, filters (`status`, `priority`, `assigneeId`, `labelId`, `sprintId`/`backlog`, `parentId`, `dueBefore`, `overdue` …), `search` (text or `WEB-12`), sorting |
+| GET | `/projects/:projectId/board` | 🔐 Admin, project members | Kanban columns for the active sprint (or `?sprintId`, `?sprintId=backlog`) |
+| GET | `/tasks/my-assigned` | 🔐 Manager, Member | My tasks across all organizations, with filters |
+| GET | `/tasks/:taskId` | 🔐 Admin, project members | Details with subtasks and their progress |
+| PATCH | `/tasks/:taskId` | 🔐 Owner, reporter, assignee | Edit details and the label set |
+| PATCH | `/tasks/:taskId/status` | 🔐 Owner, assignee | Status change through the state machine (below) |
+| PATCH | `/tasks/:taskId/assign` | 🔐 Owner | Assign / unassign (project members only), notifies the assignee |
+| PATCH | `/tasks/:taskId/move` | 🔐 Owner, assignee (reorder only) | Move between sprint and backlog, or reorder with a `position` |
+| DELETE | `/tasks/:taskId` | 🔐 Owner, reporter (TODO only) | Soft delete (with subtasks) |
+| GET | `/tasks/:taskId/activity` | 🔐 Admin, project members | Timeline from the audit log |
+| POST | `/tasks/:taskId/comments` | 🔐 Owner, project members | Comment, `mentionedUserIds` get a notification |
+| GET | `/tasks/:taskId/comments` | 🔐 Admin, project members | Comments, oldest first, paginated |
+| PATCH | `/comments/:commentId` | 🔐 Author | Edit a comment |
+| DELETE | `/comments/:commentId` | 🔐 Author or owner | Soft delete |
+| POST | `/tasks/:taskId/attachments` | 🔐 Owner, project members | Upload a file (field `file`, max 5 MB: images, PDF, DOCX, TXT, ZIP) |
+| GET | `/tasks/:taskId/attachments` | 🔐 Admin, project members | Attachments of a task |
+| DELETE | `/attachments/:attachmentId` | 🔐 Uploader or owner | Soft delete + removed from Cloudinary |
+| GET | `/notifications` | 🔐 Any | My notifications, `?unread=true`, `meta.unreadCount` |
+| PATCH | `/notifications/:notificationId/read` | 🔐 Any | Mark one as read |
+| PATCH | `/notifications/read-all` | 🔐 Any | Mark all as read |
+| GET | `/organizations/:orgId/search` | 🔐 Manager, Member | Search projects and tasks (`?q=`, `type=all\|projects\|tasks`) |
+
+### Task workflow
+
+```text
+TODO ──start──► IN_PROGRESS ──submit──► IN_REVIEW ──approve*──► DONE
+TODO ◄──back─── IN_PROGRESS ◄──request changes*── IN_REVIEW
+DONE ──reopen*──► IN_PROGRESS
+TODO / IN_PROGRESS / IN_REVIEW ──cancel*──► CANCELLED ──restore*──► TODO
+                                            (* manager only; the rest: the assignee or the manager)
+```
+
+An invalid transition answers **409** with the allowed next statuses; a member trying a manager-only step gets
+**403**. A task needs an assignee before it starts, and a parent can only be `DONE` when all its subtasks are closed.
+
+### Caching and rate limiting
+
+Redis (`REDIS_URL`) caches project analytics (120 s) and the auth middleware's user lookup (60 s); both are
+dropped as soon as the underlying data changes. Rate-limit counters live in Redis too, so every serverless
+instance shares them. If Redis is down, the API keeps working: the cache is skipped and rate limits are counted
+in memory. File uploads need the Cloudinary variables; without them upload routes answer **503**.
 
 ### Roles
 
