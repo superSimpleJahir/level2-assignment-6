@@ -12,6 +12,7 @@
       "!B7A6",
       "!planning",
       "!dist",
+      "!docs",
       "!node_modules",
       "!prisma/migrations",
       "!*.pdf",
