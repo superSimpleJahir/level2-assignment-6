@@ -1,0 +1,37 @@
+# Local development services. Production uses Neon (Postgres) and Upstash (Redis).
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: sprintdesk-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: sprintdesk
+      POSTGRES_PASSWORD: sprintdesk
+      POSTGRES_DB: sprintdesk
+    ports:
+      - "5432:5432"
+    volumes:
+      - sprintdesk-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sprintdesk -d sprintdesk"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: sprintdesk-redis
+    restart: unless-stopped
+    ports:
+      - "6380:6379" # 6380 on the host, in case another Redis already uses 6379
+    volumes:
+      - sprintdesk-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  sprintdesk-pg:
+  sprintdesk-redis:
