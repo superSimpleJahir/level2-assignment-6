@@ -3,4 +3,6 @@ import { uuidParams } from "../../utils/validation";
 
 const projectAnalytics = z.object({ params: uuidParams("projectId") });
 
-export const AnalyticsValidation = { projectAnalytics };
+const orgAnalytics = z.object({ params: uuidParams("orgId") });
+
+export const AnalyticsValidation = { projectAnalytics, orgAnalytics };

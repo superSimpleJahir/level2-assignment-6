@@ -13,4 +13,11 @@ router.get(
   AnalyticsController.projectAnalytics,
 );
 
+router.get(
+  "/organizations/:orgId/analytics",
+  auth("ADMIN", "MANAGER"),
+  validateRequest(V.orgAnalytics),
+  AnalyticsController.orgAnalytics,
+);
+
 export const AnalyticsRoutes = router;

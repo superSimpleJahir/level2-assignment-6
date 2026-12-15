@@ -1,7 +1,14 @@
-import type { TaskPriority, TaskStatus } from "@prisma/client";
+import type { Prisma, TaskPriority, TaskStatus } from "@prisma/client";
 import { prisma } from "../../lib/prisma";
-import { type Actor, assertProjectAccess } from "../../utils/access";
+import {
+  type Actor,
+  assertOrgOwner,
+  assertProjectAccess,
+  findActiveOrg,
+  type OrgAccess,
+} from "../../utils/access";
 import { CACHE_TTL, cacheKeys, getOrSet } from "../../utils/cache";
+import { effectivePlan, getOrgUsage, planLimitsFor } from "../../utils/plan";
 import { userSummarySelect } from "../../utils/selects";
 
 const STATUSES: TaskStatus[] = ["TODO", "IN_PROGRESS", "IN_REVIEW", "DONE", "CANCELLED"];
@@ -149,4 +156,155 @@ const projectAnalytics = async (actor: Actor, projectId: string) => {
   );
 };
 
-export const AnalyticsService = { projectAnalytics };
+const TREND_DAYS = 30;
+
+// "2026-12-15" for each of the last `days` days (UTC), oldest first.
+const lastDays = (now: Date, days: number) =>
+  Array.from({ length: days }, (_, i) =>
+    new Date(now.getTime() - (days - 1 - i) * DAY_MS).toISOString().slice(0, 10),
+  );
+
+const computeOrgAnalytics = async (org: OrgAccess) => {
+  const now = new Date();
+  const since = new Date(now.getTime() - (TREND_DAYS - 1) * DAY_MS);
+  since.setUTCHours(0, 0, 0, 0);
+  const liveTask: Prisma.TaskWhereInput = {
+    deletedAt: null,
+    project: { organizationId: org.id, deletedAt: null },
+  };
+
+  const [
+    usage,
+    projects,
+    byStatus,
+    overdue,
+    unassignedOpen,
+    contributors,
+    perProject,
+    completedPerDay,
+    createdPerDay,
+  ] = await Promise.all([
+    getOrgUsage(prisma, org.id, now),
+    prisma.project.findMany({
+      where: { organizationId: org.id, deletedAt: null },
+      orderBy: { createdAt: "asc" },
+      select: { id: true, name: true, key: true, status: true, dueDate: true },
+    }),
+    prisma.task.groupBy({
+      by: ["status"],
+      where: liveTask,
+      _count: { _all: true },
+      _sum: { estimate: true },
+    }),
+    prisma.task.count({ where: { ...liveTask, dueDate: { lt: now }, status: { notIn: CLOSED } } }),
+    prisma.task.count({ where: { ...liveTask, assigneeId: null, status: { notIn: CLOSED } } }),
+    // Top contributors: most tasks finished in the last 30 days.
+    prisma.task.groupBy({
+      by: ["assigneeId"],
+      where: { ...liveTask, status: "DONE", completedAt: { gte: since }, assigneeId: { not: null } },
+      _count: { _all: true },
+      _sum: { estimate: true },
+      orderBy: { _count: { assigneeId: "desc" } },
+      take: 5,
+    }),
+    prisma.task.groupBy({ by: ["projectId", "status"], where: liveTask, _count: { _all: true } }),
+    prisma.$queryRaw<{ day: string; count: number }[]>`
+        SELECT to_char(date_trunc('day', t."completedAt" AT TIME ZONE 'UTC'), 'YYYY-MM-DD') AS day, count(*)::int AS count
+        FROM "Task" t JOIN "Project" p ON p."id" = t."projectId"
+        WHERE p."organizationId" = ${org.id} AND p."deletedAt" IS NULL AND t."deletedAt" IS NULL
+          AND t."status" = 'DONE' AND t."completedAt" >= ${since}
+        GROUP BY 1`,
+    prisma.$queryRaw<{ day: string; count: number }[]>`
+        SELECT to_char(date_trunc('day', t."createdAt" AT TIME ZONE 'UTC'), 'YYYY-MM-DD') AS day, count(*)::int AS count
+        FROM "Task" t JOIN "Project" p ON p."id" = t."projectId"
+        WHERE p."organizationId" = ${org.id} AND p."deletedAt" IS NULL AND t."deletedAt" IS NULL
+          AND t."createdAt" >= ${since}
+        GROUP BY 1`,
+  ]);
+
+  const tasksByStatus = zeroes(STATUSES);
+  let total = 0;
+  let totalPoints = 0;
+  let completedPoints = 0;
+  for (const g of byStatus) {
+    tasksByStatus[g.status] = g._count._all;
+    total += g._count._all;
+    if (g.status === "CANCELLED") continue;
+    totalPoints += g._sum.estimate ?? 0;
+    if (g.status === "DONE") completedPoints += g._sum.estimate ?? 0;
+  }
+
+  const contributorIds = contributors.map((c) => c.assigneeId).filter((id): id is string => !!id);
+  const users = await prisma.user.findMany({
+    where: { id: { in: contributorIds } },
+    select: userSummarySelect,
+  });
+  const topContributors = contributors.flatMap((c) => {
+    const user = users.find((u) => u.id === c.assigneeId);
+    return user ? [{ user, completedTasks: c._count._all, completedPoints: c._sum.estimate ?? 0 }] : [];
+  });
+
+  const completedMap = new Map(completedPerDay.map((r) => [r.day, r.count]));
+  const createdMap = new Map(createdPerDay.map((r) => [r.day, r.count]));
+  const trend = lastDays(now, TREND_DAYS).map((date) => ({
+    date,
+    created: createdMap.get(date) ?? 0,
+    completed: completedMap.get(date) ?? 0,
+  }));
+
+  const projectSummaries = projects.map((p) => {
+    const rows = perProject.filter((r) => r.projectId === p.id);
+    const count = (s: TaskStatus) => rows.find((r) => r.status === s)?._count._all ?? 0;
+    const projectTotal = rows.reduce((n, r) => n + r._count._all, 0);
+    return {
+      ...p,
+      totalTasks: projectTotal,
+      openTasks: projectTotal - count("DONE") - count("CANCELLED"),
+      doneTasks: count("DONE"),
+      completionRate: percent(count("DONE"), projectTotal - count("CANCELLED")),
+    };
+  });
+
+  const limits = planLimitsFor(org);
+  return {
+    organization: { id: org.id, name: org.name, slug: org.slug },
+    generatedAt: now.toISOString(),
+    plan: {
+      current: effectivePlan(org, now),
+      planExpiresAt: org.planExpiresAt,
+      activeProjects: { used: usage.activeProjects, limit: limits.maxActiveProjects ?? "unlimited" },
+      seats: { used: usage.members, pendingInvitations: usage.pendingInvitations, limit: limits.maxMembers },
+    },
+    projects: {
+      total: projects.length,
+      active: projects.filter((p) => p.status === "ACTIVE").length,
+      archived: projects.filter((p) => p.status === "ARCHIVED").length,
+      list: projectSummaries,
+    },
+    tasks: {
+      total,
+      open: total - tasksByStatus.DONE - tasksByStatus.CANCELLED,
+      overdue,
+      unassignedOpen,
+      completionRate: percent(tasksByStatus.DONE, total - tasksByStatus.CANCELLED),
+      byStatus: tasksByStatus,
+    },
+    storyPoints: { total: totalPoints, completed: completedPoints, remaining: totalPoints - completedPoints },
+    topContributors: { periodDays: TREND_DAYS, users: topContributors },
+    completionTrend: {
+      periodDays: TREND_DAYS,
+      totalCreated: trend.reduce((n, d) => n + d.created, 0),
+      totalCompleted: trend.reduce((n, d) => n + d.completed, 0),
+      days: trend,
+    },
+  };
+};
+
+// #64 The owner (or an admin, read-only). Cached for 120 s; every task, sprint, project, member and plan change
+// for this organization drops the key.
+const orgAnalytics = async (actor: Actor, orgId: string) => {
+  const org = actor.role === "ADMIN" ? await findActiveOrg(orgId) : await assertOrgOwner(orgId, actor);
+  return getOrSet(cacheKeys.orgAnalytics(orgId), CACHE_TTL.analytics, () => computeOrgAnalytics(org));
+};
+
+export const AnalyticsService = { projectAnalytics, orgAnalytics };

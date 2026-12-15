@@ -11,4 +11,9 @@ const projectAnalytics = catchAsync(async (req, res) => {
   sendResponse(res, { message: "Project analytics retrieved successfully", meta: { cached }, data });
 });
 
-export const AnalyticsController = { projectAnalytics };
+const orgAnalytics = catchAsync(async (req, res) => {
+  const { data, cached } = await AnalyticsService.orgAnalytics(getAuthUser(req), getParam(req, "orgId"));
+  sendResponse(res, { message: "Organization analytics retrieved successfully", meta: { cached }, data });
+});
+
+export const AnalyticsController = { projectAnalytics, orgAnalytics };
