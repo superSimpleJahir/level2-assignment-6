@@ -5,7 +5,14 @@ track tasks on a kanban board, collaborate with comments and attachments, and up
 **PRO plan through Stripe**.
 
 > Backend-only REST API (no frontend). It is demonstrated through Postman and Swagger.
-> 🚧 Live URL, published Postman docs and the video link are added with the deployment.
+
+| | Link |
+|---|------|
+| 🌐 Live API | https://sprintdesk-api.vercel.app |
+| 📚 Swagger UI | https://sprintdesk-api.vercel.app/api/v1/docs |
+| 📮 Postman docs | 🚧 published before submission |
+| 🎬 Video walkthrough | 🚧 added before submission |
+| 💻 Repository | https://github.com/superSimpleJahir/level2-assignment-6 |
 
 ---
 
@@ -64,6 +71,45 @@ prisma/
 Request flow: **route → auth → Zod validation → controller → service → Prisma**. Errors from any layer end in
 one global error handler.
 
+## 🧬 Database (ERD)
+
+17 models in PostgreSQL. Users, organizations, projects, tasks, comments and attachments are soft deleted
+(`deletedAt`). A hand-written migration adds partial unique indexes (one active sprint per project, one pending
+invitation per email and organization) and CHECK constraints.
+
+```mermaid
+erDiagram
+    User ||--o{ RefreshToken : has
+    User ||--o{ Organization : owns
+    User ||--o{ OrganizationMember : "member of"
+    Organization ||--o{ OrganizationMember : has
+    Organization ||--o{ Invitation : sends
+    User ||--o{ Invitation : "invited by"
+    Organization ||--o{ Project : contains
+    Project ||--o{ ProjectMember : has
+    User ||--o{ ProjectMember : "works on"
+    Project ||--o{ Sprint : has
+    Project ||--o{ Task : has
+    Project ||--o{ Label : defines
+    Sprint |o--o{ Task : groups
+    Task |o--o{ Task : "parent of (subtasks)"
+    User |o--o{ Task : assignee
+    User ||--o{ Task : reporter
+    Task ||--o{ TaskLabel : tagged
+    Label ||--o{ TaskLabel : tags
+    Task ||--o{ Comment : has
+    User ||--o{ Comment : writes
+    Task ||--o{ Attachment : has
+    User ||--o{ Attachment : uploads
+    User ||--o{ Notification : receives
+    Organization ||--o{ Payment : "paid for"
+    User ||--o{ Payment : pays
+    User |o--o{ AuditLog : actor
+    Organization |o--o{ AuditLog : scope
+```
+
+`WebhookEvent` stands alone: it stores processed Stripe event ids for idempotency.
+
 ## 📦 Response Format
 
 ```jsonc
@@ -102,6 +148,28 @@ Check that it works:
 curl http://localhost:5000/api/v1/health
 # { "success": true, "message": "Service is healthy", "data": { "status": "ok", "db": "up", ... } }
 ```
+
+## 🔐 Environment Variables
+
+Copy `.env.example` to `.env`. Only the database URLs and the two JWT secrets are required; every integration is
+checked where it is used, so the API still boots without it (those routes answer **503**).
+
+| Variable | Required | Purpose |
+|----------|:--------:|---------|
+| `NODE_ENV`, `PORT` | – | `development` / `production`, local port (default `5000`) |
+| `API_URL` | – | Public base URL, used to build the Stripe and invitation links |
+| `CORS_ORIGINS` | – | Comma-separated allowlist of browser origins |
+| `DATABASE_URL` | ✅ | PostgreSQL URL used by the app (on Neon: the **pooled** URL) |
+| `DIRECT_URL` | ✅ | Direct PostgreSQL URL used by migrations (same as `DATABASE_URL` locally) |
+| `REDIS_URL` | – | Redis for caching and shared rate limits (Upstash `rediss://…` in production) |
+| `JWT_ACCESS_SECRET`, `JWT_STATE_SECRET` | ✅ | 32+ character secrets for access tokens and the Google OAuth `state` |
+| `JWT_ACCESS_EXPIRES_IN`, `JWT_REFRESH_EXPIRES_DAYS`, `BCRYPT_SALT_ROUNDS` | – | Token lifetimes (`15m`, `7`) and hashing cost (`12`) |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` | – | Google OAuth client from GCP |
+| `SMTP_USER`, `GOOGLE_APP_PASSWORD`, `MAIL_FROM` | – | Gmail App Password for invitation emails |
+| `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | – | Attachment and avatar uploads |
+| `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | – | Stripe test mode key and the webhook signing secret |
+| `PRO_PRICE_PER_MONTH_CENTS` | – | PRO price per month in cents (default `900` = $9) |
+| `ADMIN_EMAIL`, `ADMIN_PASSWORD` | – | The admin account created by the seed |
 
 ## 📜 Scripts
 
@@ -273,8 +341,8 @@ otherwise the API answers **403**.
 
 ## 📮 Postman
 
-Import `docs/SprintDesk.postman_collection.json` and `docs/SprintDesk.postman_environment.json` and select the
-**SprintDesk Local** environment (change `baseUrl` for the live API). The collection has a folder per module,
+Import `docs/SprintDesk.postman_collection.json` and one of the environments: `docs/SprintDesk-Live.postman_environment.json`
+(**SprintDesk Live**, the deployed API) or `docs/SprintDesk.postman_environment.json` (**SprintDesk Local**). The collection has a folder per module,
 the right token on every request, a saved example response, and test scripts that check the status code and save
 the ids that later requests use. Run it top to bottom with the Collection Runner on freshly seeded data: it logs
 in as all three roles, registers a new member, creates an organization, invites and accepts, runs a project,
@@ -284,13 +352,43 @@ cleans up in the last folder. Regenerate it with `npm run docs:postman`.
 ## 🧪 Testing
 
 ```bash
-npm run test:e2e                                    # against http://localhost:5000
-BASE_URL=https://<app>.vercel.app npm run test:e2e  # against the live API
+npm run test:e2e                                                   # against http://localhost:5000
+BASE_URL=https://sprintdesk-api.vercel.app npm run test:e2e  # against the live API
 ```
 
-`scripts/e2e.ts` registers its own users and organization and checks about 150 things: the 3 roles and their
+`scripts/e2e.ts` registers its own users and organization and checks about 160 things: the 3 roles and their
 403s, 401 / 404 / 400 responses, validation, refresh token reuse detection, invitations and seat limits, plan
 limits, the task state machine, 5 parallel task creates getting distinct numbers, archived projects being
 read-only, notifications, cache hits, payments, admin suspension and audit logs, sprint completion and soft
 deletes. Steps that need Stripe or Cloudinary keys are skipped when the server has none. The auth routes allow
 10 requests per 15 minutes per IP, so wait between runs.
+
+## 💳 Stripe Test Cards
+
+Payments run in Stripe **test mode**; no real money moves. Use any future expiry date, any CVC and any ZIP code.
+
+| Card | Result |
+|------|--------|
+| `4242 4242 4242 4242` | Payment succeeds |
+| `4000 0000 0000 9995` | Declined (insufficient funds) |
+| `4000 0025 0000 3155` | Asks for 3-D Secure authentication |
+
+## ☁️ Deployment (Vercel + Neon + Upstash)
+
+The API runs as one Vercel serverless function in the Singapore region (`sin1`), next to the Neon database and the
+Upstash Redis.
+
+1. Create a Neon project (PostgreSQL 16) and an Upstash Redis database in the same region.
+2. Apply the migrations and load the demo data once from your machine:
+   ```bash
+   DATABASE_URL="<neon direct url>" DIRECT_URL="<neon direct url>" npx prisma migrate deploy
+   DATABASE_URL="<neon direct url>" DIRECT_URL="<neon direct url>" npm run db:seed
+   ```
+3. In Vercel, set every variable from the table above with production values: `NODE_ENV=production`,
+   `DATABASE_URL` = the **pooled** Neon URL, `DIRECT_URL` = the direct one, `API_URL` = the Vercel URL and
+   `GOOGLE_REDIRECT_URI` = `<API_URL>/api/v1/auth/google/callback`.
+4. Add that redirect URI to the Google OAuth client, and create a Stripe webhook endpoint at
+   `<API_URL>/api/v1/payments/webhook` for the `checkout.session.*` events; put its signing secret in
+   `STRIPE_WEBHOOK_SECRET`.
+5. Deploy with `npx vercel --prod`. `tsup` bundles `src/server.ts` into `dist/server.js`, which `vercel.json` serves
+   for every route; the `vercel-build` script runs `prisma generate` and `prisma migrate deploy` first.
