@@ -3,6 +3,7 @@ import { prisma } from "../../lib/prisma";
 import { AppError } from "../../utils/AppError";
 import { type Actor, assertProjectAccess } from "../../utils/access";
 import { writeAudit } from "../../utils/audit";
+import { invalidateAnalytics } from "../../utils/cache";
 import { createNotifications } from "../../utils/notify";
 import type { RequestContext } from "../../utils/requestContext";
 import type {
@@ -103,6 +104,7 @@ const update = async (actor: Actor, sprintId: string, input: UpdateSprintInput) 
     data: input,
   });
   if (count === 0) throw new AppError(409, "A completed sprint can't be edited");
+  await invalidateAnalytics({ projectIds: [sprint.projectId] });
   return prisma.sprint.findUniqueOrThrow({ where: { id: sprintId }, select: sprintSelect });
 };
 
@@ -115,8 +117,9 @@ const start = async (actor: Actor, sprintId: string, ctx: RequestContext) => {
     throw new AppError(409, `Only a PLANNED sprint can be started (this one is ${sprint.status})`);
   }
 
+  let result: { sprint: typeof sprint; notifiedAssignees: number };
   try {
-    return await prisma.$transaction(async (tx) => {
+    result = await prisma.$transaction(async (tx) => {
       const active = await tx.sprint.findFirst({
         where: { projectId: sprint.projectId, status: "ACTIVE" },
         select: { name: true },
@@ -176,6 +179,8 @@ const start = async (actor: Actor, sprintId: string, ctx: RequestContext) => {
     }
     throw err;
   }
+  await invalidateAnalytics({ projectIds: [sprint.projectId], organizationId: project.organizationId });
+  return result;
 };
 
 // T8: ACTIVE → COMPLETED. Unfinished tasks (not DONE / CANCELLED) move to the backlog or to a
@@ -189,7 +194,7 @@ const complete = async (actor: Actor, sprintId: string, input: CompleteSprintInp
   const targetId = input.moveUnfinishedTo === "BACKLOG" ? null : input.moveUnfinishedTo;
   if (targetId === sprintId) throw new AppError(400, "Unfinished tasks can't be moved into the same sprint");
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     const target = targetId
       ? await tx.sprint.findFirst({
           where: { id: targetId, projectId: sprint.projectId },
@@ -261,6 +266,8 @@ const complete = async (actor: Actor, sprintId: string, input: CompleteSprintInp
     const updated = await tx.sprint.findUniqueOrThrow({ where: { id: sprintId }, select: sprintSelect });
     return { sprint: updated, summary };
   });
+  await invalidateAnalytics({ projectIds: [sprint.projectId], organizationId: project.organizationId });
+  return result;
 };
 
 export const SprintService = { create, list, update, start, complete };

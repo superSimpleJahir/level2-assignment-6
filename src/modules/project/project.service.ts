@@ -3,6 +3,7 @@ import { prisma } from "../../lib/prisma";
 import { AppError } from "../../utils/AppError";
 import { type Actor, assertOrgMember, assertOrgOwner, assertProjectAccess } from "../../utils/access";
 import { writeAudit } from "../../utils/audit";
+import { invalidateAnalytics } from "../../utils/cache";
 import { buildMeta } from "../../utils/pagination";
 import { effectivePlan, getOrgUsage, planLimitError, planLimitsFor } from "../../utils/plan";
 import type { RequestContext } from "../../utils/requestContext";
@@ -61,8 +62,9 @@ const assertProjectSlot = async (tx: Prisma.TransactionClient, orgId: string) =>
 const create = async (actor: Actor, orgId: string, input: CreateProjectInput, ctx: RequestContext) => {
   await assertOrgOwner(orgId, actor);
 
+  let result: ReturnType<typeof toProjectView>;
   try {
-    return await runSerializable(async (tx) => {
+    result = await runSerializable(async (tx) => {
       const taken = await tx.project.findUnique({
         where: { organizationId_key: { organizationId: orgId, key: input.key } },
         select: { id: true },
@@ -103,6 +105,8 @@ const create = async (actor: Actor, orgId: string, input: CreateProjectInput, ct
     }
     throw err;
   }
+  await invalidateAnalytics({ organizationId: orgId });
+  return result;
 };
 
 // Owner and admin see every project of the organization; a member sees only the projects they were added to.
@@ -195,7 +199,7 @@ const getById = async (actor: Actor, projectId: string) => {
 const update = async (actor: Actor, projectId: string, input: UpdateProjectInput, ctx: RequestContext) => {
   const { project } = await assertProjectAccess(projectId, actor, { manage: true });
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     const before = await tx.project.findUniqueOrThrow({
       where: { id: projectId },
       select: { name: true, description: true, startDate: true, dueDate: true },
@@ -233,6 +237,8 @@ const update = async (actor: Actor, projectId: string, input: UpdateProjectInput
     });
     return toProjectView(updated);
   });
+  await invalidateAnalytics({ projectIds: [projectId], organizationId: project.organizationId });
+  return result;
 };
 
 // T11: the project and its tasks are soft deleted together.
@@ -240,7 +246,7 @@ const softDelete = async (actor: Actor, projectId: string, ctx: RequestContext) 
   const { project } = await assertProjectAccess(projectId, actor, { manage: true, allowArchived: true });
   const now = new Date();
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     await tx.project.update({ where: { id: projectId }, data: { deletedAt: now } });
     const tasks = await tx.task.updateMany({
       where: { projectId, deletedAt: null },
@@ -257,6 +263,8 @@ const softDelete = async (actor: Actor, projectId: string, ctx: RequestContext) 
     });
     return { id: projectId, deletedAt: now, deletedTasks: tasks.count };
   });
+  await invalidateAnalytics({ projectIds: [projectId], organizationId: project.organizationId });
+  return result;
 };
 
 // ACTIVE ⇄ ARCHIVED. An archived project is read-only and doesn't count toward the plan's project limit,
@@ -268,7 +276,7 @@ const setArchived = async (actor: Actor, projectId: string, archived: boolean, c
     throw new AppError(409, `Project is already ${archived ? "archived" : "active"}`);
   }
 
-  return runSerializable(async (tx) => {
+  const result = await runSerializable(async (tx) => {
     if (!archived) await assertProjectSlot(tx, project.organizationId);
     const { count } = await tx.project.updateMany({
       where: { id: projectId, status: project.status, deletedAt: null },
@@ -290,6 +298,8 @@ const setArchived = async (actor: Actor, projectId: string, archived: boolean, c
     });
     return toProjectView(updated);
   });
+  await invalidateAnalytics({ projectIds: [projectId], organizationId: project.organizationId });
+  return result;
 };
 
 // Only members of the project's organization can be added. Users already in the project are skipped.
@@ -348,7 +358,7 @@ const removeMember = async (actor: Actor, projectId: string, userId: string, ctx
     throw new AppError(400, "The organization owner is always a member of its projects");
   }
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     const membership = await tx.projectMember.findUnique({
       where: { projectId_userId: { projectId, userId } },
       select: { id: true },
@@ -372,6 +382,8 @@ const removeMember = async (actor: Actor, projectId: string, userId: string, ctx
     });
     return summary;
   });
+  await invalidateAnalytics({ projectIds: [projectId], organizationId: project.organizationId });
+  return result;
 };
 
 export const ProjectService = {

@@ -38,3 +38,11 @@ export const getOrSet = async <T>(
 export const invalidate = async (...keys: string[]) => {
   if (keys.length) await withRedis((r) => r.del(...keys));
 };
+
+// Analytics change whenever tasks, sprints or projects change. Dropping the keys after the write commits
+// means the next read recomputes them; stale data never outlives a change.
+export const invalidateAnalytics = async (scope: { projectIds?: string[]; organizationId?: string }) => {
+  const keys = (scope.projectIds ?? []).map(cacheKeys.projectAnalytics);
+  if (scope.organizationId) keys.push(cacheKeys.orgAnalytics(scope.organizationId));
+  await invalidate(...keys);
+};

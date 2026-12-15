@@ -3,6 +3,7 @@ import { prisma } from "../../lib/prisma";
 import { AppError } from "../../utils/AppError";
 import { type Actor, assertOrgMember, assertOrgOwner } from "../../utils/access";
 import { writeAudit } from "../../utils/audit";
+import { invalidateAnalytics } from "../../utils/cache";
 import { buildMeta } from "../../utils/pagination";
 import { effectivePlan, getOrgUsage, planLimitsFor } from "../../utils/plan";
 import type { RequestContext } from "../../utils/requestContext";
@@ -211,7 +212,7 @@ const removeMember = async (actor: Actor, orgId: string, userId: string, ctx: Re
   if (userId === org.ownerId)
     throw new AppError(400, "The owner can't be removed from their own organization");
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     const membership = await tx.organizationMember.findUnique({
       where: { organizationId_userId: { organizationId: orgId, userId } },
       select: { id: true },
@@ -243,6 +244,10 @@ const removeMember = async (actor: Actor, orgId: string, userId: string, ctx: Re
     });
     return summary;
   });
+  // Open tasks were unassigned in every project of the organization, so workload numbers changed.
+  const projects = await prisma.project.findMany({ where: { organizationId: orgId }, select: { id: true } });
+  await invalidateAnalytics({ projectIds: projects.map((p) => p.id), organizationId: orgId });
+  return result;
 };
 
 export const OrganizationService = {

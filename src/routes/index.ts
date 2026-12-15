@@ -1,4 +1,5 @@
 import { Router } from "express";
+import { AnalyticsRoutes } from "../modules/analytics/analytics.routes";
 import { AttachmentRoutes } from "../modules/attachment/attachment.routes";
 import { AuthRoutes } from "../modules/auth/auth.routes";
 import { CommentRoutes } from "../modules/comment/comment.routes";
@@ -30,6 +31,7 @@ const moduleRoutes: { path: string; route: Router }[] = [
   { path: "/", route: AttachmentRoutes },
   { path: "/notifications", route: NotificationRoutes },
   { path: "/", route: SearchRoutes },
+  { path: "/", route: AnalyticsRoutes },
 ];
 
 for (const { path, route } of moduleRoutes) router.use(path, route);

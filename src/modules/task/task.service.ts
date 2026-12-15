@@ -4,6 +4,7 @@ import { prisma } from "../../lib/prisma";
 import { AppError } from "../../utils/AppError";
 import { type Actor, assertProjectAccess, assertTaskAccess } from "../../utils/access";
 import { writeAudit } from "../../utils/audit";
+import { invalidateAnalytics } from "../../utils/cache";
 import { createNotifications } from "../../utils/notify";
 import { buildMeta } from "../../utils/pagination";
 import type { RequestContext } from "../../utils/requestContext";
@@ -192,6 +193,7 @@ const create = async (actor: Actor, projectId: string, input: CreateTaskInput, c
     }
     return view;
   });
+  await invalidateAnalytics({ projectIds: [projectId], organizationId: project.organizationId });
   return task;
 };
 
@@ -341,7 +343,7 @@ const update = async (actor: Actor, taskId: string, input: UpdateTaskInput, ctx:
   }
   if (input.labelIds) await assertLabels(prisma, task.projectId, input.labelIds);
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     const before = await tx.task.findUniqueOrThrow({
       where: { id: taskId },
       select: {
@@ -381,6 +383,8 @@ const update = async (actor: Actor, taskId: string, input: UpdateTaskInput, ctx:
     });
     return toTaskView(updated);
   });
+  await invalidateAnalytics({ projectIds: [task.projectId], organizationId: project.organizationId });
+  return result;
 };
 
 // T11: soft delete the task and its subtasks together.
@@ -392,7 +396,7 @@ const softDelete = async (actor: Actor, taskId: string, ctx: RequestContext) => 
   }
 
   const now = new Date();
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     await tx.task.update({ where: { id: taskId }, data: { deletedAt: now } });
     const subtasks = await tx.task.updateMany({
       where: { parentId: taskId, deletedAt: null },
@@ -410,6 +414,8 @@ const softDelete = async (actor: Actor, taskId: string, ctx: RequestContext) => 
     });
     return { id: taskId, key, deletedAt: now, deletedSubtasks: subtasks.count };
   });
+  await invalidateAnalytics({ projectIds: [task.projectId], organizationId: project.organizationId });
+  return result;
 };
 
 // T5: the status state machine (constants/taskTransitions.ts). Checks, in order:
@@ -444,7 +450,7 @@ const changeStatus = async (actor: Actor, taskId: string, input: ChangeStatusInp
     }
   }
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     // Guarded on the old status: if someone else changed it meanwhile, nothing is updated.
     const { count } = await tx.task.updateMany({
       where: { id: taskId, status: from, deletedAt: null },
@@ -482,6 +488,8 @@ const changeStatus = async (actor: Actor, taskId: string, input: ChangeStatusInp
     const updated = await tx.task.findUniqueOrThrow({ where: { id: taskId }, select: taskSelect });
     return toTaskView(updated);
   });
+  await invalidateAnalytics({ projectIds: [task.projectId], organizationId: project.organizationId });
+  return result;
 };
 
 // T6: only the manager assigns. The new assignee must be a project member and gets a notification.
@@ -496,7 +504,7 @@ const assign = async (actor: Actor, taskId: string, assigneeId: string | null, c
   }
   if (assigneeId) await assertProjectMember(prisma, task.projectId, assigneeId, "body.assigneeId");
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     const { count } = await tx.task.updateMany({
       where: { id: taskId, assigneeId: task.assigneeId, deletedAt: null },
       data: { assigneeId },
@@ -530,6 +538,8 @@ const assign = async (actor: Actor, taskId: string, assigneeId: string | null, c
     const updated = await tx.task.findUniqueOrThrow({ where: { id: taskId }, select: taskSelect });
     return toTaskView(updated);
   });
+  await invalidateAnalytics({ projectIds: [task.projectId], organizationId: project.organizationId });
+  return result;
 };
 
 // Sprint ⇄ backlog moves are the manager's; the assignee may only reorder their own card.
@@ -562,7 +572,7 @@ const move = async (actor: Actor, taskId: string, input: MoveTaskInput, ctx: Req
     throw new AppError(409, `${key} is already in ${task.sprintId ? "that sprint" : "the backlog"}`);
   }
 
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     const toSprintId = sprintChanges ? (input.sprintId ?? null) : task.sprintId;
     const position = input.position ?? (await nextPosition(tx, task.projectId, toSprintId, task.status));
 
@@ -591,6 +601,8 @@ const move = async (actor: Actor, taskId: string, input: MoveTaskInput, ctx: Req
     const updated = await tx.task.findUniqueOrThrow({ where: { id: taskId }, select: taskSelect });
     return toTaskView(updated);
   });
+  await invalidateAnalytics({ projectIds: [task.projectId], organizationId: project.organizationId });
+  return result;
 };
 
 const boardCardSelect = {
