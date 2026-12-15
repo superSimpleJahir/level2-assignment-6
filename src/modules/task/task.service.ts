@@ -15,6 +15,7 @@ import type {
   CreateTaskInput,
   ListTasksQuery,
   MoveTaskInput,
+  MyAssignedQuery,
   UpdateTaskInput,
 } from "./task.validation";
 
@@ -194,26 +195,107 @@ const create = async (actor: Actor, projectId: string, input: CreateTaskInput, c
   return task;
 };
 
-const list = async (actor: Actor, projectId: string, query: ListTasksQuery) => {
-  await assertProjectAccess(projectId, actor);
+const DUE_SORT_NULLS_LAST = (order: "asc" | "desc") => ({ dueDate: { sort: order, nulls: "last" as const } });
 
-  const where: Prisma.TaskWhereInput = {
-    projectId,
-    deletedAt: null,
-    ...(query.status ? { status: query.status } : {}),
-    ...(query.sprintId ? { sprintId: query.sprintId === "backlog" ? null : query.sprintId } : {}),
-  };
+const taskOrderBy = (sortBy: string, sortOrder: "asc" | "desc"): Prisma.TaskOrderByWithRelationInput[] => [
+  sortBy === "dueDate" ? DUE_SORT_NULLS_LAST(sortOrder) : { [sortBy]: sortOrder },
+  { number: "asc" },
+];
+
+// Filters shared by the project task list and "my assigned tasks".
+const commonFilters = (
+  query: Pick<ListTasksQuery, "status" | "priority" | "dueBefore" | "overdue">,
+  now: Date,
+): Prisma.TaskWhereInput[] => {
+  const and: Prisma.TaskWhereInput[] = [];
+  if (query.status) and.push({ status: { in: query.status } });
+  if (query.priority) and.push({ priority: { in: query.priority } });
+  if (query.dueBefore) and.push({ dueDate: { lte: query.dueBefore } });
+  if (query.overdue === true) and.push({ dueDate: { lt: now }, status: { notIn: CLOSED_STATUSES } });
+  if (query.overdue === false) {
+    and.push({ OR: [{ dueDate: null }, { dueDate: { gte: now } }, { status: { in: CLOSED_STATUSES } }] });
+  }
+  return and;
+};
+
+// "WEB-12" (this project's key) or "12" → match the task number; any text → title / description.
+const searchFilter = (search: string, projectKey: string): Prisma.TaskWhereInput => {
+  const or: Prisma.TaskWhereInput[] = [
+    { title: { contains: search, mode: "insensitive" } },
+    { description: { contains: search, mode: "insensitive" } },
+  ];
+  const keyMatch = /^([A-Za-z][A-Za-z0-9]{1,9})-(\d{1,9})$/.exec(search);
+  if (keyMatch?.[1]?.toUpperCase() === projectKey) or.push({ number: Number(keyMatch[2]) });
+  if (/^\d{1,9}$/.test(search)) or.push({ number: Number(search) });
+  return { OR: or };
+};
+
+// Pagination + filters (status, priority, assignee, reporter, label, sprint/backlog, parent, due dates,
+// overdue) + search + sorting. Every filter is optional and they combine with AND.
+const list = async (actor: Actor, projectId: string, query: ListTasksQuery) => {
+  const { project } = await assertProjectAccess(projectId, actor);
+  const now = new Date();
+
+  const and = commonFilters(query, now);
+  if (query.assigneeId) {
+    and.push({
+      assigneeId:
+        query.assigneeId === "unassigned" ? null : query.assigneeId === "me" ? actor.id : query.assigneeId,
+    });
+  }
+  if (query.reporterId) and.push({ reporterId: query.reporterId === "me" ? actor.id : query.reporterId });
+  if (query.labelId) and.push({ labels: { some: { labelId: query.labelId } } });
+  if (query.sprintId) and.push({ sprintId: query.sprintId === "backlog" ? null : query.sprintId });
+  if (query.parentId) and.push({ parentId: query.parentId === "none" ? null : query.parentId });
+  if (query.dueAfter) and.push({ dueDate: { gte: query.dueAfter } });
+  if (query.search) and.push(searchFilter(query.search, project.key));
+
+  const where: Prisma.TaskWhereInput = { projectId, deletedAt: null, AND: and };
   const [total, rows] = await Promise.all([
     prisma.task.count({ where }),
     prisma.task.findMany({
       where,
       select: taskSelect,
-      orderBy: [{ [query.sortBy]: query.sortOrder }, { number: "asc" }],
+      orderBy: taskOrderBy(query.sortBy, query.sortOrder),
       skip: (query.page - 1) * query.limit,
       take: query.limit,
     }),
   ]);
   return { data: rows.map(toTaskView), meta: buildMeta(total, query.page, query.limit) };
+};
+
+// Tasks assigned to me across every organization and project I can still see.
+const myAssigned = async (actor: Actor, query: MyAssignedQuery) => {
+  const and = commonFilters(query, new Date());
+  if (query.projectId) and.push({ projectId: query.projectId });
+
+  const where: Prisma.TaskWhereInput = {
+    assigneeId: actor.id,
+    deletedAt: null,
+    project: { deletedAt: null, organization: { deletedAt: null } },
+    AND: and,
+  };
+  const [total, rows] = await Promise.all([
+    prisma.task.count({ where }),
+    prisma.task.findMany({
+      where,
+      select: {
+        ...taskSelect,
+        project: { select: { key: true, id: true, name: true, organizationId: true } },
+      },
+      orderBy: taskOrderBy(query.sortBy, query.sortOrder),
+      skip: (query.page - 1) * query.limit,
+      take: query.limit,
+    }),
+  ]);
+  return {
+    data: rows.map((row) => ({
+      ...toTaskView(row),
+      project: { id: row.project.id, key: row.project.key, name: row.project.name },
+      organizationId: row.project.organizationId,
+    })),
+    meta: buildMeta(total, query.page, query.limit),
+  };
 };
 
 // Full details: subtasks with their progress and the parent task.
@@ -604,6 +686,7 @@ const activity = async (actor: Actor, taskId: string, query: ActivityQuery) => {
 export const TaskService = {
   create,
   list,
+  myAssigned,
   getById,
   update,
   softDelete,

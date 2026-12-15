@@ -2,7 +2,7 @@ import { catchAsync } from "../../utils/catchAsync";
 import { getAuthUser, getParam, getQuery, getRequestContext } from "../../utils/requestContext";
 import { sendResponse } from "../../utils/sendResponse";
 import { TaskService } from "./task.service";
-import type { ActivityQuery, BoardQuery, ListTasksQuery } from "./task.validation";
+import type { ActivityQuery, BoardQuery, ListTasksQuery, MyAssignedQuery } from "./task.validation";
 
 const create = catchAsync(async (req, res) => {
   const data = await TaskService.create(
@@ -21,6 +21,11 @@ const list = catchAsync(async (req, res) => {
     getQuery<ListTasksQuery>(req),
   );
   sendResponse(res, { message: "Tasks retrieved successfully", meta, data });
+});
+
+const myAssigned = catchAsync(async (req, res) => {
+  const { data, meta } = await TaskService.myAssigned(getAuthUser(req), getQuery<MyAssignedQuery>(req));
+  sendResponse(res, { message: "Your assigned tasks", meta, data });
 });
 
 const getById = catchAsync(async (req, res) => {
@@ -103,6 +108,7 @@ const activity = catchAsync(async (req, res) => {
 export const TaskController = {
   create,
   list,
+  myAssigned,
   getById,
   update,
   softDelete,
