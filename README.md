@@ -10,7 +10,7 @@ track tasks on a kanban board, collaborate with comments and attachments, and up
 |---|------|
 | 🌐 Live API | https://sprintdesk-api.vercel.app |
 | 📚 Swagger UI | https://sprintdesk-api.vercel.app/api/v1/docs |
-| 📮 Postman docs | 🚧 published before submission |
+| 📮 Postman docs | https://documenter.getpostman.com/view/36806886/2sBYPy2XNM |
 | 🎬 Video walkthrough | 🚧 added before submission |
 | 💻 Repository | https://github.com/superSimpleJahir/level2-assignment-6 |
 
@@ -341,6 +341,8 @@ otherwise the API answers **403**.
 
 ## 📮 Postman
 
+Published docs: https://documenter.getpostman.com/view/36806886/2sBYPy2XNM
+
 Import `docs/SprintDesk.postman_collection.json` and one of the environments: `docs/SprintDesk-Live.postman_environment.json`
 (**SprintDesk Live**, the deployed API) or `docs/SprintDesk.postman_environment.json` (**SprintDesk Local**). The collection has a folder per module,
 the right token on every request, a saved example response, and test scripts that check the status code and save
@@ -352,8 +354,8 @@ cleans up in the last folder. Regenerate it with `npm run docs:postman`.
 ## 🧪 Testing
 
 ```bash
-npm run test:e2e                                                   # against http://localhost:5000
-BASE_URL=https://sprintdesk-api.vercel.app npm run test:e2e  # against the live API
+npm run test:e2e                                            # against http://localhost:5000
+BASE_URL=https://sprintdesk-api.vercel.app npm run test:e2e # against the live API
 ```
 
 `scripts/e2e.ts` registers its own users and organization and checks about 160 things: the 3 roles and their
