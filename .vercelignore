@@ -1,0 +1,9 @@
+# Vercel CLI uploads the locally built dist/ (see vercel.json), so dist is NOT ignored here.
+node_modules
+.env
+.env.*
+!.env.example
+planning
+B7A6
+*.pdf
+docker-compose.yml
