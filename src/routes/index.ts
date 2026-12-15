@@ -1,5 +1,6 @@
 import { Router } from "express";
 import { AuthRoutes } from "../modules/auth/auth.routes";
+import { CommentRoutes } from "../modules/comment/comment.routes";
 import { HealthRoutes } from "../modules/health/health.routes";
 import { InvitationRoutes } from "../modules/invitation/invitation.routes";
 import { LabelRoutes } from "../modules/label/label.routes";
@@ -22,6 +23,7 @@ const moduleRoutes: { path: string; route: Router }[] = [
   { path: "/", route: LabelRoutes },
   { path: "/", route: SprintRoutes },
   { path: "/", route: TaskRoutes },
+  { path: "/", route: CommentRoutes },
 ];
 
 for (const { path, route } of moduleRoutes) router.use(path, route);
