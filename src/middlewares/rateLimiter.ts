@@ -113,3 +113,14 @@ export const authLimiter = rateLimit({
   store: store("auth"),
   handler,
 });
+
+// Starting a Stripe checkout: 10 per 10 minutes per user (runs after auth(), so it keys on the user id).
+export const checkoutLimiter = rateLimit({
+  windowMs: 10 * 60 * 1000,
+  limit: 10,
+  standardHeaders: "draft-8",
+  legacyHeaders: false,
+  keyGenerator: (req) => req.user?.id ?? ipKeyGenerator(req.ip ?? "unknown"),
+  store: store("checkout"),
+  handler,
+});

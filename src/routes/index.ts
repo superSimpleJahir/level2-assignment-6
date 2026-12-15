@@ -8,6 +8,7 @@ import { InvitationRoutes } from "../modules/invitation/invitation.routes";
 import { LabelRoutes } from "../modules/label/label.routes";
 import { NotificationRoutes } from "../modules/notification/notification.routes";
 import { OrganizationRoutes } from "../modules/organization/organization.routes";
+import { PaymentRoutes } from "../modules/payment/payment.routes";
 import { ProjectRoutes } from "../modules/project/project.routes";
 import { SearchRoutes } from "../modules/search/search.routes";
 import { SprintRoutes } from "../modules/sprint/sprint.routes";
@@ -32,6 +33,7 @@ const moduleRoutes: { path: string; route: Router }[] = [
   { path: "/notifications", route: NotificationRoutes },
   { path: "/", route: SearchRoutes },
   { path: "/", route: AnalyticsRoutes },
+  { path: "/payments", route: PaymentRoutes },
 ];
 
 for (const { path, route } of moduleRoutes) router.use(path, route);
