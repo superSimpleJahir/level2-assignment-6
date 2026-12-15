@@ -101,3 +101,31 @@ export const assertProjectAccess = async (
 
   return { project, isOrgOwner };
 };
+
+// A task is reachable only through its project, so every task route runs the project checks too.
+// Missing / soft-deleted task (or project) → 404.
+export const assertTaskAccess = async (
+  taskId: string,
+  actor: Actor,
+  options: ProjectAccessOptions = {},
+  db: Db = prisma,
+) => {
+  const task = await db.task.findFirst({
+    where: { id: taskId, deletedAt: null },
+    select: {
+      id: true,
+      projectId: true,
+      number: true,
+      title: true,
+      status: true,
+      assigneeId: true,
+      reporterId: true,
+      parentId: true,
+      sprintId: true,
+      position: true,
+    },
+  });
+  if (!task) throw new AppError(404, "Task not found");
+  const access = await assertProjectAccess(task.projectId, actor, options, db);
+  return { task, ...access };
+};

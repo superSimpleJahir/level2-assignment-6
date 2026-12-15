@@ -6,6 +6,7 @@ import { LabelRoutes } from "../modules/label/label.routes";
 import { OrganizationRoutes } from "../modules/organization/organization.routes";
 import { ProjectRoutes } from "../modules/project/project.routes";
 import { SprintRoutes } from "../modules/sprint/sprint.routes";
+import { TaskRoutes } from "../modules/task/task.routes";
 import { UserRoutes } from "../modules/user/user.routes";
 
 const router = Router();
@@ -20,6 +21,7 @@ const moduleRoutes: { path: string; route: Router }[] = [
   { path: "/", route: ProjectRoutes },
   { path: "/", route: LabelRoutes },
   { path: "/", route: SprintRoutes },
+  { path: "/", route: TaskRoutes },
 ];
 
 for (const { path, route } of moduleRoutes) router.use(path, route);
