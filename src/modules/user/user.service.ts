@@ -1,6 +1,7 @@
 import { uploadBuffer } from "../../lib/cloudinary";
 import { prisma } from "../../lib/prisma";
 import { AppError } from "../../utils/AppError";
+import { cacheKeys, invalidate } from "../../utils/cache";
 import { effectivePlan } from "../../utils/plan";
 import { publicUserSelect } from "../../utils/selects";
 import type { UpdateMeInput } from "./user.validation";
@@ -43,8 +44,16 @@ const getMe = async (userId: string) => {
   };
 };
 
-const updateMe = (userId: string, input: UpdateMeInput) =>
-  prisma.user.update({ where: { id: userId }, data: { name: input.name }, select: publicUserSelect });
+const updateMe = async (userId: string, input: UpdateMeInput) => {
+  const user = await prisma.user.update({
+    where: { id: userId },
+    data: { name: input.name },
+    select: publicUserSelect,
+  });
+  // The auth middleware caches the name (req.user.name), so drop the cached copy.
+  await invalidate(cacheKeys.authUser(userId));
+  return user;
+};
 
 // One avatar per user: the Cloudinary public id is fixed, so a new upload overwrites the old file.
 // Cloudinary crops it to a 256×256 square around the face.

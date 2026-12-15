@@ -1,5 +1,6 @@
 import { env } from "../../config/env";
 import { prisma } from "../../lib/prisma";
+import { pingRedis } from "../../lib/redis";
 import { catchAsync } from "../../utils/catchAsync";
 import { sendResponse } from "../../utils/sendResponse";
 
@@ -29,7 +30,7 @@ const root = catchAsync(async (_req, res) => {
 });
 
 const health = catchAsync(async (_req, res) => {
-  const db = await pingDatabase();
+  const [db, redis] = await Promise.all([pingDatabase(), pingRedis()]);
   const ok = db.status === "up";
 
   res.status(ok ? 200 : 503).json({
@@ -42,7 +43,8 @@ const health = catchAsync(async (_req, res) => {
       timestamp: new Date().toISOString(),
       db: db.status,
       dbLatencyMs: db.latencyMs,
-      redis: env.REDIS_URL ? "configured" : "not_configured",
+      // Redis is optional (the API falls back to the database), so it doesn't make the service unhealthy.
+      redis,
     },
   });
 });
