@@ -44,9 +44,9 @@ src/
 ├── server.ts            # local: app.listen(); Vercel: default export of the app
 ├── app.ts               # middlewares, routes, 404 and the global error handler
 ├── config/env.ts        # Zod-validated environment (fails fast)
-├── lib/                 # prisma client and third-party clients
-├── middlewares/         # error handler, validation, rate limiting, 404
-├── utils/               # AppError, catchAsync, sendResponse, pagination
+├── lib/                 # prisma client, Google OAuth client, mailer
+├── middlewares/         # auth (JWT + roles), error handler, validation, rate limiting, 404
+├── utils/               # errors, responses, pagination, tokens, audit, notifications, access checks, plans
 ├── routes/index.ts      # mounts every module under /api/v1
 └── modules/<name>/      # <name>.routes | controller | service | validation .ts
 prisma/
@@ -124,7 +124,48 @@ subtasks and labels, comments, notifications, a paid payment and audit log entri
 
 ## 🔗 Endpoints Available Now
 
-| Method | Path | Description |
-|--------|------|-------------|
-| GET | `/` | Welcome message and links |
-| GET | `/api/v1/health` | Service health with a database ping |
+Base URL: `/api/v1`. 🔐 = needs `Authorization: Bearer <accessToken>`.
+
+| Method | Path | Access | Description |
+|--------|------|--------|-------------|
+| GET | `/` | Public | Welcome message and links |
+| GET | `/api/v1/health` | Public | Service health with a database ping |
+| POST | `/auth/register` | Public | Register as `MANAGER` or `MEMBER` (default). Rate limited |
+| POST | `/auth/login` | Public | Email + password login. Rate limited |
+| GET | `/auth/google` | Public | Google OAuth 2.0 login (open in a browser, `?role=MANAGER` for new managers) |
+| GET | `/auth/google/callback` | Public | Google redirect target, returns tokens |
+| POST | `/auth/refresh-token` | Public | Rotates the refresh token (cookie or body), with reuse detection |
+| POST | `/auth/logout` | 🔐 Any | Revokes the refresh token and clears the cookie |
+| PATCH | `/auth/change-password` | 🔐 Any | Changes the password and signs out other sessions |
+| GET | `/users/me` | 🔐 Any | My profile and organizations |
+| PATCH | `/users/me` | 🔐 Any | Update my name |
+| POST | `/organizations` | 🔐 Manager | Create an organization (FREE plan) |
+| GET | `/organizations` | 🔐 Manager, Member | My organizations: pagination, search, sorting |
+| GET | `/organizations/:orgId` | 🔐 Admin, members | Details, effective plan and usage against the limits |
+| PATCH | `/organizations/:orgId` | 🔐 Owner | Update name / description |
+| DELETE | `/organizations/:orgId` | 🔐 Owner | Soft delete (with its projects and tasks) |
+| GET | `/organizations/:orgId/members` | 🔐 Admin, members | Members: pagination, search, sorting |
+| DELETE | `/organizations/:orgId/members/:userId` | 🔐 Owner | Remove a member (also from projects, open tasks unassigned) |
+| POST | `/organizations/:orgId/invitations` | 🔐 Owner | Invite by email, checks the plan's seat limit |
+| GET | `/organizations/:orgId/invitations` | 🔐 Owner | Invitations, filter by `status` |
+| DELETE | `/invitations/:invitationId` | 🔐 Owner | Revoke a pending invitation |
+| GET | `/invitations/my` | 🔐 Member | My pending invitations |
+| POST | `/invitations/accept` | 🔐 Member | Accept with the token from the email |
+
+### Roles
+
+| Role | How you get it | In short |
+|------|----------------|----------|
+| `ADMIN` | Seeded, or promoted by another admin | Platform operator, read access to every organization |
+| `MANAGER` | `role: "MANAGER"` on register, or `/auth/google?role=MANAGER` | Owns organizations, invites members |
+| `MEMBER` | Default | Joins organizations through invitations only |
+
+On top of the role, every organization route checks that you belong to that organization (owner or member);
+otherwise the API answers **403**.
+
+## 📮 Postman
+
+Import `docs/SprintDesk.postman_collection.json` and `docs/SprintDesk.postman_environment.json`, select the
+**SprintDesk Local** environment, then run the three *Login* requests: they save `adminToken`, `managerToken` and
+`memberToken`, and every request already uses the right token. Running the whole collection in order also works
+(create organization → invite → accept → revoke → cleanup).
