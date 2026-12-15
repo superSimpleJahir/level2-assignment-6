@@ -18,7 +18,25 @@ const login = z.object({
   }),
 });
 
-export const AuthValidation = { register, login };
+// The refresh token can come from the httpOnly cookie (browsers) or the body (Postman / mobile).
+const refreshToken = z.object({
+  body: z.strictObject({ refreshToken: z.string().min(1).max(256).optional() }).optional(),
+});
+
+const changePassword = z.object({
+  body: z
+    .strictObject({
+      currentPassword: z.string("Current password is required").min(1).max(72),
+      newPassword: passwordSchema,
+    })
+    .refine((d) => d.currentPassword !== d.newPassword, {
+      message: "New password must be different from the current password",
+      path: ["newPassword"],
+    }),
+});
+
+export const AuthValidation = { register, login, refreshToken, changePassword };
 
 export type RegisterInput = z.infer<typeof register>["body"];
 export type LoginInput = z.infer<typeof login>["body"];
+export type ChangePasswordInput = z.infer<typeof changePassword>["body"];
