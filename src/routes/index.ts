@@ -1,4 +1,5 @@
 import { Router } from "express";
+import { DocsRoutes } from "../docs/swagger";
 import { AdminRoutes } from "../modules/admin/admin.routes";
 import { AnalyticsRoutes } from "../modules/analytics/analytics.routes";
 import { AttachmentRoutes } from "../modules/attachment/attachment.routes";
@@ -21,6 +22,7 @@ const router = Router();
 // Every module router is mounted here under /api/v1.
 const moduleRoutes: { path: string; route: Router }[] = [
   { path: "/", route: HealthRoutes },
+  { path: "/docs", route: DocsRoutes },
   { path: "/auth", route: AuthRoutes },
   { path: "/users", route: UserRoutes },
   { path: "/organizations", route: OrganizationRoutes },
