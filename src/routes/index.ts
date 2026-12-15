@@ -8,6 +8,7 @@ import { LabelRoutes } from "../modules/label/label.routes";
 import { NotificationRoutes } from "../modules/notification/notification.routes";
 import { OrganizationRoutes } from "../modules/organization/organization.routes";
 import { ProjectRoutes } from "../modules/project/project.routes";
+import { SearchRoutes } from "../modules/search/search.routes";
 import { SprintRoutes } from "../modules/sprint/sprint.routes";
 import { TaskRoutes } from "../modules/task/task.routes";
 import { UserRoutes } from "../modules/user/user.routes";
@@ -28,6 +29,7 @@ const moduleRoutes: { path: string; route: Router }[] = [
   { path: "/", route: CommentRoutes },
   { path: "/", route: AttachmentRoutes },
   { path: "/notifications", route: NotificationRoutes },
+  { path: "/", route: SearchRoutes },
 ];
 
 for (const { path, route } of moduleRoutes) router.use(path, route);
