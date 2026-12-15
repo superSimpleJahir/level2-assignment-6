@@ -8,6 +8,7 @@ import { globalErrorHandler } from "./middlewares/globalErrorHandler";
 import { notFound } from "./middlewares/notFound";
 import { globalLimiter } from "./middlewares/rateLimiter";
 import { HealthController } from "./modules/health/health.controller";
+import { PaymentController } from "./modules/payment/payment.controller";
 import router from "./routes";
 
 const app: Application = express();
@@ -25,7 +26,9 @@ app.use(
   }),
 );
 app.use(cookieParser());
-// Day 4: the Stripe webhook route mounts express.raw() here, before express.json().
+// The Stripe signature covers the exact bytes that were sent, so the webhook gets the raw body and is
+// mounted before express.json(). It is also outside the /api/v1 rate limiter: Stripe retries on 429.
+app.post("/api/v1/payments/webhook", express.raw({ type: "*/*", limit: "1mb" }), PaymentController.webhook);
 app.use(express.json({ limit: "100kb" }));
 app.use(express.urlencoded({ extended: true, limit: "100kb" }));
 if (env.NODE_ENV === "development") app.use(morgan("dev"));
