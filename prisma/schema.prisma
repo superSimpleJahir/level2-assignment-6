@@ -1,0 +1,414 @@
+// SprintDesk database schema. Design notes: planning/03-database-design.md
+
+generator client {
+  provider      = "prisma-client-js"
+  // native = local machine, rhel-openssl-3.0.x = Vercel's Node.js runtime
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL") // Neon: pooled URL for the app, direct URL for migrations
+}
+
+// ───────────── Enums ─────────────
+enum Role {
+  ADMIN
+  MANAGER
+  MEMBER
+}
+
+enum UserStatus {
+  ACTIVE
+  SUSPENDED
+}
+
+enum AuthProvider {
+  LOCAL
+  GOOGLE
+}
+
+enum Plan {
+  FREE
+  PRO
+}
+
+enum InvitationStatus {
+  PENDING
+  ACCEPTED
+  REVOKED
+  EXPIRED
+}
+
+enum ProjectStatus {
+  ACTIVE
+  ARCHIVED
+}
+
+enum SprintStatus {
+  PLANNED
+  ACTIVE
+  COMPLETED
+}
+
+enum TaskStatus {
+  TODO
+  IN_PROGRESS
+  IN_REVIEW
+  DONE
+  CANCELLED
+}
+
+enum TaskPriority {
+  LOW
+  MEDIUM
+  HIGH
+  URGENT
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  CANCELLED
+}
+
+enum NotificationType {
+  TASK_ASSIGNED
+  TASK_STATUS_CHANGED
+  COMMENT_MENTION
+  INVITATION_RECEIVED
+  SPRINT_STARTED
+  PAYMENT_SUCCEEDED
+}
+
+// ───────────── Identity ─────────────
+model User {
+  id          String       @id @default(uuid())
+  name        String       @db.VarChar(100)
+  email       String       @unique @db.VarChar(255)
+  password    String? // null for Google-only accounts
+  avatarUrl   String?
+  role        Role         @default(MEMBER)
+  status      UserStatus   @default(ACTIVE)
+  provider    AuthProvider @default(LOCAL)
+  googleId    String?      @unique
+  lastLoginAt DateTime?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  deletedAt   DateTime?
+
+  refreshTokens   RefreshToken[]
+  ownedOrgs       Organization[]       @relation("OrgOwner")
+  memberships     OrganizationMember[]
+  sentInvitations Invitation[]         @relation("InvitedBy")
+  projectMembers  ProjectMember[]
+  createdProjects Project[]            @relation("ProjectCreator")
+  assignedTasks   Task[]               @relation("TaskAssignee")
+  reportedTasks   Task[]               @relation("TaskReporter")
+  comments        Comment[]
+  attachments     Attachment[]
+  notifications   Notification[]
+  payments        Payment[]
+  auditLogs       AuditLog[]
+
+  @@index([role, status])
+  @@index([createdAt])
+}
+
+model RefreshToken {
+  id        String    @id @default(uuid())
+  tokenHash String    @unique // sha256 of the token, never the raw token
+  userId    String
+  expiresAt DateTime
+  revokedAt DateTime?
+  userAgent String?
+  ipAddress String?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+// ───────────── Tenancy ─────────────
+model Organization {
+  id            String    @id @default(uuid())
+  name          String    @db.VarChar(100)
+  slug          String    @unique @db.VarChar(120)
+  description   String?
+  ownerId       String
+  plan          Plan      @default(FREE)
+  planExpiresAt DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  deletedAt     DateTime?
+
+  owner       User                 @relation("OrgOwner", fields: [ownerId], references: [id])
+  members     OrganizationMember[]
+  invitations Invitation[]
+  projects    Project[]
+  payments    Payment[]
+  auditLogs   AuditLog[]
+
+  @@index([ownerId])
+  @@index([plan])
+}
+
+model OrganizationMember {
+  id             String   @id @default(uuid())
+  organizationId String
+  userId         String
+  joinedAt       DateTime @default(now())
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  user         User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([organizationId, userId])
+  @@index([userId])
+}
+
+model Invitation {
+  id             String           @id @default(uuid())
+  organizationId String
+  email          String           @db.VarChar(255)
+  tokenHash      String           @unique
+  status         InvitationStatus @default(PENDING)
+  invitedById    String
+  expiresAt      DateTime
+  acceptedAt     DateTime?
+  createdAt      DateTime         @default(now())
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  invitedBy    User         @relation("InvitedBy", fields: [invitedById], references: [id])
+
+  @@index([organizationId, status])
+  @@index([email, status])
+}
+
+// ───────────── Work ─────────────
+model Project {
+  id             String        @id @default(uuid())
+  organizationId String
+  name           String        @db.VarChar(120)
+  key            String        @db.VarChar(10) // e.g. "WEB" → tasks WEB-1, WEB-2
+  description    String?
+  status         ProjectStatus @default(ACTIVE)
+  taskCounter    Int           @default(0)
+  createdById    String
+  startDate      DateTime?
+  dueDate        DateTime?
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  deletedAt      DateTime?
+
+  organization Organization    @relation(fields: [organizationId], references: [id])
+  createdBy    User            @relation("ProjectCreator", fields: [createdById], references: [id])
+  members      ProjectMember[]
+  sprints      Sprint[]
+  tasks        Task[]
+  labels       Label[]
+
+  @@unique([organizationId, key])
+  @@index([organizationId, status, deletedAt])
+  @@index([name])
+}
+
+model ProjectMember {
+  id        String   @id @default(uuid())
+  projectId String
+  userId    String
+  addedAt   DateTime @default(now())
+
+  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([projectId, userId])
+  @@index([userId])
+}
+
+model Sprint {
+  id          String       @id @default(uuid())
+  projectId   String
+  name        String       @db.VarChar(100)
+  goal        String?
+  status      SprintStatus @default(PLANNED)
+  startDate   DateTime
+  endDate     DateTime
+  startedAt   DateTime?
+  completedAt DateTime?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+
+  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  tasks   Task[]
+
+  @@index([projectId, status])
+}
+
+model Task {
+  id          String       @id @default(uuid())
+  projectId   String
+  number      Int // per-project sequence → "WEB-12"
+  title       String       @db.VarChar(200)
+  description String?
+  status      TaskStatus   @default(TODO)
+  priority    TaskPriority @default(MEDIUM)
+  position    Float        @default(0) // kanban ordering (fractional index)
+  estimate    Int? // story points
+  dueDate     DateTime?
+  sprintId    String? // null = backlog
+  parentId    String? // subtask → parent task
+  assigneeId  String?
+  reporterId  String
+  completedAt DateTime?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  deletedAt   DateTime?
+
+  project     Project      @relation(fields: [projectId], references: [id])
+  sprint      Sprint?      @relation(fields: [sprintId], references: [id], onDelete: SetNull)
+  parent      Task?        @relation("Subtasks", fields: [parentId], references: [id])
+  subtasks    Task[]       @relation("Subtasks")
+  assignee    User?        @relation("TaskAssignee", fields: [assigneeId], references: [id])
+  reporter    User         @relation("TaskReporter", fields: [reporterId], references: [id])
+  labels      TaskLabel[]
+  comments    Comment[]
+  attachments Attachment[]
+
+  @@unique([projectId, number])
+  @@index([projectId, status, deletedAt])
+  @@index([assigneeId, status])
+  @@index([sprintId, status])
+  @@index([parentId])
+  @@index([dueDate])
+}
+
+model Label {
+  id        String   @id @default(uuid())
+  projectId String
+  name      String   @db.VarChar(40)
+  color     String   @db.VarChar(7) // "#RRGGBB"
+  createdAt DateTime @default(now())
+
+  project Project     @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  tasks   TaskLabel[]
+
+  @@unique([projectId, name])
+}
+
+model TaskLabel {
+  taskId  String
+  labelId String
+
+  task  Task  @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  label Label @relation(fields: [labelId], references: [id], onDelete: Cascade)
+
+  @@id([taskId, labelId])
+  @@index([labelId])
+}
+
+// ───────────── Collaboration ─────────────
+model Comment {
+  id        String    @id @default(uuid())
+  taskId    String
+  authorId  String
+  body      String
+  editedAt  DateTime?
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  deletedAt DateTime?
+
+  task   Task @relation(fields: [taskId], references: [id])
+  author User @relation(fields: [authorId], references: [id])
+
+  @@index([taskId, createdAt])
+}
+
+model Attachment {
+  id           String    @id @default(uuid())
+  taskId       String
+  uploadedById String
+  fileName     String
+  url          String
+  publicId     String // Cloudinary public_id, used for deletion
+  mimeType     String
+  size         Int // bytes
+  createdAt    DateTime  @default(now())
+  deletedAt    DateTime?
+
+  task       Task @relation(fields: [taskId], references: [id])
+  uploadedBy User @relation(fields: [uploadedById], references: [id])
+
+  @@index([taskId])
+}
+
+model Notification {
+  id        String           @id @default(uuid())
+  userId    String
+  type      NotificationType
+  title     String
+  message   String
+  data      Json? // { taskId, projectId, ... } for deep links
+  readAt    DateTime?
+  createdAt DateTime         @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, readAt, createdAt])
+}
+
+// ───────────── Billing ─────────────
+model Payment {
+  id                    String        @id @default(uuid())
+  organizationId        String
+  userId                String
+  plan                  Plan          @default(PRO)
+  months                Int
+  amount                Int // cents
+  currency              String        @default("usd") @db.VarChar(3)
+  status                PaymentStatus @default(PENDING)
+  provider              String        @default("STRIPE")
+  stripeSessionId       String?       @unique
+  stripePaymentIntentId String?       @unique
+  paidAt                DateTime?
+  failureReason         String?
+  createdAt             DateTime      @default(now())
+  updatedAt             DateTime      @updatedAt
+
+  organization Organization @relation(fields: [organizationId], references: [id])
+  user         User         @relation(fields: [userId], references: [id])
+
+  @@index([organizationId, status])
+  @@index([userId, createdAt])
+  @@index([status, createdAt])
+}
+
+model WebhookEvent {
+  id          String   @id // Stripe event id "evt_..."
+  type        String
+  processedAt DateTime @default(now())
+}
+
+// ───────────── Audit ─────────────
+model AuditLog {
+  id             String   @id @default(uuid())
+  actorId        String?
+  organizationId String?
+  action         String // e.g. TASK_STATUS_CHANGED, USER_ROLE_UPDATED, PAYMENT_SUCCEEDED
+  entityType     String // USER | ORGANIZATION | PROJECT | SPRINT | TASK | COMMENT | PAYMENT | INVITATION
+  entityId       String
+  metadata       Json? // { before, after, ... }
+  ipAddress      String?
+  userAgent      String?
+  createdAt      DateTime @default(now())
+
+  actor        User?         @relation(fields: [actorId], references: [id])
+  organization Organization? @relation(fields: [organizationId], references: [id])
+
+  @@index([entityType, entityId, createdAt])
+  @@index([organizationId, createdAt])
+  @@index([actorId, createdAt])
+  @@index([action])
+}
