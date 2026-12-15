@@ -2,10 +2,13 @@ import { z } from "zod";
 
 // Shared Zod building blocks, so every module validates the same things the same way.
 
+// Normalised first (trim + lowercase), then checked, so " Ava@Example.com " is accepted as "ava@example.com".
 export const emailSchema = z
-  .email("Invalid email address")
+  .string("Email is required")
+  .trim()
+  .toLowerCase()
   .max(255)
-  .transform((v) => v.trim().toLowerCase());
+  .pipe(z.email("Invalid email address"));
 
 // bcrypt only looks at the first 72 bytes, so longer passwords are rejected instead of silently truncated.
 export const passwordSchema = z
