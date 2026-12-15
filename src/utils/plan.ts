@@ -1,4 +1,4 @@
-import type { Plan } from "@prisma/client";
+import type { Plan, Prisma, PrismaClient } from "@prisma/client";
 import { env } from "../config/env";
 import { AppError } from "./AppError";
 
@@ -44,3 +44,15 @@ export const planLimitError = (message: string) =>
     [],
     "PLAN_LIMIT_REACHED",
   );
+
+type Db = Prisma.TransactionClient | PrismaClient;
+
+// Current usage against the plan limits. Pending, unexpired invitations hold a seat.
+export const getOrgUsage = async (db: Db, orgId: string, now = new Date()) => {
+  const [members, pendingInvitations, activeProjects] = await Promise.all([
+    db.organizationMember.count({ where: { organizationId: orgId } }),
+    db.invitation.count({ where: { organizationId: orgId, status: "PENDING", expiresAt: { gt: now } } }),
+    db.project.count({ where: { organizationId: orgId, deletedAt: null, status: "ACTIVE" } }),
+  ]);
+  return { members, pendingInvitations, activeProjects };
+};

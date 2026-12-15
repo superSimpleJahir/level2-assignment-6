@@ -16,3 +16,13 @@ export const getAuthUser = (req: Request): AuthUser => {
   if (!req.user) throw new AppError(401, "You are not logged in");
   return req.user;
 };
+
+// Route params and query are already validated (and coerced) by validateRequest by the time a
+// controller runs; these helpers just give them their proper types.
+export const getParam = (req: Request, name: string): string => {
+  const value = req.params[name];
+  if (typeof value !== "string") throw new AppError(400, `Missing route parameter: ${name}`);
+  return value;
+};
+
+export const getQuery = <T>(req: Request): T => req.query as unknown as T;

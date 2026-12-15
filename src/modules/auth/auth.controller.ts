@@ -2,7 +2,7 @@ import type { CookieOptions, Request, Response } from "express";
 import { isProduction } from "../../config/env";
 import { AppError } from "../../utils/AppError";
 import { catchAsync } from "../../utils/catchAsync";
-import { getAuthUser, getRequestContext } from "../../utils/requestContext";
+import { getAuthUser, getQuery, getRequestContext } from "../../utils/requestContext";
 import { sendResponse } from "../../utils/sendResponse";
 import { REFRESH_COOKIE_MAX_AGE_MS } from "../../utils/tokens";
 import { AuthService } from "./auth.service";
@@ -69,14 +69,14 @@ const nonceCookieOptions: CookieOptions = {
 };
 
 const googleStart = catchAsync(async (req, res) => {
-  const { role } = req.query as { role: "MANAGER" | "MEMBER" };
+  const { role } = getQuery<{ role: "MANAGER" | "MEMBER" }>(req);
   const { url, nonce } = AuthService.googleAuthUrl(role);
   res.cookie(GOOGLE_NONCE_COOKIE, nonce, { ...nonceCookieOptions, maxAge: 10 * 60 * 1000 });
   res.redirect(302, url);
 });
 
 const googleCallback = catchAsync(async (req, res) => {
-  const { code, state, error } = req.query as { code?: string; state?: string; error?: string };
+  const { code, state, error } = getQuery<{ code?: string; state?: string; error?: string }>(req);
   if (error) throw new AppError(400, `Google sign-in was cancelled (${error})`);
   if (!code || !state) throw new AppError(400, "Missing 'code' or 'state' in the Google callback");
 
