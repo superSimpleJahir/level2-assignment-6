@@ -13,6 +13,7 @@ router.post(
   TaskController.create,
 );
 router.get("/projects/:projectId/tasks", auth(), validateRequest(V.list), TaskController.list);
+router.get("/projects/:projectId/board", auth(), validateRequest(V.board), TaskController.board);
 
 router.get("/tasks/:taskId", auth(), validateRequest(V.byId), TaskController.getById);
 router.patch("/tasks/:taskId", auth("MANAGER", "MEMBER"), validateRequest(V.update), TaskController.update);
@@ -22,5 +23,15 @@ router.delete(
   validateRequest(V.byId),
   TaskController.softDelete,
 );
+
+router.patch(
+  "/tasks/:taskId/status",
+  auth("MANAGER", "MEMBER"),
+  validateRequest(V.changeStatus),
+  TaskController.changeStatus,
+);
+router.patch("/tasks/:taskId/assign", auth("MANAGER"), validateRequest(V.assign), TaskController.assign);
+router.patch("/tasks/:taskId/move", auth("MANAGER", "MEMBER"), validateRequest(V.move), TaskController.move);
+router.get("/tasks/:taskId/activity", auth(), validateRequest(V.activity), TaskController.activity);
 
 export const TaskRoutes = router;
