@@ -13,6 +13,7 @@ router.post(
   auth("MANAGER", "MEMBER"),
   validateRequest(V.upload),
   uploadAttachment,
+  validateRequest(V.uploadFields),
   AttachmentController.upload,
 );
 router.get("/tasks/:taskId/attachments", auth(), validateRequest(V.list), AttachmentController.list);

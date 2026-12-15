@@ -6,6 +6,9 @@ const updateMe = z.object({
   body: z.strictObject({ name: nameSchema }),
 });
 
-export const UserValidation = { updateMe };
+// multipart/form-data: the image is checked by the upload middleware; no other field is accepted.
+const updateAvatar = z.object({ body: z.strictObject({}).optional() });
+
+export const UserValidation = { updateMe, updateAvatar };
 
 export type UpdateMeInput = z.infer<typeof updateMe>["body"];

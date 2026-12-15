@@ -10,6 +10,12 @@ const router = Router();
 router.get("/me", auth(), UserController.getMe);
 router.patch("/me", auth(), validateRequest(UserValidation.updateMe), UserController.updateMe);
 
-router.patch("/me/avatar", auth(), uploadAvatar, UserController.updateAvatar);
+router.patch(
+  "/me/avatar",
+  auth(),
+  uploadAvatar,
+  validateRequest(UserValidation.updateAvatar),
+  UserController.updateAvatar,
+);
 
 export const UserRoutes = router;
