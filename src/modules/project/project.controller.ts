@@ -47,4 +47,52 @@ const softDelete = catchAsync(async (req, res) => {
   sendResponse(res, { message: "Project deleted successfully", data });
 });
 
-export const ProjectController = { create, list, getById, update, softDelete };
+const setArchived = catchAsync(async (req, res) => {
+  const data = await ProjectService.setArchived(
+    getAuthUser(req),
+    getParam(req, "projectId"),
+    req.body.archived,
+    getRequestContext(req),
+  );
+  sendResponse(res, {
+    message: data.status === "ARCHIVED" ? "Project archived" : "Project unarchived",
+    data,
+  });
+});
+
+const addMembers = catchAsync(async (req, res) => {
+  const data = await ProjectService.addMembers(
+    getAuthUser(req),
+    getParam(req, "projectId"),
+    req.body.userIds,
+    getRequestContext(req),
+  );
+  sendResponse(res, {
+    statusCode: data.added.length ? 201 : 200,
+    message: data.added.length
+      ? `${data.added.length} member(s) added to the project`
+      : "No new members added",
+    data,
+  });
+});
+
+const removeMember = catchAsync(async (req, res) => {
+  const data = await ProjectService.removeMember(
+    getAuthUser(req),
+    getParam(req, "projectId"),
+    getParam(req, "userId"),
+    getRequestContext(req),
+  );
+  sendResponse(res, { message: "Member removed from the project", data });
+});
+
+export const ProjectController = {
+  create,
+  list,
+  getById,
+  update,
+  softDelete,
+  setArchived,
+  addMembers,
+  removeMember,
+};

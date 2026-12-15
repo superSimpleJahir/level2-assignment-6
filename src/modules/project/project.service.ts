@@ -259,4 +259,129 @@ const softDelete = async (actor: Actor, projectId: string, ctx: RequestContext) 
   });
 };
 
-export const ProjectService = { create, list, getById, update, softDelete, assertProjectSlot };
+// ACTIVE ⇄ ARCHIVED. An archived project is read-only and doesn't count toward the plan's project limit,
+// so unarchiving has to pass the limit check again.
+const setArchived = async (actor: Actor, projectId: string, archived: boolean, ctx: RequestContext) => {
+  const { project } = await assertProjectAccess(projectId, actor, { manage: true, allowArchived: true });
+  const target = archived ? "ARCHIVED" : "ACTIVE";
+  if (project.status === target) {
+    throw new AppError(409, `Project is already ${archived ? "archived" : "active"}`);
+  }
+
+  return runSerializable(async (tx) => {
+    if (!archived) await assertProjectSlot(tx, project.organizationId);
+    const { count } = await tx.project.updateMany({
+      where: { id: projectId, status: project.status, deletedAt: null },
+      data: { status: target },
+    });
+    if (count === 0) throw new AppError(409, "The project was changed by another request, please retry");
+    await writeAudit(tx, {
+      actorId: actor.id,
+      organizationId: project.organizationId,
+      action: "PROJECT_ARCHIVED",
+      entityType: "PROJECT",
+      entityId: projectId,
+      metadata: { from: project.status, to: target },
+      ctx,
+    });
+    const updated = await tx.project.findUniqueOrThrow({
+      where: { id: projectId },
+      select: projectListSelect,
+    });
+    return toProjectView(updated);
+  });
+};
+
+// Only members of the project's organization can be added. Users already in the project are skipped.
+const addMembers = async (actor: Actor, projectId: string, userIds: string[], ctx: RequestContext) => {
+  const { project } = await assertProjectAccess(projectId, actor, { manage: true });
+
+  const orgMembers = await prisma.organizationMember.findMany({
+    where: { organizationId: project.organizationId, userId: { in: userIds }, user: { deletedAt: null } },
+    select: { userId: true },
+  });
+  const allowed = new Set(orgMembers.map((m) => m.userId));
+  const notInOrg = userIds.filter((id) => !allowed.has(id));
+  if (notInOrg.length) {
+    throw new AppError(
+      400,
+      "Only members of the organization can be added to its projects",
+      notInOrg.map((id) => ({
+        field: "body.userIds",
+        message: `${id} is not a member of this organization`,
+      })),
+    );
+  }
+
+  return prisma.$transaction(async (tx) => {
+    const existing = await tx.projectMember.findMany({
+      where: { projectId, userId: { in: userIds } },
+      select: { userId: true },
+    });
+    const already = new Set(existing.map((m) => m.userId));
+    const toAdd = userIds.filter((id) => !already.has(id));
+
+    if (toAdd.length) {
+      await tx.projectMember.createMany({
+        data: toAdd.map((userId) => ({ projectId, userId })),
+        skipDuplicates: true,
+      });
+      await writeAudit(tx, {
+        actorId: actor.id,
+        organizationId: project.organizationId,
+        action: "PROJECT_MEMBER_ADDED",
+        entityType: "PROJECT",
+        entityId: projectId,
+        metadata: { userIds: toAdd },
+        ctx,
+      });
+    }
+    const added = await tx.user.findMany({ where: { id: { in: toAdd } }, select: userSummarySelect });
+    return { added, alreadyMembers: [...already] };
+  });
+};
+
+// T10: removing someone from a project also unassigns their open tasks in it.
+const removeMember = async (actor: Actor, projectId: string, userId: string, ctx: RequestContext) => {
+  const { project } = await assertProjectAccess(projectId, actor, { manage: true });
+  if (userId === actor.id) {
+    throw new AppError(400, "The organization owner is always a member of its projects");
+  }
+
+  return prisma.$transaction(async (tx) => {
+    const membership = await tx.projectMember.findUnique({
+      where: { projectId_userId: { projectId, userId } },
+      select: { id: true },
+    });
+    if (!membership) throw new AppError(404, "This user is not a member of the project");
+
+    await tx.projectMember.delete({ where: { id: membership.id } });
+    const tasks = await tx.task.updateMany({
+      where: { projectId, assigneeId: userId, deletedAt: null, status: { notIn: ["DONE", "CANCELLED"] } },
+      data: { assigneeId: null },
+    });
+    const summary = { userId, unassignedTasks: tasks.count };
+    await writeAudit(tx, {
+      actorId: actor.id,
+      organizationId: project.organizationId,
+      action: "PROJECT_MEMBER_REMOVED",
+      entityType: "PROJECT",
+      entityId: projectId,
+      metadata: summary,
+      ctx,
+    });
+    return summary;
+  });
+};
+
+export const ProjectService = {
+  create,
+  list,
+  getById,
+  update,
+  softDelete,
+  setArchived,
+  addMembers,
+  removeMember,
+  assertProjectSlot,
+};

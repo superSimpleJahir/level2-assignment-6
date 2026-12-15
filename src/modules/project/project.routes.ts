@@ -19,5 +19,23 @@ router.get("/organizations/:orgId/projects", auth(), validateRequest(V.list), Pr
 router.get("/projects/:projectId", auth(), validateRequest(V.byId), ProjectController.getById);
 router.patch("/projects/:projectId", auth("MANAGER"), validateRequest(V.update), ProjectController.update);
 router.delete("/projects/:projectId", auth("MANAGER"), validateRequest(V.byId), ProjectController.softDelete);
+router.patch(
+  "/projects/:projectId/archive",
+  auth("MANAGER"),
+  validateRequest(V.archive),
+  ProjectController.setArchived,
+);
+router.post(
+  "/projects/:projectId/members",
+  auth("MANAGER"),
+  validateRequest(V.addMembers),
+  ProjectController.addMembers,
+);
+router.delete(
+  "/projects/:projectId/members/:userId",
+  auth("MANAGER"),
+  validateRequest(V.removeMember),
+  ProjectController.removeMember,
+);
 
 export const ProjectRoutes = router;

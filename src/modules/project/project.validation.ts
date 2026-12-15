@@ -55,8 +55,27 @@ const update = z.object({
     .refine(datesInOrder, { message: "dueDate must be on or after startDate", path: ["dueDate"] }),
 });
 
-export const ProjectValidation = { create, list, byId, update };
+const archive = z.object({
+  params: uuidParams("projectId"),
+  body: z.strictObject({ archived: z.boolean("archived must be true or false") }),
+});
+
+const addMembers = z.object({
+  params: uuidParams("projectId"),
+  body: z.strictObject({
+    userIds: z
+      .array(z.uuid("Each user id must be a valid UUID"))
+      .min(1, "Send at least one user id")
+      .max(50)
+      .transform((ids) => [...new Set(ids)]),
+  }),
+});
+
+const removeMember = z.object({ params: uuidParams("projectId", "userId") });
+
+export const ProjectValidation = { create, list, byId, update, archive, addMembers, removeMember };
 
 export type CreateProjectInput = z.infer<typeof create>["body"];
 export type UpdateProjectInput = z.infer<typeof update>["body"];
+export type AddMembersInput = z.infer<typeof addMembers>["body"];
 export type ListProjectsQuery = z.infer<typeof list>["query"];
