@@ -84,6 +84,8 @@ export const globalErrorHandler: ErrorRequestHandler = (err, _req, res, _next) =
     ...(mapped.code ? { code: mapped.code } : {}),
     errors: mapped.errors,
     // Stack traces only for unexpected errors, and never in production.
-    ...(!isProduction && mapped.statusCode >= 500 && err instanceof Error ? { stack: err.stack } : {}),
+    ...(!isProduction && mapped.statusCode >= 500 && err instanceof Error && !(err instanceof AppError)
+      ? { stack: err.stack }
+      : {}),
   });
 };

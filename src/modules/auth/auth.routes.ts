@@ -10,6 +10,10 @@ const router = Router();
 router.post("/register", authLimiter, validateRequest(AuthValidation.register), AuthController.register);
 router.post("/login", authLimiter, validateRequest(AuthValidation.login), AuthController.login);
 
+// Google OAuth 2.0: open /auth/google in a browser; Google redirects back to /auth/google/callback.
+router.get("/google", validateRequest(AuthValidation.googleStart), AuthController.googleStart);
+router.get("/google/callback", validateRequest(AuthValidation.googleCallback), AuthController.googleCallback);
+
 router.post(
   "/refresh-token",
   authLimiter,

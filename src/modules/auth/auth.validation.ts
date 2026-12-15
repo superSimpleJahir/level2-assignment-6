@@ -35,7 +35,23 @@ const changePassword = z.object({
     }),
 });
 
-export const AuthValidation = { register, login, refreshToken, changePassword };
+// New Google accounts become MEMBER unless the flow is started with ?role=MANAGER.
+const googleStart = z.object({
+  query: z.object({
+    role: z.enum(["MANAGER", "MEMBER"], "Role must be MANAGER or MEMBER").default("MEMBER"),
+  }),
+});
+
+// Google adds extra params (scope, authuser, prompt ...); unknown ones are stripped, not rejected.
+const googleCallback = z.object({
+  query: z.object({
+    code: z.string().min(1).max(2048).optional(),
+    state: z.string().min(1).max(2048).optional(),
+    error: z.string().max(200).optional(),
+  }),
+});
+
+export const AuthValidation = { register, login, refreshToken, changePassword, googleStart, googleCallback };
 
 export type RegisterInput = z.infer<typeof register>["body"];
 export type LoginInput = z.infer<typeof login>["body"];

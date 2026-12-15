@@ -1,5 +1,6 @@
 import type { CookieOptions, Request, Response } from "express";
 import { isProduction } from "../../config/env";
+import { AppError } from "../../utils/AppError";
 import { catchAsync } from "../../utils/catchAsync";
 import { getAuthUser, getRequestContext } from "../../utils/requestContext";
 import { sendResponse } from "../../utils/sendResponse";
@@ -58,4 +59,46 @@ const changePassword = catchAsync(async (req, res) => {
   });
 });
 
-export const AuthController = { register, login, refreshToken, logout, changePassword };
+const GOOGLE_NONCE_COOKIE = "g_oauth_nonce";
+// SameSite=Lax is enough here: Google sends the user back with a top-level GET redirect.
+const nonceCookieOptions: CookieOptions = {
+  httpOnly: true,
+  secure: isProduction,
+  sameSite: "lax",
+  path: "/api/v1/auth/google",
+};
+
+const googleStart = catchAsync(async (req, res) => {
+  const { role } = req.query as { role: "MANAGER" | "MEMBER" };
+  const { url, nonce } = AuthService.googleAuthUrl(role);
+  res.cookie(GOOGLE_NONCE_COOKIE, nonce, { ...nonceCookieOptions, maxAge: 10 * 60 * 1000 });
+  res.redirect(302, url);
+});
+
+const googleCallback = catchAsync(async (req, res) => {
+  const { code, state, error } = req.query as { code?: string; state?: string; error?: string };
+  if (error) throw new AppError(400, `Google sign-in was cancelled (${error})`);
+  if (!code || !state) throw new AppError(400, "Missing 'code' or 'state' in the Google callback");
+
+  const result = await AuthService.googleCallback(
+    { code, state, nonceCookie: req.cookies?.[GOOGLE_NONCE_COOKIE] },
+    getRequestContext(req),
+  );
+  res.clearCookie(GOOGLE_NONCE_COOKIE, nonceCookieOptions);
+  setRefreshCookie(res, result.refreshToken);
+  sendResponse(res, {
+    statusCode: result.isNewUser ? 201 : 200,
+    message: result.isNewUser ? "Account created with Google" : "Logged in with Google",
+    data: result,
+  });
+});
+
+export const AuthController = {
+  register,
+  login,
+  refreshToken,
+  logout,
+  changePassword,
+  googleStart,
+  googleCallback,
+};
